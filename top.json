@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:21:51.253Z",
+ "generated": "2026-11-28T23:53:08.225Z",
  "users": [
   {
    "place": 1,
@@ -7,8 +7,8 @@
    "id": "16498",
    "name": "Zoink",
    "country": "United-States",
-   "points": 21265.68,
-   "basePoints": 21265.68
+   "points": 21255.85,
+   "basePoints": 21255.85
   },
   {
    "place": 2,
@@ -16,8 +16,8 @@
    "id": "13502",
    "name": "wPopoff",
    "country": "United-States",
-   "points": 16733.29,
-   "basePoints": 16733.29
+   "points": 16724.88,
+   "basePoints": 16724.88
   },
   {
    "place": 3,
@@ -25,8 +25,8 @@
    "id": "16579",
    "name": "Netermind",
    "country": "United-States",
-   "points": 9604.05,
-   "basePoints": 9604.05
+   "points": 9598.65,
+   "basePoints": 9598.65
   },
   {
    "place": 4,
@@ -34,8 +34,8 @@
    "id": "13501",
    "name": "Trick",
    "country": "United-States",
-   "points": 9114.83,
-   "basePoints": 9114.83
+   "points": 9106.02,
+   "basePoints": 9106.02
   },
   {
    "place": 5,
@@ -43,8 +43,8 @@
    "id": "18454",
    "name": "zLevii",
    "country": "New-Zealand",
-   "points": 8834.19,
-   "basePoints": 8834.19
+   "points": 8824.38,
+   "basePoints": 8824.38
   },
   {
    "place": 6,
@@ -52,8 +52,8 @@
    "id": "13458",
    "name": "Vorten",
    "country": "Russia",
-   "points": 7217.93,
-   "basePoints": 7217.93
+   "points": 7212.93,
+   "basePoints": 7212.93
   },
   {
    "place": 7,
@@ -61,8 +61,8 @@
    "id": "13506",
    "name": "SerVax",
    "country": "Ukraine",
-   "points": 7083.78,
-   "basePoints": 6418.2
+   "points": 7080.78,
+   "basePoints": 6415.2
   },
   {
    "place": 8,
@@ -70,8 +70,8 @@
    "id": "13661",
    "name": "kloone",
    "country": "Finland",
-   "points": 6008.11,
-   "basePoints": 6008.11
+   "points": 5999.29,
+   "basePoints": 5999.29
   },
   {
    "place": 9,
@@ -79,8 +79,8 @@
    "id": "3695",
    "name": "Nickname",
    "country": "Russia",
-   "points": 5993.79,
-   "basePoints": 5993.79
+   "points": 5988.57,
+   "basePoints": 5988.57
   },
   {
    "place": 10,
@@ -88,8 +88,8 @@
    "id": "5527",
    "name": "Andreya6",
    "country": "Russia",
-   "points": 5925.59,
-   "basePoints": 5925.59
+   "points": 5924.19,
+   "basePoints": 5924.19
   },
   {
    "place": 11,
@@ -97,8 +97,8 @@
    "id": "13508",
    "name": "w3rty",
    "country": "Russia",
-   "points": 5842.7,
-   "basePoints": 5842.7
+   "points": 5841.7,
+   "basePoints": 5841.7
   },
   {
    "place": 12,
@@ -106,62 +106,62 @@
    "id": "14197",
    "name": "Sharkified",
    "country": "United-States",
-   "points": 5702.35,
-   "basePoints": 5354.35
+   "points": 5696.55,
+   "basePoints": 5348.55
   },
   {
    "place": 13,
-   "oldPlace": 17,
-   "id": "16551",
-   "name": "Rediio",
-   "country": "South-Korea",
-   "points": 5539.64,
-   "basePoints": 5187.64
-  },
-  {
-   "place": 14,
    "oldPlace": 12,
-   "id": "14541",
-   "name": "eastshark",
-   "country": "Spain",
-   "points": 5502.72,
-   "basePoints": 5502.72
-  },
-  {
-   "place": 15,
-   "oldPlace": 13,
    "id": "15566",
    "name": "weyolll3",
    "country": "Spain",
-   "points": 5421.76,
-   "basePoints": 5421.76
+   "points": 5551.95,
+   "basePoints": 5551.95
   },
   {
-   "place": 16,
+   "place": 14,
+   "oldPlace": 13,
+   "id": "14541",
+   "name": "eastshark",
+   "country": "Spain",
+   "points": 5495.71,
+   "basePoints": 5495.71
+  },
+  {
+   "place": 15,
    "oldPlace": 14,
    "id": "14433",
    "name": "Thnnder",
    "country": "United-States",
-   "points": 5372.37,
-   "basePoints": 5372.37
+   "points": 5365.55,
+   "basePoints": 5365.55
   },
   {
-   "place": 17,
+   "place": 16,
    "oldPlace": 16,
    "id": "26548",
    "name": "dovvin_",
    "country": "Poland",
-   "points": 5278.43,
-   "basePoints": 5278.43
+   "points": 5277.43,
+   "basePoints": 5277.43
   },
   {
-   "place": 18,
+   "place": 17,
    "oldPlace": 19,
    "id": "14452",
    "name": "Cookie",
    "country": "United-States",
-   "points": 5278.32,
-   "basePoints": 4742.51
+   "points": 5275.32,
+   "basePoints": 4739.51
+  },
+  {
+   "place": 18,
+   "oldPlace": 17,
+   "id": "16551",
+   "name": "Rediio",
+   "country": "South-Korea",
+   "points": 5183.96,
+   "basePoints": 5183.96
   },
   {
    "place": 19,
@@ -169,8 +169,8 @@
    "id": "5564",
    "name": "roze [GD]",
    "country": "Russia",
-   "points": 4896.12,
-   "basePoints": 4586.35
+   "points": 4893.72,
+   "basePoints": 4583.95
   },
   {
    "place": 20,
@@ -178,35 +178,35 @@
    "id": "22114",
    "name": "Bacon",
    "country": "Kazakhstan",
-   "points": 4818.48,
-   "basePoints": 4818.48
+   "points": 4817.48,
+   "basePoints": 4817.48
   },
   {
    "place": 21,
-   "oldPlace": 21,
-   "id": "16572",
-   "name": "Doggie",
-   "country": "United-States",
-   "points": 4540.85,
-   "basePoints": 4540.85
-  },
-  {
-   "place": 22,
-   "oldPlace": 22,
-   "id": "14521",
-   "name": "xmercurylamp",
-   "country": "Brazil",
-   "points": 4455.64,
-   "basePoints": 4455.64
-  },
-  {
-   "place": 23,
    "oldPlace": 23,
    "id": "14195",
    "name": "pizi",
    "country": "Chile",
-   "points": 4360.53,
-   "basePoints": 4360.53
+   "points": 4712.71,
+   "basePoints": 4352.71
+  },
+  {
+   "place": 22,
+   "oldPlace": 21,
+   "id": "16572",
+   "name": "Doggie",
+   "country": "United-States",
+   "points": 4536.4,
+   "basePoints": 4536.4
+  },
+  {
+   "place": 23,
+   "oldPlace": 22,
+   "id": "14521",
+   "name": "xmercurylamp",
+   "country": "Brazil",
+   "points": 4448.77,
+   "basePoints": 4448.77
   },
   {
    "place": 24,
@@ -214,8 +214,8 @@
    "id": "13503",
    "name": "Taiago",
    "country": "Portugal",
-   "points": 4191.47,
-   "basePoints": 4191.47
+   "points": 4187.05,
+   "basePoints": 4187.05
   },
   {
    "place": 25,
@@ -223,8 +223,8 @@
    "id": "13505",
    "name": "loliklee",
    "country": "Moldova",
-   "points": 4073.65,
-   "basePoints": 4073.65
+   "points": 4069.65,
+   "basePoints": 4069.65
   },
   {
    "place": 26,
@@ -232,8 +232,8 @@
    "id": "6103",
    "name": "Slaughter",
    "country": "Canada",
-   "points": 4065.9,
-   "basePoints": 4065.9
+   "points": 4058.09,
+   "basePoints": 4058.09
   },
   {
    "place": 27,
@@ -241,8 +241,8 @@
    "id": "5577",
    "name": "Serpentical",
    "country": "Unknown",
-   "points": 3801.3,
-   "basePoints": 3801.3
+   "points": 3797.89,
+   "basePoints": 3797.89
   },
   {
    "place": 28,
@@ -250,8 +250,8 @@
    "id": "18719",
    "name": "ChopBlox",
    "country": "Germany",
-   "points": 3799.66,
-   "basePoints": 3799.66
+   "points": 3795.65,
+   "basePoints": 3795.65
   },
   {
    "place": 29,
@@ -259,8 +259,8 @@
    "id": "14462",
    "name": "turtle",
    "country": "United-States",
-   "points": 3753.65,
-   "basePoints": 3753.65
+   "points": 3747.23,
+   "basePoints": 3747.23
   },
   {
    "place": 30,
@@ -268,8 +268,8 @@
    "id": "14485",
    "name": "PoCle",
    "country": "South-Korea",
-   "points": 3746.57,
-   "basePoints": 3746.57
+   "points": 3741.52,
+   "basePoints": 3741.52
   },
   {
    "place": 31,
@@ -277,8 +277,8 @@
    "id": "16578",
    "name": "Mizukii",
    "country": "Germany",
-   "points": 3661.77,
-   "basePoints": 3661.77
+   "points": 3657.76,
+   "basePoints": 3657.76
   },
   {
    "place": 32,
@@ -286,8 +286,8 @@
    "id": "14473",
    "name": "LAMINGTON",
    "country": "Australia",
-   "points": 3591.26,
-   "basePoints": 3591.26
+   "points": 3584.45,
+   "basePoints": 3584.45
   },
   {
    "place": 33,
@@ -295,8 +295,8 @@
    "id": "51317",
    "name": "Cryostazz",
    "country": "France",
-   "points": 3562.52,
-   "basePoints": 3545.25
+   "points": 3561.52,
+   "basePoints": 3544.25
   },
   {
    "place": 34,
@@ -304,8 +304,8 @@
    "id": "11811",
    "name": "XaLVaL",
    "country": "Russia",
-   "points": 3535.65,
-   "basePoints": 3231.53
+   "points": 3533.65,
+   "basePoints": 3229.53
   },
   {
    "place": 35,
@@ -313,8 +313,8 @@
    "id": "14440",
    "name": "Kaza",
    "country": "Romania",
-   "points": 3482.77,
-   "basePoints": 3300.63
+   "points": 3476.91,
+   "basePoints": 3294.77
   },
   {
    "place": 36,
@@ -322,8 +322,8 @@
    "id": "14436",
    "name": "Laniakea",
    "country": "South-Korea",
-   "points": 3476.32,
-   "basePoints": 3476.32
+   "points": 3473.85,
+   "basePoints": 3473.85
   },
   {
    "place": 37,
@@ -331,8 +331,8 @@
    "id": "16529",
    "name": "Albert",
    "country": "United-States",
-   "points": 3458.67,
-   "basePoints": 3458.67
+   "points": 3455.67,
+   "basePoints": 3455.67
   },
   {
    "place": 38,
@@ -340,8 +340,8 @@
    "id": "14544",
    "name": "Hqmy",
    "country": "United-States",
-   "points": 3431.17,
-   "basePoints": 3431.17
+   "points": 3427.39,
+   "basePoints": 3427.39
   },
   {
    "place": 39,
@@ -349,8 +349,8 @@
    "id": "14431",
    "name": "Axinity",
    "country": "Denmark",
-   "points": 3417.86,
-   "basePoints": 3417.86
+   "points": 3413.45,
+   "basePoints": 3413.45
   },
   {
    "place": 40,
@@ -358,8 +358,8 @@
    "id": "14447",
    "name": "Abdieldevil",
    "country": "Peru",
-   "points": 3339.07,
-   "basePoints": 3339.07
+   "points": 3337.07,
+   "basePoints": 3337.07
   },
   {
    "place": 41,
@@ -367,8 +367,8 @@
    "id": "14445",
    "name": "Laysah",
    "country": "United-Kingdom",
-   "points": 3334.45,
-   "basePoints": 3334.45
+   "points": 3330.03,
+   "basePoints": 3330.03
   },
   {
    "place": 42,
@@ -376,17 +376,17 @@
    "id": "14430",
    "name": "Cursed",
    "country": "United-Kingdom",
-   "points": 3291.95,
-   "basePoints": 3033.13
+   "points": 3288.52,
+   "basePoints": 3029.7
   },
   {
    "place": 43,
-   "oldPlace": 49,
+   "oldPlace": 48,
    "id": "14549",
    "name": "Whizkid05",
    "country": "United-Kingdom",
-   "points": 3287.49,
-   "basePoints": 2875.32
+   "points": 3281.43,
+   "basePoints": 2869.26
   },
   {
    "place": 44,
@@ -394,8 +394,8 @@
    "id": "18046",
    "name": "ItzDexii",
    "country": "Ukraine",
-   "points": 3231.16,
-   "basePoints": 2980
+   "points": 3230.16,
+   "basePoints": 2979
   },
   {
    "place": 45,
@@ -403,8 +403,8 @@
    "id": "4825",
    "name": "Tunax",
    "country": "Norway",
-   "points": 3157.87,
-   "basePoints": 3157.87
+   "points": 3154.43,
+   "basePoints": 3154.43
   },
   {
    "place": 46,
@@ -412,8 +412,8 @@
    "id": "14192",
    "name": "donley",
    "country": "Canada",
-   "points": 3126.24,
-   "basePoints": 3126.24
+   "points": 3121.43,
+   "basePoints": 3121.43
   },
   {
    "place": 47,
@@ -421,8 +421,8 @@
    "id": "15864",
    "name": "MeQ8cNv43s6A",
    "country": "Japan",
-   "points": 2995.66,
-   "basePoints": 2995.66
+   "points": 2992.25,
+   "basePoints": 2992.25
   },
   {
    "place": 48,
@@ -430,8 +430,8 @@
    "id": "45796",
    "name": "Komet01",
    "country": "Poland",
-   "points": 2917.29,
-   "basePoints": 2736.2
+   "points": 2914.29,
+   "basePoints": 2733.2
   },
   {
    "place": 49,
@@ -439,17 +439,17 @@
    "id": "14466",
    "name": "ProudGiraffe311",
    "country": "United-States",
-   "points": 2907.63,
-   "basePoints": 2907.63
+   "points": 2904.2,
+   "basePoints": 2904.2
   },
   {
    "place": 50,
-   "oldPlace": 48,
+   "oldPlace": 49,
    "id": "14223",
    "name": "Johnlikesdiamond",
    "country": "United-States",
-   "points": 2875.55,
-   "basePoints": 2875.55
+   "points": 2869.15,
+   "basePoints": 2869.15
   }
  ]
 }
