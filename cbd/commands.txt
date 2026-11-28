@@ -3,13 +3,9 @@
 /try craig0, Thinking Space II 85%
 
 Видео: Pointercrate
-/fulladd sorrow, Trickshot, https://www.youtube.com/watch?v=xd7UuZuj92k
-/try sorrow, Trickshot
+/fulladd Taianomainen, Solar Flare, https://www.youtube.com/watch?v=R2yKonjUuZQ
+/try Taianomainen, Solar Flare
 
 Видео: Pointercrate
-/fulladd Spiderwavee, The Plunge, https://www.youtube.com/watch?v=BJEAwa84n20
-/try Spiderwavee, The Plunge
-
-Видео: GlobalList
-/fulladd zSkay, Renevant, https://www.youtube.com/watch?v=KWVnEh1PfbI
-/try zSkay, Renevant
+/fulladd Jonete2, Edge of Destiny, https://www.youtube.com/watch?v=gWqMC9csZ9s
+/try Jonete2, Edge of Destiny
