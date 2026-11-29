@@ -3919,3 +3919,8 @@
     общие каналы: https://www.youtube.com/@tyhlii_tyshkan
     поглощено: pc73462 (tyhliityshkan), аккаунты: {'pointercrate': [73462]}
 
+===== 2026-11-29 20:47:29 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 32932 (VeloxDasher)
+    общие каналы: https://www.youtube.com/@VeloxDasher
+    поглощено: pc73491 (Velox), аккаунты: {'pointercrate': [73491]}
+
