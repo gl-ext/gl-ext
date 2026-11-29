@@ -71,6 +71,7 @@ jobs:
       # top1+, top1-150, top1-300, top150-300, top301+
       # + отдельный файл suspended (нет accepted, waiting только в топ-150)
       # + dead-videos (рекорды с удалённым/недоступным видео, если включена проверка видео)
+      # + cloud-links (рекорды со ссылкой на Google Drive / Яндекс Диск / MEGA)
       - name: Run scripts/most-waiting.py
         env:
           MIN_SCAN: ${{ inputs.min_scan || '50000' }}
