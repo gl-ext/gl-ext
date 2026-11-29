@@ -5,6 +5,8 @@ most_waiting.py — игроки Global Demonlist по убыванию числ
 За ОДИН проход по всем user_id считаются сразу 5 диапазонов placement:
     top1+, top1-150, top1-300, top150-300, top301+
 На каждый диапазон пишется свой txt-файл: <out>_<диапазон><suffix>.txt
+Отдельный файл <out>_cloud-links<suffix>.txt: рекорды, где ссылка ведёт на Google Drive,
+Яндекс Диск или MEGA (работает всегда, не зависит от --check-videos).
 С --check-videos ещё файл <out>_dead-videos<suffix>.txt: все рекорды, у которых видео
 удалено или недоступно ([УДАЛЕНО], [ПРИВАТНОЕ], HTTP-код). Не включаются [?] и рекорды без ссылки.
 Плюс отдельный файл <out>_suspended<suffix>.txt: игроки, у которых
@@ -28,6 +30,7 @@ most_waiting.py — игроки Global Demonlist по убыванию числ
 """
 import argparse
 import http.client
+import re
 import json
 import sys
 import time
@@ -54,6 +57,7 @@ RANGES = [
 ]
 ONLY_TOP_LIMIT = 150     # для отдельного файла «нет accepted, waiting только в топ-150»
 ONLY_TOP_LABEL = "suspended"
+CLOUD_LABEL = "cloud-links"  # рекорды со ссылкой на Google Drive / Яндекс Диск / MEGA
 DEAD_LABEL = "dead-videos"   # все рекорды с удалённым/недоступным видео (нужен --check-videos)
 # ─────────────────────────────────────
 
@@ -208,6 +212,24 @@ def _check_video(url):
     if 200 <= code < 400:
         return "ok"
     return str(code)
+
+
+CLOUD_HOST_RE = re.compile(
+    r"(^|\.)("
+    r"drive\.google\.com|docs\.google\.com|drive\.usercontent\.google\.com|"   # Google Drive
+    r"disk\.yandex\.[a-z.]+|disk\.360\.yandex\.[a-z.]+|yadi\.sk|"              # Яндекс Диск
+    r"mega\.nz|mega\.io|mega\.co\.nz"                                           # MEGA
+    r")$")
+
+
+def is_cloud_link(url):
+    if not url:
+        return False
+    try:
+        host = (urllib.parse.urlparse(url.strip()).hostname or "").lower()
+    except ValueError:
+        return False
+    return bool(CLOUD_HOST_RE.search(host))
 
 
 def fetch_username(uid):
@@ -385,6 +407,26 @@ def main():
                               "count": len(recs), "records": recs})
         dead_rows.sort(key=lambda r: (-r["count"], r["username"].lower()))
         outputs.append((DEAD_LABEL, f"Рекорды '{STATUS}' с удалённым или недоступным видео", dead_rows))
+
+    # отдельный файл: рекорды со ссылкой на облако (Google Drive / Яндекс Диск / MEGA), без дублей
+    cloud = {}
+    for label, _, rows in outputs:
+        if label == DEAD_LABEL:
+            continue
+        for r in rows:
+            for rec in r["records"]:
+                if is_cloud_link(rec["video_url"]):
+                    c = cloud.setdefault(r["user_id"], {"user_id": r["user_id"],
+                                                        "username": r["username"], "recs": {}})
+                    c["recs"][rec["record_id"]] = rec
+    cloud_rows = []
+    for c in cloud.values():
+        recs = sorted(c["recs"].values(), key=lambda x: x["placement"])
+        cloud_rows.append({"user_id": c["user_id"], "username": c["username"],
+                           "count": len(recs), "records": recs})
+    cloud_rows.sort(key=lambda r: (-r["count"], r["username"].lower()))
+    outputs.append((CLOUD_LABEL, f"Рекорды '{STATUS}' со ссылкой на Google Drive / Яндекс Диск / MEGA",
+                    cloud_rows))
 
     for label, title, rows in outputs:
         lines = [title, ""]
