@@ -234,5 +234,8 @@
 77. id 67214 (id 67214) — 1
      #93 Solar Flare — 100%  [OK] https://youtu.be/wX9xu3-PBVo
 
-78. id 8527 (id 8527) — 1
+78. id 67364 (id 67364) — 1
+     #131 Trickshot — 75%  [OK] https://youtu.be/gwVQ8bizO6k
+
+79. id 8527 (id 8527) — 1
      #25 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
