@@ -42,6 +42,11 @@ on:
         required: false
         default: true
         type: boolean
+      check_channels:
+        description: "Искать рекорды, добавляющие игроку новый/чужой YouTube-канал (по links.json)"
+        required: false
+        default: true
+        type: boolean
       commit_result:
         description: "Закоммитить результат в репозиторий (папка results/)"
         required: false
@@ -68,9 +73,10 @@ jobs:
           python-version: "3.12"
 
       # За один проход по id считаются сразу все 5 диапазонов:
-      # top1+, top1-150, top1-300, top150-300, top301+
+      # top1+, top1-150, top1-300, top150-300, top301+ (лежат в results/tops/)
       # + отдельный файл suspended (нет accepted, waiting только в топ-150)
       # + dead-videos (рекорды с удалённым/недоступным видео, если включена проверка видео)
+      # + new-channels (рекорды, добавляющие игроку новый/чужой YouTube-канал, если включена проверка каналов)
       # + cloud-links (рекорды со ссылкой на Google Drive / Яндекс Диск / MEGA)
       - name: Run scripts/most-waiting.py
         env:
@@ -84,6 +90,7 @@ jobs:
           BASE_URL: ${{ inputs.base_url || '' }}
           # по расписанию inputs пустые — там проверку видео включаем всегда
           CHECK_VIDEOS: ${{ github.event_name == 'schedule' && 'true' || inputs.check_videos }}
+          CHECK_CHANNELS: ${{ github.event_name == 'schedule' && 'true' || inputs.check_channels }}
         run: |
           mkdir -p results
           SUFFIX=""
@@ -97,6 +104,7 @@ jobs:
           if [ "$TOP" != "0" ]; then ARGS+=(--top "$TOP"); fi
           if [ -n "$BASE_URL" ]; then ARGS+=(--base-url "$BASE_URL"); fi
           if [ "$CHECK_VIDEOS" = "true" ]; then ARGS+=(--check-videos); fi
+          if [ "$CHECK_CHANNELS" = "true" ]; then ARGS+=(--check-channels); fi
           echo "python scripts/most-waiting.py ${ARGS[*]}"
           python -u scripts/most-waiting.py "${ARGS[@]}"
 
@@ -112,8 +120,12 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # каждый файл (диапазон) — отдельным коммитом
-          for f in results/most-waiting_*.txt; do
+          # top*-файлы переехали из results/ в results/tops/ — старые копии удаляем отдельным коммитом
+          git rm -q --ignore-unmatch results/most-waiting_top*.txt
+          git diff --cached --quiet || git commit -m "most-waiting: move top* files to results/tops"
+          # каждый файл — отдельным коммитом
+          for f in results/most-waiting_*.txt results/tops/most-waiting_*.txt; do
+            [ -e "$f" ] || continue
             git add "$f"
             git diff --cached --quiet || git commit -m "most-waiting: update $(basename "$f" .txt)"
           done
