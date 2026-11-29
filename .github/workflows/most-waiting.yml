@@ -37,6 +37,11 @@ on:
         description: "База API (пусто = https://api.demonlist.org)"
         required: false
         default: ""
+      check_videos:
+        description: "Проверять, доступны ли видео по ссылкам (OK / УДАЛЕНО / ПРИВАТНОЕ)"
+        required: false
+        default: true
+        type: boolean
       commit_result:
         description: "Закоммитить результат в репозиторий (папка results/)"
         required: false
@@ -65,6 +70,7 @@ jobs:
       # За один проход по id считаются сразу все 5 диапазонов:
       # top1+, top1-150, top1-300, top150-300, top301+
       # + отдельный файл suspended (нет accepted, waiting только в топ-150)
+      # + dead-videos (рекорды с удалённым/недоступным видео, если включена проверка видео)
       - name: Run scripts/most-waiting.py
         env:
           MIN_SCAN: ${{ inputs.min_scan || '50000' }}
@@ -75,6 +81,8 @@ jobs:
           TOP: ${{ inputs.top || '0' }}
           MIN_COUNT: ${{ inputs.min_count || '1' }}
           BASE_URL: ${{ inputs.base_url || '' }}
+          # по расписанию inputs пустые — там проверку видео включаем всегда
+          CHECK_VIDEOS: ${{ github.event_name == 'schedule' && 'true' || inputs.check_videos }}
         run: |
           mkdir -p results
           SUFFIX=""
@@ -87,6 +95,7 @@ jobs:
           if [ "$MIN_COUNT" != "1" ]; then ARGS+=(--min-count "$MIN_COUNT"); fi
           if [ "$TOP" != "0" ]; then ARGS+=(--top "$TOP"); fi
           if [ -n "$BASE_URL" ]; then ARGS+=(--base-url "$BASE_URL"); fi
+          if [ "$CHECK_VIDEOS" = "true" ]; then ARGS+=(--check-videos); fi
           echo "python scripts/most-waiting.py ${ARGS[*]}"
           python -u scripts/most-waiting.py "${ARGS[@]}"
 
