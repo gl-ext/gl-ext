@@ -26,10 +26,19 @@ most_waiting.py — игроки Global Demonlist по убыванию числ
     [?] проверить не удалось. Надёжно работает для YouTube (через oEmbed, без ключа);
     для остальных сайтов успех = [OK], а при ошибке пишется просто HTTP-код, например [404].
 
+С --check-channels (нужен доступ к интернету, links.json берётся с GitHub): для каждого waiting-рекорда
+с YouTube-ссылкой определяется канал (oEmbed) и сверяется с каналами игрока из links.json
+(ключ = id игрока в глобале). Файл <out>_new-channels<suffix>.txt, два раздела (сверху — чужие):
+    1) ЧУЖОЙ КАНАЛ — видео на канале, который в links.json числится за другим игроком;
+    2) НОВЫЙ КАНАЛ — у игрока уже есть каналы, а это видео на новом (первый канал игрока не считается).
+
+Файлы top* лежат в подпапке tops/ рядом с остальными результатами.
+
 Только стандартная библиотека.
 """
 import argparse
 import http.client
+import os
 import re
 import json
 import sys
@@ -58,6 +67,9 @@ RANGES = [
 ONLY_TOP_LIMIT = 150     # для отдельного файла «нет accepted, waiting только в топ-150»
 ONLY_TOP_LABEL = "suspended"
 CLOUD_LABEL = "cloud-links"  # рекорды со ссылкой на Google Drive / Яндекс Диск / MEGA
+NEWCH_LABEL = "new-channels"  # новые/чужие YouTube-каналы (нужен --check-channels)
+TOPS_DIR = "tops"            # подпапка для файлов top* внутри папки результатов
+LINKS_URL = "https://raw.githubusercontent.com/ksojeweu/gd-rating/refs/heads/main/links.json"
 DEAD_LABEL = "dead-videos"   # все рекорды с удалённым/недоступным видео (нужен --check-videos)
 # ─────────────────────────────────────
 
@@ -159,59 +171,137 @@ YT_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.co
 VIDEO_TAGS = {"ok": "[OK]", "deleted": "[УДАЛЕНО]", "private": "[ПРИВАТНОЕ]", "unknown": "[?]"}
 
 
-def _status_of(url, headers, retries=3):
-    """HTTP-статус запроса или None, если так и не удалось получить ответ."""
+def _fetch(url, headers, read_body=False, retries=3):
+    """(HTTP-код, тело или None). Код None — если ответа так и не получили."""
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=20) as r:
-                return r.status
+                body = r.read(200_000).decode("utf-8", "replace") if read_body else None
+                return r.status, body
         except urllib.error.HTTPError as e:
             if e.code == 429 or e.code >= 500:
                 time.sleep(2 * (attempt + 1))
                 continue
-            return e.code
+            return e.code, None
         except ValueError:                 # битая ссылка («unknown url type» и т.п.)
-            return None
+            return None, None
         except (OSError, http.client.HTTPException):   # URLError, таймаут, RemoteDisconnected, обрыв и т.п.
             time.sleep(2 * (attempt + 1))
+    return None, None
+
+
+def norm_channel(url):
+    """Ссылка на YouTube-канал -> ключ для сравнения: '@handle' (в нижнем регистре),
+    'channel/UC...', 'c/имя' или 'user/имя'. Не канал / не YouTube -> None."""
+    if not url or not isinstance(url, str):
+        return None
+    u = url.strip()
+    if "://" not in u:
+        u = "https://" + u
+    try:
+        p = urllib.parse.urlparse(u)
+    except ValueError:
+        return None
+    if (p.hostname or "").lower() not in YT_HOSTS:
+        return None
+    parts = urllib.parse.unquote(p.path).strip("/").split("/")
+    if not parts or not parts[0]:
+        return None
+    if parts[0].startswith("@"):
+        return parts[0].lower()
+    if parts[0] == "channel" and len(parts) > 1:
+        return "channel/" + parts[1]
+    if parts[0] in ("c", "user") and len(parts) > 1:
+        return parts[0] + "/" + parts[1].lower()
     return None
 
 
 def check_video(url):
-    """Обёртка: проверка видео никогда не должна ронять весь прогон."""
+    """Обёртка: проверка видео никогда не должна ронять весь прогон. Возвращает (статус, канал)."""
     try:
         return _check_video(url)
     except Exception:
-        return "unknown"
+        return "unknown", None
 
 
 def _check_video(url):
-    """Возвращает 'ok' | 'deleted' | 'private' | 'unknown' | 'nolink' | HTTP-код строкой (не YouTube)."""
+    """Возвращает (статус, канал):
+    статус — 'ok' | 'deleted' | 'private' | 'unknown' | 'nolink' | HTTP-код строкой (не YouTube);
+    канал — нормализованный ключ канала (только для доступных YouTube-видео), иначе None."""
     if not url:
-        return "nolink"
+        return "nolink", None
     try:
         host = (urllib.parse.urlparse(url).hostname or "").lower()
     except ValueError:
-        return "unknown"
+        return "unknown", None
     headers = {"User-Agent": "Mozilla/5.0 (most-waiting video check)", "Accept": "*/*"}
     if host in YT_HOSTS:
         api = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(url, safe="")
-        code = _status_of(api, headers)
+        code, body = _fetch(api, headers, read_body=True)
         if code == 200:
-            return "ok"
+            channel = None
+            try:
+                channel = norm_channel(json.loads(body).get("author_url"))
+            except (ValueError, AttributeError, TypeError):
+                pass
+            return "ok", channel
         if code == 404:
-            return "deleted"
+            return "deleted", None
         if code in (401, 403):
-            return "private"          # приватное, либо автор запретил встраивание
-        return "unknown"
+            return "private", None    # приватное, либо автор запретил встраивание
+        return "unknown", None
     # не YouTube: успех (2xx/3xx) = OK, при ошибке возвращаем сам HTTP-код числом
-    code = _status_of(url, headers)
+    code, _ = _fetch(url, headers)
     if code is None:
-        return "unknown"
+        return "unknown", None
     if 200 <= code < 400:
-        return "ok"
-    return str(code)
+        return "ok", None
+    return str(code), None
+
+
+def fetch_json(url, retries=5):
+    last = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "most-waiting/3.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except (OSError, http.client.HTTPException, ValueError) as e:
+            last = e
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"{last} для {url}")
+
+
+def load_links(url):
+    """links.json -> (known, owners, names) или None, если не удалось загрузить.
+    known: id игрока -> {ключи его YouTube-каналов}; owners: ключ канала -> {id игроков};
+    names: id игрока -> _name."""
+    try:
+        data = fetch_json(url)
+    except Exception as e:
+        print(f"! links.json не загрузился ({e}) — проверку каналов пропускаю", file=sys.stderr)
+        return None
+    known, owners, names = {}, {}, {}
+    for key, entry in data.items():
+        try:
+            uid = int(key)
+        except ValueError:
+            continue
+        if not isinstance(entry, dict):
+            continue
+        names[uid] = entry.get("_name") or f"id {uid}"
+        ch = entry.get("channels")
+        yt = ch.get("youtube") if isinstance(ch, dict) else []
+        if isinstance(yt, str):
+            yt = [yt]
+        norms = {c for c in (norm_channel(x) for x in (yt or [])) if c}
+        if norms:
+            known[uid] = norms
+            for c in norms:
+                owners.setdefault(c, set()).add(uid)
+    print(f"links.json: игроков {len(names)}, с YouTube-каналами {len(known)}", file=sys.stderr)
+    return known, owners, names
 
 
 CLOUD_HOST_RE = re.compile(
@@ -260,6 +350,9 @@ def main():
                     help="показывать игроков только с N и более подходящих рекордов (1 = все)")
     ap.add_argument("--check-videos", action="store_true",
                     help="проверять, доступно ли видео по ссылке (OK / УДАЛЕНО / ПРИВАТНОЕ)")
+    ap.add_argument("--check-channels", action="store_true",
+                    help="искать waiting-рекорды, добавляющие игроку новый или чужой YouTube-канал")
+    ap.add_argument("--links-url", default=LINKS_URL, help="адрес links.json")
     ap.add_argument("--video-workers", type=int, default=8, help="параллельных проверок видео (8)")
     ap.add_argument("--top", type=int, default=0, help="оставить только N лучших игроков в каждом файле")
     args = ap.parse_args()
@@ -378,17 +471,25 @@ def main():
                     prepare(only_rows)))
 
     # проверка видео: каждая уникальная ссылка проверяется один раз
-    video_state = {}
-    if args.check_videos:
-        urls = sorted({rec["video_url"] for _, _, rows in outputs for r in rows
-                       for rec in r["records"] if rec["video_url"]})
+    video_info = {}                                    # url -> (статус, канал)
+    video_state = {}                                   # url -> статус
+    links = load_links(args.links_url) if args.check_channels else None
+    if args.check_videos or links:
+        urls = {rec["video_url"] for _, _, rows in outputs for r in rows
+                for rec in r["records"] if rec["video_url"]}
+        if links:                                      # каналы смотрим у ВСЕХ waiting-рекордов, не только у выведенных
+            urls |= {rec["video_url"] for r in results for rec in r["records"] if rec["video_url"]}
+        urls = sorted(urls)
         print(f"Проверяю видео: {len(urls)} ссылок", file=sys.stderr)
         with ThreadPoolExecutor(max_workers=args.video_workers) as vpool:
-            video_state = dict(zip(urls, vpool.map(check_video, urls)))
+            video_info = dict(zip(urls, vpool.map(check_video, urls)))
+        video_state = {u: v[0] for u, v in video_info.items()}
         stats = {}
         for st in video_state.values():
             stats[st] = stats.get(st, 0) + 1
         print(f"Видео: {stats}", file=sys.stderr)
+
+    if args.check_videos:
 
         # отдельный файл: все рекорды с удалённым/недоступным видео (без дублей между диапазонами)
         bad = {}
@@ -428,6 +529,14 @@ def main():
     outputs.append((CLOUD_LABEL, f"Рекорды '{STATUS}' со ссылкой на Google Drive / Яндекс Диск / MEGA",
                     cloud_rows))
 
+    top_labels = {range_label(lo, hi) for lo, hi in RANGES}
+    out_dir, out_base = os.path.split(args.out)
+
+    def out_path(label):
+        folder = os.path.join(out_dir, TOPS_DIR) if label in top_labels else out_dir
+        os.makedirs(folder or ".", exist_ok=True)
+        return os.path.join(folder, f"{out_base}_{label}{args.suffix}.txt")
+
     for label, title, rows in outputs:
         lines = [title, ""]
         if failed:
@@ -440,10 +549,73 @@ def main():
                 tag = (VIDEO_TAGS.get(st) or f"[{st}]") if args.check_videos and url and st else ""
                 lines.append(f"     #{rec['placement']} {rec['level']} — {rec['percent']}%  {tag} {url}".rstrip())
             lines.append("")
-        path = f"{args.out}_{label}{args.suffix}.txt"
+        path = out_path(label)
         with open(path, "w", encoding="utf-8") as f:
             f.write("\n".join(lines))
         print(f"{label}: {len(rows)} игроков → {path}", file=sys.stderr)
+
+    # новые / чужие YouTube-каналы (по links.json)
+    if links:
+        known, owners, link_names = links
+        foreign, fresh = {}, {}            # uid -> {канал: {...}}
+        for r in results:
+            uid = r["user_id"]
+            mine = known.get(uid, set())
+            for rec in r["records"]:
+                info = video_info.get(rec["video_url"])
+                ch = info[1] if info else None
+                if not ch or ch in mine:
+                    continue
+                others = owners.get(ch, set()) - {uid}
+                if others:                 # канал числится за другим игроком
+                    slot = foreign.setdefault(uid, {}).setdefault(ch, {"owners": others, "recs": {}})
+                elif mine:                 # у игрока уже есть каналы, это — новый
+                    slot = fresh.setdefault(uid, {}).setdefault(ch, {"recs": {}})
+                else:                      # первый канал игрока — не считается
+                    continue
+                slot["recs"][rec["record_id"]] = rec
+
+        missing = sorted((set(foreign) | set(fresh)) - set(names))
+        if missing:
+            with ThreadPoolExecutor(max_workers=args.video_workers) as npool:
+                names.update(zip(missing, npool.map(fetch_username, missing)))
+
+        def yt_url(ch):
+            return "https://www.youtube.com/" + ch
+
+        def section(title, data, kind):
+            rows = sorted(((uid, chans, sum(len(c["recs"]) for c in chans.values()))
+                           for uid, chans in data.items()),
+                          key=lambda x: (-x[2], names[x[0]].lower()))
+            lines = ["═" * 8 + f" {title} " + "═" * 8, f"(игроков: {len(rows)})", ""]
+            if not rows:
+                lines += ["— нет —", ""]
+            for i, (uid, chans, total) in enumerate(rows, 1):
+                head = f"{i}. {names[uid]} (id {uid}) — {total}"
+                if kind == "fresh":
+                    head += "; уже известные каналы: " + ", ".join(yt_url(c) for c in sorted(known[uid]))
+                lines.append(head)
+                for ch, c in sorted(chans.items()):
+                    if kind == "foreign":
+                        who = ", ".join(f"{link_names.get(o, 'id ' + str(o))} (id {o})"
+                                        for o in sorted(c["owners"]))
+                        lines.append(f"   чужой канал {yt_url(ch)} — принадлежит: {who}")
+                    else:
+                        lines.append(f"   новый канал {yt_url(ch)}")
+                    for rec in sorted(c["recs"].values(), key=lambda x: x["placement"]):
+                        lines.append(f"     #{rec['placement']} {rec['level']} — {rec['percent']}%  {rec['video_url']}")
+                lines.append("")
+            return lines
+
+        lines = [f"Рекорды '{STATUS}', добавляющие игроку YouTube-канал (сверка с links.json)", ""]
+        if failed:
+            lines += [f"НЕ проверены (ошибки API): {failed}", ""]
+        lines += section("ЧУЖОЙ КАНАЛ — видео на канале другого игрока", foreign, "foreign")
+        lines += section("НОВЫЙ КАНАЛ — у игрока уже есть другие каналы, а это видео на новом", fresh, "fresh")
+        path = out_path(NEWCH_LABEL)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("\n".join(lines))
+        print(f"{NEWCH_LABEL}: чужих {len(foreign)}, новых {len(fresh)} игроков → {path}", file=sys.stderr)
 
     print("Готово", file=sys.stderr)
 
