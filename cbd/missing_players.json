@@ -1,7 +1,6 @@
 {
   "users": {
-    "2880": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""]]},
-    "2881": {"nick": "Pux", "country_code": null, "gdr_id": "pc66114", "records": [["Gaggatrondra", 100, ""]]},
-    "2882": {"nick": "file", "country_code": "DE", "gdr_id": "pc71297", "records": [["Edge of Destiny", 100, ""]]}
+    "2885": {"nick": "muffinbear14", "country_code": "US", "gdr_id": "pc73417", "records": [["CHIL", 100, ""]]},
+    "2886": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""]]}
   }
 }
