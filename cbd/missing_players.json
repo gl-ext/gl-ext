@@ -1,6 +1,8 @@
 {
   "users": {
-    "2885": {"nick": "muffinbear14", "country_code": "US", "gdr_id": "pc73417", "records": [["CHIL", 100, ""]]},
-    "2886": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""]]}
+    "2888": {"nick": "Rina1n", "country_code": "KR", "gdr_id": "pc51251", "records": [["Eyes in the Water", 100, ""], ["UNKNOWN", 100, ""], ["SUPERHATEMEWORLD", 100, ""]]},
+    "2889": {"nick": "SoySalvaa35", "country_code": "ES", "gdr_id": "8308", "records": [["Tartarus", 100, ""], ["The Golden", 100, ""], ["Crimson Planet", 100, ""]]},
+    "2890": {"nick": "Cabe", "country_code": null, "gdr_id": "pc72411", "records": [["Sonic Wave Infinity", 100, ""], ["UNKNOWN", 100, ""]]},
+    "2891": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""]]}
   }
 }
