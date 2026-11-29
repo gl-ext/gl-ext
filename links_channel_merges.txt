@@ -3914,3 +3914,8 @@
     общие каналы: https://www.youtube.com/@Infg2653
     поглощено: pc73473 (InfGG2045), аккаунты: {'pointercrate': [73473]}
 
+===== 2026-11-29 07:46:42 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 29676 (tyhlii_tyshkan)
+    общие каналы: https://www.youtube.com/@tyhlii_tyshkan
+    поглощено: pc73462 (tyhliityshkan), аккаунты: {'pointercrate': [73462]}
+
