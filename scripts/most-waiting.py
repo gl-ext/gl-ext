@@ -5,6 +5,8 @@ most_waiting.py — игроки Global Demonlist по убыванию числ
 За ОДИН проход по всем user_id считаются сразу 5 диапазонов placement:
     top1+, top1-150, top1-300, top150-300, top301+
 На каждый диапазон пишется свой txt-файл: <out>_<диапазон><suffix>.txt
+С --check-videos ещё файл <out>_dead-videos<suffix>.txt: все рекорды, у которых видео
+удалено или недоступно ([УДАЛЕНО], [ПРИВАТНОЕ], HTTP-код). Не включаются [?] и рекорды без ссылки.
 Плюс отдельный файл <out>_suspended<suffix>.txt: игроки, у которых
 НЕТ ни одного accepted-рекорда, а все waiting-рекорды — только в топ-150.
 
@@ -16,6 +18,11 @@ most_waiting.py — игроки Global Demonlist по убыванию числ
 Таблица лидеров не используется: user_id перебираются подряд (1, 2, 3, ...),
 для каждого вызывается user/record/list. Перебор заканчивается, когда подряд
 встретилось --stop-after (100) id без игрока/рекордов, но не раньше --min-scan (50000).
+
+С --check-videos у каждой ссылки в итоговых файлах проверяется, доступно ли видео:
+    [OK] доступно, [УДАЛЕНО] не найдено, [ПРИВАТНОЕ] закрыто/встраивание отключено,
+    [?] проверить не удалось. Надёжно работает для YouTube (через oEmbed, без ключа);
+    для остальных сайтов успех = [OK], а при ошибке пишется просто HTTP-код, например [404].
 
 Только стандартная библиотека.
 """
@@ -46,6 +53,7 @@ RANGES = [
 ]
 ONLY_TOP_LIMIT = 150     # для отдельного файла «нет accepted, waiting только в топ-150»
 ONLY_TOP_LABEL = "suspended"
+DEAD_LABEL = "dead-videos"   # все рекорды с удалённым/недоступным видео (нужен --check-videos)
 # ─────────────────────────────────────
 
 
@@ -141,6 +149,58 @@ def scan_user(uid):
     return total > 0, waiting, accepted
 
 
+YT_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com",
+            "youtu.be", "www.youtu.be", "youtube-nocookie.com", "www.youtube-nocookie.com"}
+VIDEO_TAGS = {"ok": "[OK]", "deleted": "[УДАЛЕНО]", "private": "[ПРИВАТНОЕ]", "unknown": "[?]"}
+
+
+def _status_of(url, headers, retries=3):
+    """HTTP-статус запроса или None, если так и не удалось получить ответ."""
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return r.status
+        except urllib.error.HTTPError as e:
+            if e.code == 429 or e.code >= 500:
+                time.sleep(2 * (attempt + 1))
+                continue
+            return e.code
+        except ValueError:                 # битая ссылка («unknown url type» и т.п.)
+            return None
+        except (urllib.error.URLError, TimeoutError):
+            time.sleep(2 * (attempt + 1))
+    return None
+
+
+def check_video(url):
+    """Возвращает 'ok' | 'deleted' | 'private' | 'unknown' | 'nolink' | HTTP-код строкой (не YouTube)."""
+    if not url:
+        return "nolink"
+    try:
+        host = (urllib.parse.urlparse(url).hostname or "").lower()
+    except ValueError:
+        return "unknown"
+    headers = {"User-Agent": "Mozilla/5.0 (most-waiting video check)", "Accept": "*/*"}
+    if host in YT_HOSTS:
+        api = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(url, safe="")
+        code = _status_of(api, headers)
+        if code == 200:
+            return "ok"
+        if code == 404:
+            return "deleted"
+        if code in (401, 403):
+            return "private"          # приватное, либо автор запретил встраивание
+        return "unknown"
+    # не YouTube: успех (2xx/3xx) = OK, при ошибке возвращаем сам HTTP-код числом
+    code = _status_of(url, headers)
+    if code is None:
+        return "unknown"
+    if 200 <= code < 400:
+        return "ok"
+    return str(code)
+
+
 def fetch_username(uid):
     try:
         resp = http_get(USER_ENDPOINT, {"user_id": uid})
@@ -167,6 +227,9 @@ def main():
     ap.add_argument("--suffix", default="", help="суффикс в конце имени файла (перед .txt)")
     ap.add_argument("--min-count", type=int, default=1,
                     help="показывать игроков только с N и более подходящих рекордов (1 = все)")
+    ap.add_argument("--check-videos", action="store_true",
+                    help="проверять, доступно ли видео по ссылке (OK / УДАЛЕНО / ПРИВАТНОЕ)")
+    ap.add_argument("--video-workers", type=int, default=8, help="параллельных проверок видео (8)")
     ap.add_argument("--top", type=int, default=0, help="оставить только N лучших игроков в каждом файле")
     args = ap.parse_args()
 
@@ -269,32 +332,67 @@ def main():
                        for row in rows})
         names = dict(zip(need, pool.map(fetch_username, need)))
 
-    def write_txt(label, title, rows):
+    def prepare(rows):
         for row in rows:
             row["username"] = names[row["user_id"]]
         rows.sort(key=lambda r: (-r["count"], r["username"].lower()))
-        if args.top:
-            rows = rows[:args.top]
+        return rows[:args.top] if args.top else rows
+
+    outputs = []                                       # (label, title, rows)
+    for (lo, hi), rows in per_range.items():
+        label = range_label(lo, hi)
+        outputs.append((label, f"Рекорды со статусом '{STATUS}', {label}", prepare(rows)))
+    outputs.append((ONLY_TOP_LABEL,
+                    f"Игроки без accepted-рекордов, у которых все '{STATUS}' — только в топ-{ONLY_TOP_LIMIT}",
+                    prepare(only_rows)))
+
+    # проверка видео: каждая уникальная ссылка проверяется один раз
+    video_state = {}
+    if args.check_videos:
+        urls = sorted({rec["video_url"] for _, _, rows in outputs for r in rows
+                       for rec in r["records"] if rec["video_url"]})
+        print(f"Проверяю видео: {len(urls)} ссылок", file=sys.stderr)
+        with ThreadPoolExecutor(max_workers=args.video_workers) as vpool:
+            video_state = dict(zip(urls, vpool.map(check_video, urls)))
+        stats = {}
+        for st in video_state.values():
+            stats[st] = stats.get(st, 0) + 1
+        print(f"Видео: {stats}", file=sys.stderr)
+
+        # отдельный файл: все рекорды с удалённым/недоступным видео (без дублей между диапазонами)
+        bad = {}
+        for _, _, rows in outputs:
+            for r in rows:
+                for rec in r["records"]:
+                    st = video_state.get(rec["video_url"])
+                    if st and st not in ("ok", "unknown"):
+                        b = bad.setdefault(r["user_id"], {"user_id": r["user_id"],
+                                                          "username": r["username"], "recs": {}})
+                        b["recs"][rec["record_id"]] = rec
+        dead_rows = []
+        for b in bad.values():
+            recs = sorted(b["recs"].values(), key=lambda x: x["placement"])
+            dead_rows.append({"user_id": b["user_id"], "username": b["username"],
+                              "count": len(recs), "records": recs})
+        dead_rows.sort(key=lambda r: (-r["count"], r["username"].lower()))
+        outputs.append((DEAD_LABEL, f"Рекорды '{STATUS}' с удалённым или недоступным видео", dead_rows))
+
+    for label, title, rows in outputs:
         lines = [title, ""]
         if failed:
             lines += [f"НЕ проверены (ошибки API): {failed}", ""]
         for i, r in enumerate(rows, 1):
             lines.append(f"{i}. {r['username']} (id {r['user_id']}) — {r['count']}")
             for rec in r["records"]:
-                lines.append(f"     #{rec['placement']} {rec['level']} — {rec['percent']}%  {rec['video_url'] or ''}")
+                url = rec["video_url"] or ""
+                st = video_state.get(url)
+                tag = (VIDEO_TAGS.get(st) or f"[{st}]") if args.check_videos and url and st else ""
+                lines.append(f"     #{rec['placement']} {rec['level']} — {rec['percent']}%  {tag} {url}".rstrip())
             lines.append("")
         path = f"{args.out}_{label}{args.suffix}.txt"
         with open(path, "w", encoding="utf-8") as f:
             f.write("\n".join(lines))
         print(f"{label}: {len(rows)} игроков → {path}", file=sys.stderr)
-
-    for (lo, hi), rows in per_range.items():
-        label = range_label(lo, hi)
-        write_txt(label, f"Рекорды со статусом '{STATUS}', {label}", rows)
-
-    write_txt(ONLY_TOP_LABEL,
-              f"Игроки без accepted-рекордов, у которых все '{STATUS}' — только в топ-{ONLY_TOP_LIMIT}",
-              only_rows)
 
     print("Готово", file=sys.stderr)
 
