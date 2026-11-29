@@ -2,12 +2,13 @@
 """
 most_waiting.py — игроки Global Demonlist по убыванию числа рекордов со статусом waiting.
 
+За ОДИН проход по всем user_id считаются сразу 5 диапазонов placement:
+    top1+, top1-150, top1-300, top150-300, top301+
+На каждый диапазон пишется свой txt-файл: <out>_<диапазон><suffix>.txt
+
 Примеры:
-    python most_waiting.py                 # все уровни
-    python most_waiting.py 301             # топ 301 и ниже (301+)
-    python most_waiting.py 151 300         # от топ 151 до топ 300
-    python most_waiting.py 1 150 --status accepted
-    python most_waiting.py --min-count 10            # только игроки, у которых 10+ таких рекордов
+    python most_waiting.py
+    python most_waiting.py --min-count 10
     python most_waiting.py --start 1000 --end 2000   # быстрая проверка: только id 1000..2000
 
 Таблица лидеров не используется: user_id перебираются подряд (1, 2, 3, ...),
@@ -31,7 +32,21 @@ RECORDS_ENDPOINT = "user/record/list"
 USER_ENDPOINT = "user/get"
 PAGE_LIMIT = 50          # максимум у user/record/list
 API_TOKEN = ""           # если нужна авторизация: "Bearer ..."
+STATUS = "waiting"       # единственный нужный статус
+
+# диапазоны placement: (нижняя граница, верхняя граница включительно или None = без ограничения)
+RANGES = [
+    (1, None),
+    (1, 150),
+    (1, 300),
+    (150, 300),
+    (301, None),
+]
 # ─────────────────────────────────────
+
+
+def range_label(lo, hi):
+    return f"top{lo}+" if hi is None else f"top{lo}-{hi}"
 
 
 class NoSuchUser(Exception):
@@ -46,7 +61,7 @@ def http_get(path, params=None, retries=5):
     url = f"{BASE_URL.rstrip('/')}/{path}"
     if params:
         url += "?" + urllib.parse.urlencode(params)
-    headers = {"User-Agent": "most-waiting/2.0", "Accept": "application/json"}
+    headers = {"User-Agent": "most-waiting/3.0", "Accept": "application/json"}
     if API_TOKEN:
         headers["Authorization"] = API_TOKEN
     last = None
@@ -81,13 +96,13 @@ def in_range(placement, lo, hi):
     return placement is not None and placement >= lo and (hi is None or placement <= hi)
 
 
-def scan_user(uid, status, lo, hi):
+def scan_user(uid):
     """
-    Возвращает (exists, matched):
+    Возвращает (exists, waiting):
       exists  — у id есть игрок с рекордами (для условия остановки),
-      matched — подходящие записи.
+      waiting — ВСЕ его рекорды со статусом waiting (по диапазонам делим потом).
     """
-    matched = []
+    waiting = []
     offset = 0
     total = 0
     while True:
@@ -99,11 +114,11 @@ def scan_user(uid, status, lo, hi):
         records = data.get("records") or []
         total = data.get("total_count", total) or 0
         for rec in records:
-            if rec.get("status") != status:
+            if rec.get("status") != STATUS:
                 continue
             lvl = rec.get("level") or {}
-            if in_range(lvl.get("placement"), lo, hi):
-                matched.append({
+            if lvl.get("placement") is not None:
+                waiting.append({
                     "record_id": rec.get("id"),
                     "level": lvl.get("name"),
                     "placement": lvl.get("placement"),
@@ -113,8 +128,8 @@ def scan_user(uid, status, lo, hi):
         offset += PAGE_LIMIT
         if not records or offset >= total:
             break
-    matched.sort(key=lambda r: r["placement"])
-    return total > 0, matched
+    waiting.sort(key=lambda r: r["placement"])
+    return total > 0, waiting
 
 
 def fetch_username(uid):
@@ -130,11 +145,6 @@ def fetch_username(uid):
 
 def main():
     ap = argparse.ArgumentParser(description="Игроки по убыванию числа рекордов в статусе waiting")
-    ap.add_argument("min_place", type=int, nargs="?", default=1,
-                    help="нижняя граница placement (если указан только он — это 'N и ниже', т.е. N+)")
-    ap.add_argument("max_place", type=int, nargs="?", default=None,
-                    help="верхняя граница placement (включительно)")
-    ap.add_argument("--status", default="waiting", choices=["waiting", "accepted", "rejected"])
     ap.add_argument("--base-url", help="база API, если отличается от https://api.demonlist.org")
     ap.add_argument("--min-scan", type=int, default=50000, help="не останавливаться раньше этого id (50000)")
     ap.add_argument("--stop-after", type=int, default=100, help="сколько пустых id подряд = конец (100)")
@@ -144,26 +154,22 @@ def main():
     ap.add_argument("--retry-rounds", type=int, default=5,
                     help="сколько раз повторно проверять id, которые не удалось проверить (5)")
     ap.add_argument("--workers", type=int, default=16, help="параллельных запросов (16)")
-    ap.add_argument("--out", default="most_waiting", help="имя файла без расширения")
-    ap.add_argument("--format", choices=["json", "txt", "both"], default="both")
+    ap.add_argument("--out", default="most-waiting", help="префикс файлов (без расширения)")
+    ap.add_argument("--suffix", default="", help="суффикс в конце имени файла (перед .txt)")
     ap.add_argument("--min-count", type=int, default=1,
                     help="показывать игроков только с N и более подходящих рекордов (1 = все)")
-    ap.add_argument("--top", type=int, default=0, help="оставить только N лучших игроков")
+    ap.add_argument("--top", type=int, default=0, help="оставить только N лучших игроков в каждом файле")
     args = ap.parse_args()
 
     global BASE_URL
     if args.base_url:
         BASE_URL = args.base_url
 
-    lo, hi = args.min_place, args.max_place
-    if hi is not None and hi < lo:
-        sys.exit("max_place не может быть меньше min_place")
-    range_label = f"top{lo}+" if hi is None else f"top{lo}-{hi}"
     if args.end and args.end < args.start:
         sys.exit("--end не может быть меньше --start")
 
     chunk = max(args.workers * 8, 64)
-    results = []
+    results = []                                       # {"user_id", "records": [все waiting]}
     empty_streak = 0
     scanned = 0
     errors_in_row = 0
@@ -179,7 +185,7 @@ def main():
                 last_id = min(last_id, args.end)       # не выходим за --end
             ids = list(range(next_id, last_id + 1))
             next_id = last_id + 1
-            futs = [(uid, pool.submit(scan_user, uid, args.status, lo, hi)) for uid in ids]
+            futs = [(uid, pool.submit(scan_user, uid)) for uid in ids]
             for uid, fut in futs:                      # разбираем строго по порядку id
                 try:
                     exists, recs = fut.result()
@@ -198,7 +204,7 @@ def main():
                 else:
                     empty_streak += 1
                 if recs:
-                    results.append({"user_id": uid, "username": None, "count": len(recs), "records": recs})
+                    results.append({"user_id": uid, "records": recs})
                 if uid >= args.min_scan and empty_streak >= args.stop_after:
                     print(f"Конец: {empty_streak} пустых id подряд, последний проверенный id {uid}",
                           file=sys.stderr)
@@ -206,7 +212,7 @@ def main():
                     break
             if args.end and next_id > args.end:        # весь диапазон пройден
                 finished = True
-            print(f"  проверено {scanned} id (до {next_id - 1}), найдено игроков: {len(results)}, "
+            print(f"  проверено {scanned} id (до {next_id - 1}), игроков с waiting: {len(results)}, "
                   f"{time.time() - t0:.0f}с", file=sys.stderr)
 
         # повторная проверка id, которые не удалось проверить (429 и т.п.)
@@ -218,7 +224,7 @@ def main():
                   file=sys.stderr)
             time.sleep(pause)
             still_failed = []
-            futs = [(uid, pool.submit(scan_user, uid, args.status, lo, hi)) for uid in failed]
+            futs = [(uid, pool.submit(scan_user, uid)) for uid in failed]
             for uid, fut in futs:
                 try:
                     exists, recs = fut.result()
@@ -226,41 +232,47 @@ def main():
                     still_failed.append(uid)
                     continue
                 if recs:
-                    results.append({"user_id": uid, "username": None, "count": len(recs), "records": recs})
+                    results.append({"user_id": uid, "records": recs})
             failed = still_failed
         if failed:
             print(f"Не удалось проверить {len(failed)} id: {failed}", file=sys.stderr)
 
-        # оставляем только игроков, у которых рекордов не меньше --min-count
-        # (до запроса ников — так лишних запросов к API меньше)
-        results = [r for r in results if r["count"] >= args.min_count]
+        # делим по диапазонам, отсекаем по --min-count (до запроса ников)
+        per_range = {}
+        for lo, hi in RANGES:
+            rows = []
+            for r in results:
+                recs = [x for x in r["records"] if in_range(x["placement"], lo, hi)]
+                if recs and len(recs) >= args.min_count:
+                    rows.append({"user_id": r["user_id"], "count": len(recs), "records": recs})
+            per_range[(lo, hi)] = rows
 
-        # ники — только для тех, кто попал в результат
-        for r, name in zip(results, pool.map(fetch_username, [r["user_id"] for r in results])):
-            r["username"] = name
+        # ники — один раз для всех, кто попал хотя бы в один диапазон
+        need = sorted({row["user_id"] for rows in per_range.values() for row in rows})
+        names = dict(zip(need, pool.map(fetch_username, need)))
 
-    results.sort(key=lambda r: (-r["count"], r["username"].lower()))
-    if args.top:
-        results = results[:args.top]
+    for (lo, hi), rows in per_range.items():
+        label = range_label(lo, hi)
+        for row in rows:
+            row["username"] = names[row["user_id"]]
+        rows.sort(key=lambda r: (-r["count"], r["username"].lower()))
+        if args.top:
+            rows = rows[:args.top]
 
-    if args.format in ("json", "both"):
-        with open(f"{args.out}.json", "w", encoding="utf-8") as f:
-            json.dump({"status": args.status, "range": range_label, "failed_ids": failed, "players": results},
-                      f, ensure_ascii=False, indent=2)
-
-    if args.format in ("txt", "both"):
-        lines = [f"Рекорды со статусом '{args.status}', {range_label}", ""]
+        lines = [f"Рекорды со статусом '{STATUS}', {label}", ""]
         if failed:
             lines += [f"НЕ проверены (ошибки API): {failed}", ""]
-        for i, r in enumerate(results, 1):
+        for i, r in enumerate(rows, 1):
             lines.append(f"{i}. {r['username']} (id {r['user_id']}) — {r['count']}")
             for rec in r["records"]:
                 lines.append(f"     #{rec['placement']} {rec['level']} — {rec['percent']}%  {rec['video_url'] or ''}")
             lines.append("")
-        with open(f"{args.out}.txt", "w", encoding="utf-8") as f:
+        path = f"{args.out}_{label}{args.suffix}.txt"
+        with open(path, "w", encoding="utf-8") as f:
             f.write("\n".join(lines))
+        print(f"{label}: {len(rows)} игроков → {path}", file=sys.stderr)
 
-    print(f"Готово: {len(results)} игроков → {args.out}.json / {args.out}.txt", file=sys.stderr)
+    print("Готово", file=sys.stderr)
 
 
 if __name__ == "__main__":
