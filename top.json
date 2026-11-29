@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:14:11.760Z",
+ "generated": "2026-11-29T21:47:30.394Z",
  "users": [
   {
    "place": 1,
@@ -102,15 +102,6 @@
   },
   {
    "place": 12,
-   "oldPlace": 15,
-   "id": "14197",
-   "name": "Sharkified",
-   "country": "United-States",
-   "points": 5696.55,
-   "basePoints": 5348.55
-  },
-  {
-   "place": 13,
    "oldPlace": 12,
    "id": "15566",
    "name": "weyolll3",
@@ -119,7 +110,7 @@
    "basePoints": 5551.95
   },
   {
-   "place": 14,
+   "place": 13,
    "oldPlace": 13,
    "id": "14541",
    "name": "eastshark",
@@ -128,13 +119,22 @@
    "basePoints": 5495.71
   },
   {
-   "place": 15,
+   "place": 14,
    "oldPlace": 14,
    "id": "14433",
    "name": "Thnnder",
    "country": "United-States",
    "points": 5365.55,
    "basePoints": 5365.55
+  },
+  {
+   "place": 15,
+   "oldPlace": 15,
+   "id": "14197",
+   "name": "Sharkified",
+   "country": "United-States",
+   "points": 5348.55,
+   "basePoints": 5348.55
   },
   {
    "place": 16,
@@ -147,15 +147,6 @@
   },
   {
    "place": 17,
-   "oldPlace": 19,
-   "id": "14452",
-   "name": "Cookie",
-   "country": "United-States",
-   "points": 5275.32,
-   "basePoints": 4739.51
-  },
-  {
-   "place": 18,
    "oldPlace": 17,
    "id": "16551",
    "name": "Rediio",
@@ -164,7 +155,7 @@
    "basePoints": 5183.96
   },
   {
-   "place": 19,
+   "place": 18,
    "oldPlace": 20,
    "id": "5564",
    "name": "roze [GD]",
@@ -173,13 +164,22 @@
    "basePoints": 4583.95
   },
   {
-   "place": 20,
+   "place": 19,
    "oldPlace": 18,
    "id": "22114",
    "name": "Bacon",
    "country": "Kazakhstan",
    "points": 4817.48,
    "basePoints": 4817.48
+  },
+  {
+   "place": 20,
+   "oldPlace": 19,
+   "id": "14452",
+   "name": "Cookie",
+   "country": "United-States",
+   "points": 4739.51,
+   "basePoints": 4739.51
   },
   {
    "place": 21,
