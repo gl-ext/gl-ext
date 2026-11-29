@@ -27,6 +27,7 @@ most_waiting.py — игроки Global Demonlist по убыванию числ
 Только стандартная библиотека.
 """
 import argparse
+import http.client
 import json
 import sys
 import time
@@ -96,7 +97,7 @@ def http_get(path, params=None, retries=5):
             else:
                 limited = False
                 time.sleep(1.5 * (attempt + 1))    # 5xx — подождать и повторить
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        except (OSError, http.client.HTTPException, json.JSONDecodeError) as e:
             last = str(e)
             time.sleep(1.5 * (attempt + 1))
     if limited:
@@ -168,12 +169,20 @@ def _status_of(url, headers, retries=3):
             return e.code
         except ValueError:                 # битая ссылка («unknown url type» и т.п.)
             return None
-        except (urllib.error.URLError, TimeoutError):
+        except (OSError, http.client.HTTPException):   # URLError, таймаут, RemoteDisconnected, обрыв и т.п.
             time.sleep(2 * (attempt + 1))
     return None
 
 
 def check_video(url):
+    """Обёртка: проверка видео никогда не должна ронять весь прогон."""
+    try:
+        return _check_video(url)
+    except Exception:
+        return "unknown"
+
+
+def _check_video(url):
     """Возвращает 'ok' | 'deleted' | 'private' | 'unknown' | 'nolink' | HTTP-код строкой (не YouTube)."""
     if not url:
         return "nolink"
