@@ -5,6 +5,8 @@ most_waiting.py — игроки Global Demonlist по убыванию числ
 За ОДИН проход по всем user_id считаются сразу 5 диапазонов placement:
     top1+, top1-150, top1-300, top150-300, top301+
 На каждый диапазон пишется свой txt-файл: <out>_<диапазон><suffix>.txt
+Плюс отдельный файл <out>_suspended<suffix>.txt: игроки, у которых
+НЕТ ни одного accepted-рекорда, а все waiting-рекорды — только в топ-150.
 
 Примеры:
     python most_waiting.py
@@ -39,9 +41,11 @@ RANGES = [
     (1, None),
     (1, 150),
     (1, 300),
-    (151, 300),
+    (150, 300),
     (301, None),
 ]
+ONLY_TOP_LIMIT = 150     # для отдельного файла «нет accepted, waiting только в топ-150»
+ONLY_TOP_LABEL = "suspended"
 # ─────────────────────────────────────
 
 
@@ -99,21 +103,26 @@ def in_range(placement, lo, hi):
 def scan_user(uid):
     """
     Возвращает (exists, waiting):
-      exists  — у id есть игрок с рекордами (для условия остановки),
-      waiting — ВСЕ его рекорды со статусом waiting (по диапазонам делим потом).
+      exists   — у id есть игрок с рекордами (для условия остановки),
+      waiting  — ВСЕ его рекорды со статусом waiting (по диапазонам делим потом),
+      accepted — сколько у него рекордов со статусом accepted.
     """
     waiting = []
+    accepted = 0
     offset = 0
     total = 0
     while True:
         try:
             resp = http_get(RECORDS_ENDPOINT, {"user_id": uid, "limit": PAGE_LIMIT, "offset": offset})
         except NoSuchUser:
-            return False, []
+            return False, [], 0
         data = resp.get("data") or {}
         records = data.get("records") or []
         total = data.get("total_count", total) or 0
         for rec in records:
+            if rec.get("status") == "accepted":
+                accepted += 1
+                continue
             if rec.get("status") != STATUS:
                 continue
             lvl = rec.get("level") or {}
@@ -129,7 +138,7 @@ def scan_user(uid):
         if not records or offset >= total:
             break
     waiting.sort(key=lambda r: r["placement"])
-    return total > 0, waiting
+    return total > 0, waiting, accepted
 
 
 def fetch_username(uid):
@@ -188,7 +197,7 @@ def main():
             futs = [(uid, pool.submit(scan_user, uid)) for uid in ids]
             for uid, fut in futs:                      # разбираем строго по порядку id
                 try:
-                    exists, recs = fut.result()
+                    exists, recs, acc = fut.result()
                     errors_in_row = 0
                 except Exception as e:
                     failed.append(uid)                 # запомним, проверим ещё раз в конце
@@ -204,7 +213,7 @@ def main():
                 else:
                     empty_streak += 1
                 if recs:
-                    results.append({"user_id": uid, "records": recs})
+                    results.append({"user_id": uid, "records": recs, "accepted": acc})
                 if uid >= args.min_scan and empty_streak >= args.stop_after:
                     print(f"Конец: {empty_streak} пустых id подряд, последний проверенный id {uid}",
                           file=sys.stderr)
@@ -227,12 +236,12 @@ def main():
             futs = [(uid, pool.submit(scan_user, uid)) for uid in failed]
             for uid, fut in futs:
                 try:
-                    exists, recs = fut.result()
+                    exists, recs, acc = fut.result()
                 except Exception:
                     still_failed.append(uid)
                     continue
                 if recs:
-                    results.append({"user_id": uid, "records": recs})
+                    results.append({"user_id": uid, "records": recs, "accepted": acc})
             failed = still_failed
         if failed:
             print(f"Не удалось проверить {len(failed)} id: {failed}", file=sys.stderr)
@@ -247,19 +256,26 @@ def main():
                     rows.append({"user_id": r["user_id"], "count": len(recs), "records": recs})
             per_range[(lo, hi)] = rows
 
+        # отдельный список: ни одного accepted и все waiting — только в топ-150
+        only_rows = []
+        for r in results:
+            if r["accepted"] == 0 and all(x["placement"] <= ONLY_TOP_LIMIT for x in r["records"]):
+                if len(r["records"]) >= args.min_count:
+                    only_rows.append({"user_id": r["user_id"], "count": len(r["records"]),
+                                      "records": r["records"]})
+
         # ники — один раз для всех, кто попал хотя бы в один диапазон
-        need = sorted({row["user_id"] for rows in per_range.values() for row in rows})
+        need = sorted({row["user_id"] for rows in list(per_range.values()) + [only_rows]
+                       for row in rows})
         names = dict(zip(need, pool.map(fetch_username, need)))
 
-    for (lo, hi), rows in per_range.items():
-        label = range_label(lo, hi)
+    def write_txt(label, title, rows):
         for row in rows:
             row["username"] = names[row["user_id"]]
         rows.sort(key=lambda r: (-r["count"], r["username"].lower()))
         if args.top:
             rows = rows[:args.top]
-
-        lines = [f"Рекорды со статусом '{STATUS}', {label}", ""]
+        lines = [title, ""]
         if failed:
             lines += [f"НЕ проверены (ошибки API): {failed}", ""]
         for i, r in enumerate(rows, 1):
@@ -271,6 +287,14 @@ def main():
         with open(path, "w", encoding="utf-8") as f:
             f.write("\n".join(lines))
         print(f"{label}: {len(rows)} игроков → {path}", file=sys.stderr)
+
+    for (lo, hi), rows in per_range.items():
+        label = range_label(lo, hi)
+        write_txt(label, f"Рекорды со статусом '{STATUS}', {label}", rows)
+
+    write_txt(ONLY_TOP_LABEL,
+              f"Игроки без accepted-рекордов, у которых все '{STATUS}' — только в топ-{ONLY_TOP_LIMIT}",
+              only_rows)
 
     print("Готово", file=sys.stderr)
 
