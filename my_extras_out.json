@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T03:06:48.253Z",
+  "generated": "2026-11-30T13:33:24.447Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -11,95 +11,91 @@
       [3449,26,"Azure Flare",100,"",null,null,null,"my_extras",376,0]
     ],
     "700": [
-      [2236,154,"The Golden",100,"",77,null,null,"my_extras",4.6,1.78],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
-      [1578,226,"Thinking Space",100,"",null,null,null,"my_extras",1.8,0]
+      [2236,155,"The Golden",100,"",77,null,null,"my_extras",4.6,1.78],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
+      [1578,227,"Thinking Space",100,"",null,null,null,"my_extras",1.8,0]
     ],
     "951": [
-      [2685,110,"The Yangire",100,"",null,null,null,"my_extras",45,0],
-      [2236,154,"The Golden",100,"",null,null,null,"my_extras",4.6,0]
+      [2685,111,"The Yangire",100,"",null,null,null,"my_extras",44,0],
+      [2236,155,"The Golden",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "997": [
       [3458,36,"METROPOLIS",100,"",null,null,null,"my_extras",336,0]
     ],
     "1491": [
-      [2843,106,"The Plunge",87,"",null,null,null,"my_extras",20.83,0]
+      [2843,107,"The Plunge",87,"",null,null,null,"my_extras",20.4,0]
     ],
     "2080": [
       [2656,35,"Acheron",76,"",null,null,null,"my_extras",129.27,0]
     ],
     "2383": [
-      [1754,140,"Tartarus",100,"",48,null,null,"my_extras",15,3.82]
-    ],
-    "3011": [
-      [2577,136,"Sonic Wave Infinity",100,"",null,null,null,"my_extras",19,0],
-      [1952,233,"Trotil",100,"",null,null,null,"my_extras",1.4,0]
+      [1754,141,"Tartarus",100,"",48,null,null,"my_extras",14,3.57]
     ],
     "3232": [
-      [1732,66,"Sakupen Circles",100,"",null,null,null,"my_extras",152,0]
+      [1732,67,"Sakupen Circles",100,"",null,null,null,"my_extras",144,0]
     ],
     "3383": [
-      [2485,65,"Firework",61,"",null,null,null,"my_extras",45.45,0],
-      [1934,97,"walter white",87,"",66,null,null,"my_extras",24.86,17.61]
+      [2485,66,"Firework",61,"",null,null,null,"my_extras",43.18,0],
+      [1934,98,"walter white",87,"",66,null,null,"my_extras",24.43,17.3]
     ],
     "3606": [
       [2656,35,"Acheron",92,"",72,null,null,"my_extras",157.6,122.19]
     ],
     "3631": [
-      [1754,140,"Tartarus",100,"",null,null,null,"my_extras",15,0]
+      [1754,141,"Tartarus",100,"",null,null,null,"my_extras",14,0]
     ],
     "3640": [
-      [1915,139,"The Wonder of You",100,"",null,null,null,"my_extras",16,0],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
+      [1915,140,"The Wonder of You",100,"",null,null,null,"my_extras",15,0],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "3648": [
-      [2296,232,"Renevant",100,"",null,null,null,"my_extras",1.4,0],
-      [2018,275,"Shardscapes",100,"",null,null,null,"my_extras",0.98,0]
+      [2296,233,"Renevant",100,"",null,null,null,"my_extras",1.4,0],
+      [2018,276,"Shardscapes",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "3667": [
       [2659,30,"Avernus",49,"",null,null,null,"my_extras",91.76,0]
     ],
     "3683": [
-      [1748,45,"Slaughterhouse",95,"",81,null,null,"my_extras",142.68,117.07]
+      [1748,46,"Slaughterhouse",95,"",81,null,null,"my_extras",140.78,115.51]
     ],
     "3685": [
-      [2485,65,"Firework",94,"",null,null,null,"my_extras",75.45,0]
+      [2485,66,"Firework",94,"",null,null,null,"my_extras",71.68,0]
     ],
     "3686": [
       [2873,25,"andromeda",57,"",null,null,null,"my_extras",103.26,0],
-      [1748,45,"Slaughterhouse",95,"",null,null,null,"my_extras",142.68,0]
+      [1748,46,"Slaughterhouse",95,"",null,null,null,"my_extras",140.78,0]
     ],
     "3700": [
       [3096,34,"Defeated Circles",54,"",null,null,null,"my_extras",100.33,0]
     ],
     "3723": [
-      [2235,180,"Kenos",100,"",null,null,null,"my_extras",3.8,0]
+      [2235,181,"Kenos",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "3729": [
       [2659,30,"Avernus",77,"",49,null,null,"my_extras",141.18,91.76]
     ],
     "4387": [
-      [3061,86,"Sevvend Clubstep",100,"",null,null,null,"my_extras",69,0],
-      [2563,115,"ORDINARY",100,"",null,null,null,"my_extras",40,0]
+      [3061,87,"Sevvend Clubstep",100,"",null,null,null,"my_extras",68,0],
+      [2563,116,"ORDINARY",100,"",null,null,null,"my_extras",39,0]
     ],
     "4964": [
-      [2563,115,"ORDINARY",83,"",82,null,null,"my_extras",16,15.75]
+      [2563,116,"ORDINARY",83,"",82,null,null,"my_extras",15.6,15.36]
     ],
     "5469": [
       [2656,35,"Acheron",89,"",null,null,null,"my_extras",152.29,0],
-      [1963,89,"Deadlier Clubstep",64,"",null,null,null,"my_extras",20.71,0]
+      [1963,90,"Deadlier Clubstep",64,"",null,null,null,"my_extras",20.4,0]
     ],
     "5531": [
       [2660,8,"Tidal Wave",74,"",null,null,null,"my_extras",255.35,0]
     ],
     "5532": [
-      [1732,66,"Sakupen Circles",67,"",null,null,null,"my_extras",39.15,0]
+      [1732,67,"Sakupen Circles",67,"",null,null,null,"my_extras",37.09,0]
     ],
     "5534": [
-      [2655,47,"KOCMOC",85,"",null,null,null,"my_extras",116.8,0]
+      [2655,48,"KOCMOC",85,"",null,null,null,"my_extras",115.2,0]
     ],
     "5563": [
-      [2707,199,"Judgement Knights",100,"",null,null,null,"my_extras",3,0]
+      [2707,200,"Judgement Knights",100,"",null,null,null,"my_extras",3,0]
     ],
     "5564": [
       [2660,8,"Tidal Wave",87,"",null,null,null,"my_extras",309.77,0]
@@ -117,8 +113,8 @@
       [1706,33,"Abyss of Darkness",78,"",null,null,null,"my_extras",134.28,0]
     ],
     "5602": [
-      [2236,154,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
-      [1746,183,"Aerial Gleam",100,"",null,null,null,"my_extras",3.4,0]
+      [2236,155,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
+      [1746,184,"Aerial Gleam",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "5609": [
       [3368,19,"Ashley Wave Trials",93,"",null,null,null,"my_extras",199.32,0]
@@ -132,200 +128,201 @@
     "5730": [
       [1706,33,"Abyss of Darkness",77,"",null,null,null,"my_extras",132.39,0],
       [2656,35,"Acheron",83,"",75,null,null,"my_extras",141.67,127.5],
-      [2050,74,"poocubed",88,"",77,null,null,"my_extras",39.16,34.32]
+      [2050,75,"poocubed",88,"",77,null,null,"my_extras",35.6,31.2]
     ],
     "5781": [
-      [1788,177,"THE ROCK HOUSE",100,"",null,null,null,"my_extras",3.8,0]
+      [1788,178,"THE ROCK HOUSE",100,"",null,null,null,"my_extras",3.8,0]
     ],
     "5782": [
-      [1981,78,"Saul Goodman",100,"",null,null,null,"my_extras",77,0]
+      [1981,79,"Saul Goodman",100,"",null,null,null,"my_extras",76,0]
     ],
     "5814": [
-      [1981,78,"Saul Goodman",59,"",null,null,null,"my_extras",21.39,0],
-      [2236,154,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
-      [2296,232,"Renevant",100,"",null,null,null,"my_extras",1.4,0],
-      [2285,287,"Omega Interface",100,"",null,null,null,"my_extras",0.97,0]
+      [1981,79,"Saul Goodman",59,"",null,null,null,"my_extras",21.11,0],
+      [2236,155,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
+      [2296,233,"Renevant",100,"",null,null,null,"my_extras",1.4,0],
+      [2285,288,"Omega Interface",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "5827": [
-      [2843,106,"The Plunge",100,"",null,null,null,"my_extras",49,0],
-      [3286,186,"IMPERIAL",100,"",null,null,null,"my_extras",3.4,0],
-      [1783,235,"Sky Shredder",100,"",null,null,null,"my_extras",1.4,0]
+      [2843,107,"The Plunge",100,"",null,null,null,"my_extras",48,0],
+      [3286,187,"IMPERIAL",100,"",null,null,null,"my_extras",3.4,0],
+      [1783,236,"Sky Shredder",100,"",null,null,null,"my_extras",1.4,0]
     ],
     "5879": [
-      [1732,66,"Sakupen Circles",76,"",68,null,null,"my_extras",49.52,40.3]
+      [1732,67,"Sakupen Circles",76,"",68,null,null,"my_extras",46.91,38.18]
     ],
     "5963": [
-      [1748,45,"Slaughterhouse",64,"",null,null,null,"my_extras",85.98,0]
+      [1748,46,"Slaughterhouse",64,"",null,null,null,"my_extras",84.83,0]
     ],
     "6090": [
       [2656,35,"Acheron",100,"",null,null,null,"my_extras",340,0]
     ],
     "6192": [
-      [1732,66,"Sakupen Circles",100,"",68,null,null,"my_extras",152,40.3]
+      [1732,67,"Sakupen Circles",100,"",68,null,null,"my_extras",144,38.18]
     ],
     "6257": [
-      [2050,74,"poocubed",51,"",null,null,null,"my_extras",22.88,0],
-      [3354,131,"Trickshot",100,"",null,null,null,"my_extras",24,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0],
-      [2307,242,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
+      [2050,75,"poocubed",51,"",null,null,null,"my_extras",20.8,0],
+      [3354,132,"Trickshot",100,"",null,null,null,"my_extras",23,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0],
+      [2307,243,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
     ],
     "6349": [
-      [3286,186,"IMPERIAL",100,"",null,null,null,"my_extras",3.4,0]
+      [3286,187,"IMPERIAL",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "6358": [
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0],
-      [2304,280,"Amalgam",100,"",null,null,null,"my_extras",0.98,0]
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0],
+      [2304,281,"Amalgam",100,"",null,null,null,"my_extras",0.98,0],
+      [2285,288,"Omega Interface",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "6384": [
-      [2202,273,"Twilight",100,"",null,null,null,"my_extras",0.98,0]
+      [2202,274,"Twilight",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "6421": [
-      [2285,287,"Omega Interface",100,"",null,null,null,"my_extras",0.97,0]
+      [2285,288,"Omega Interface",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "6455": [
       [2656,35,"Acheron",95,"",null,null,null,"my_extras",162.92,0]
     ],
     "6542": [
-      [2307,242,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
+      [2307,243,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
     ],
     "6565": [
-      [2843,106,"The Plunge",100,"",65,null,null,"my_extras",49,14.09]
+      [2843,107,"The Plunge",100,"",65,null,null,"my_extras",48,13.8]
     ],
     "6577": [
       [1706,33,"Abyss of Darkness",89,"",null,null,null,"my_extras",155.09,0]
     ],
     "6597": [
-      [1893,182,"Henken",100,"",null,null,null,"my_extras",3.4,0],
-      [2307,242,"Crimson Planet",100,"",null,null,null,"my_extras",1,0],
-      [2711,265,"Rigel",100,"",null,null,null,"my_extras",0.99,0]
+      [1893,183,"Henken",100,"",null,null,null,"my_extras",3.4,0],
+      [2307,243,"Crimson Planet",100,"",null,null,null,"my_extras",1,0],
+      [2711,266,"Rigel",100,"",null,null,null,"my_extras",0.99,0]
     ],
     "6607": [
-      [1748,45,"Slaughterhouse",81,"",null,null,null,"my_extras",117.07,0]
+      [1748,46,"Slaughterhouse",81,"",null,null,null,"my_extras",115.51,0]
     ],
     "6615": [
-      [1732,66,"Sakupen Circles",68,"",null,null,null,"my_extras",40.3,0],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
+      [1732,67,"Sakupen Circles",68,"",null,null,null,"my_extras",38.18,0],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "6617": [
       [3368,19,"Ashley Wave Trials",100,"",null,null,null,"my_extras",420,0]
     ],
     "6619": [
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "6620": [
-      [2655,47,"KOCMOC",76,"",66,null,null,"my_extras",98.03,77.17],
-      [1746,183,"Aerial Gleam",100,"",null,null,null,"my_extras",3.4,0]
+      [2655,48,"KOCMOC",76,"",66,null,null,"my_extras",96.69,76.11],
+      [1746,184,"Aerial Gleam",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "6638": [
-      [2550,113,"Decks Dark",83,"",null,null,null,"my_extras",16.9,0]
+      [2550,114,"Decks Dark",83,"",null,null,null,"my_extras",16.5,0]
     ],
     "6757": [
-      [2458,200,"Crackhead Circles",100,"",null,null,null,"my_extras",3,0]
+      [2458,201,"Crackhead Circles",100,"",null,null,null,"my_extras",2.6,0]
     ],
     "6786": [
       [3278,13,"Quanteuse processing",84,"",49,null,null,"my_extras",233.18,147.27],
       [2653,21,"Silent clubstep",62,"",null,null,null,"my_extras",141.65,0]
     ],
     "6800": [
-      [3061,86,"Sevvend Clubstep",89,"",null,null,null,"my_extras",30.39,0]
+      [3061,87,"Sevvend Clubstep",89,"",null,null,null,"my_extras",29.95,0]
     ],
     "6839": [
-      [2485,65,"Firework",88,"",75,null,null,"my_extras",70,58.18]
+      [2485,66,"Firework",88,"",75,null,null,"my_extras",66.5,55.27]
     ],
     "6858": [
-      [1733,144,"UNKNOWN",100,"",null,null,null,"my_extras",11,0]
+      [1733,145,"UNKNOWN",100,"",null,null,null,"my_extras",10,0]
     ],
     "6942": [
-      [1981,78,"Saul Goodman",86,"",61,null,null,"my_extras",32.94,22.24],
-      [2307,242,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
+      [1981,79,"Saul Goodman",86,"",61,null,null,"my_extras",32.51,21.96],
+      [2307,243,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
     ],
     "6975": [
-      [2236,154,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
-      [2458,200,"Crackhead Circles",100,"",null,null,null,"my_extras",3,0],
-      [1995,227,"Cold Sweat",100,"",null,null,null,"my_extras",1.8,0],
-      [1952,233,"Trotil",100,"",null,null,null,"my_extras",1.4,0]
+      [2236,155,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
+      [2458,201,"Crackhead Circles",100,"",null,null,null,"my_extras",2.6,0],
+      [1995,228,"Cold Sweat",100,"",null,null,null,"my_extras",1.8,0],
+      [1952,234,"Trotil",100,"",null,null,null,"my_extras",1.4,0]
     ],
     "7043": [
-      [1748,45,"Slaughterhouse",100,"",null,null,null,"my_extras",300,0],
-      [2655,47,"KOCMOC",82,"",null,null,null,"my_extras",110.54,0]
+      [1748,46,"Slaughterhouse",100,"",null,null,null,"my_extras",296,0],
+      [2655,48,"KOCMOC",82,"",null,null,null,"my_extras",109.03,0]
     ],
     "7138": [
-      [2235,180,"Kenos",100,"",null,null,null,"my_extras",3.8,0]
+      [2235,181,"Kenos",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "7146": [
-      [2050,74,"poocubed",98,"",null,null,null,"my_extras",43.56,0]
+      [2050,75,"poocubed",98,"",null,null,null,"my_extras",39.6,0]
     ],
     "7147": [
-      [1586,204,"Esfera",100,"",null,null,null,"my_extras",2.6,0]
+      [1586,205,"Esfera",100,"",null,null,null,"my_extras",2.6,0]
     ],
     "7215": [
-      [2658,69,"Through The Gates",93,"",null,null,null,"my_extras",56.32,0]
+      [2658,70,"Through The Gates",93,"",null,null,null,"my_extras",52.8,0]
     ],
     "7787": [
       [2656,35,"Acheron",62,"",null,null,null,"my_extras",104.48,0]
     ],
     "7939": [
-      [2050,74,"poocubed",92,"",null,null,null,"my_extras",40.92,0]
+      [2050,75,"poocubed",92,"",null,null,null,"my_extras",37.2,0]
     ],
     "8053": [
       [3320,22,"Penumbral",92,"",null,null,null,"my_extras",181.09,0]
     ],
     "8166": [
-      [1750,51,"Deimos",60,"",null,null,null,"my_extras",74.33,0]
+      [1750,52,"Deimos",60,"",null,null,null,"my_extras",72.14,0]
     ],
     "8415": [
       [2656,35,"Acheron",89,"",null,null,null,"my_extras",152.29,0],
-      [2050,74,"poocubed",100,"",null,null,null,"my_extras",88,0],
-      [3061,86,"Sevvend Clubstep",100,"",null,null,null,"my_extras",69,0],
-      [2537,124,"Climax",100,"",null,null,null,"my_extras",31,0]
+      [2050,75,"poocubed",100,"",null,null,null,"my_extras",80,0],
+      [3061,87,"Sevvend Clubstep",100,"",null,null,null,"my_extras",68,0],
+      [2537,125,"Climax",100,"",null,null,null,"my_extras",30,0]
     ],
     "8695": [
-      [2485,65,"Firework",88,"",null,null,null,"my_extras",70,0],
-      [1749,145,"Delta",100,"",null,null,null,"my_extras",10,0],
-      [2236,154,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
-      [2707,199,"Judgement Knights",100,"",null,null,null,"my_extras",3,0]
+      [2485,66,"Firework",88,"",null,null,null,"my_extras",66.5,0],
+      [1749,146,"Delta",100,"",null,null,null,"my_extras",9,0],
+      [2236,155,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
+      [2707,200,"Judgement Knights",100,"",null,null,null,"my_extras",3,0]
     ],
     "8806": [
-      [1732,66,"Sakupen Circles",100,"",81,null,null,"my_extras",152,55.27]
+      [1732,67,"Sakupen Circles",100,"",81,null,null,"my_extras",144,52.36]
     ],
     "8848": [
-      [1748,45,"Slaughterhouse",90,"",null,null,null,"my_extras",133.54,0]
+      [1748,46,"Slaughterhouse",90,"",null,null,null,"my_extras",131.76,0]
     ],
     "8884": [
-      [3286,186,"IMPERIAL",100,"",null,null,null,"my_extras",3.4,0],
-      [2458,200,"Crackhead Circles",100,"",null,null,null,"my_extras",3,0]
+      [3286,187,"IMPERIAL",100,"",null,null,null,"my_extras",3.4,0],
+      [2458,201,"Crackhead Circles",100,"",null,null,null,"my_extras",2.6,0]
     ],
     "8973": [
       [3226,4,"Thinking Space II",81,"",65,null,null,"my_extras",323.53,220]
     ],
     "9590": [
-      [2707,199,"Judgement Knights",100,"",null,null,null,"my_extras",3,0]
+      [2707,200,"Judgement Knights",100,"",null,null,null,"my_extras",3,0]
     ],
     "9804": [
-      [2854,95,"Collapse",100,"",null,null,null,"my_extras",60,0],
-      [2296,232,"Renevant",100,"",null,null,null,"my_extras",1.4,0]
+      [2854,96,"Collapse",100,"",null,null,null,"my_extras",59,0],
+      [2296,233,"Renevant",100,"",null,null,null,"my_extras",1.4,0]
     ],
     "9812": [
-      [2485,65,"Firework",100,"",null,null,null,"my_extras",160,0],
-      [2296,232,"Renevant",100,"",null,null,null,"my_extras",1.4,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [2485,66,"Firework",100,"",null,null,null,"my_extras",152,0],
+      [2296,233,"Renevant",100,"",null,null,null,"my_extras",1.4,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "10433": [
       [2656,35,"Acheron",95,"",61,null,null,"my_extras",162.92,102.71]
     ],
     "10783": [
-      [2485,65,"Firework",76,"",null,null,null,"my_extras",59.09,0],
-      [2050,74,"poocubed",77,"",null,null,null,"my_extras",34.32,0]
+      [2485,66,"Firework",76,"",null,null,null,"my_extras",56.14,0],
+      [2050,75,"poocubed",77,"",null,null,null,"my_extras",31.2,0]
     ],
     "11811": [
       [3226,4,"Thinking Space II",78,"",null,null,null,"my_extras",304.12,0]
     ],
     "12473": [
-      [3228,75,"Hazard Duty Pay",61,"",null,null,null,"my_extras",23.48,0],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
+      [3228,76,"Hazard Duty Pay",61,"",null,null,null,"my_extras",23.18,0],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "12632": [
-      [3434,153,"l o v e",100,"",null,null,null,"my_extras",4.6,0]
+      [3434,154,"l o v e",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "12714": [
       [2657,38,"Tunnel of Despair",93,"",null,null,null,"my_extras",150.33,0]
@@ -334,7 +331,7 @@
       [1706,33,"Abyss of Darkness",97,"",null,null,null,"my_extras",170.22,0]
     ],
     "13301": [
-      [1981,78,"Saul Goodman",57,"",null,null,null,"my_extras",20.53,0]
+      [1981,79,"Saul Goodman",57,"",null,null,null,"my_extras",20.27,0]
     ],
     "13506": [
       [2976,5,"Amethyst",69,"",null,null,null,"my_extras",313.22,0],
@@ -344,12 +341,12 @@
       [1706,33,"Abyss of Darkness",90,"",null,null,null,"my_extras",156.98,0]
     ],
     "13712": [
-      [2535,80,"The Hallucination",100,"",null,null,null,"my_extras",75,0]
+      [2535,81,"The Hallucination",100,"",null,null,null,"my_extras",74,0]
     ],
     "14052": [
-      [1578,226,"Thinking Space",100,"",null,null,null,"my_extras",1.8,0],
-      [2006,259,"RUST",100,"",null,null,null,"my_extras",0.99,0],
-      [1551,291,"BarbarosFinaleFinale",100,"",null,null,null,"my_extras",0.97,0]
+      [1578,227,"Thinking Space",100,"",null,null,null,"my_extras",1.8,0],
+      [2006,260,"RUST",100,"",null,null,null,"my_extras",0.99,0],
+      [1551,292,"BarbarosFinaleFinale",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "14137": [
       [1706,33,"Abyss of Darkness",77,"",null,null,null,"my_extras",132.39,0]
@@ -361,19 +358,19 @@
       [2656,35,"Acheron",89,"",86,null,null,"my_extras",152.29,146.98]
     ],
     "14215": [
-      [1724,39,"Kyouki",61,"",null,null,null,"my_extras",100.44,0]
+      [1724,40,"Kyouki",61,"",null,null,null,"my_extras",99.2,0]
     ],
     "14247": [
       [3275,23,"Subsuming Vortex",96,"",73,null,null,"my_extras",185.44,119.82]
     ],
     "14266": [
-      [2285,287,"Omega Interface",100,"",null,null,null,"my_extras",0.97,0]
+      [2285,288,"Omega Interface",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "14375": [
-      [1748,45,"Slaughterhouse",75,"",null,null,null,"my_extras",106.1,0]
+      [1748,46,"Slaughterhouse",75,"",null,null,null,"my_extras",104.68,0]
     ],
     "14400": [
-      [1748,45,"Slaughterhouse",79,"",null,null,null,"my_extras",113.41,0]
+      [1748,46,"Slaughterhouse",79,"",null,null,null,"my_extras",111.9,0]
     ],
     "14429": [
       [2659,30,"Avernus",77,"",null,null,null,"my_extras",141.18,0]
@@ -385,7 +382,7 @@
       [3429,10,"Antarctic Lights",66,"",null,null,null,"my_extras",182.14,0]
     ],
     "14449": [
-      [1748,45,"Slaughterhouse",90,"",null,null,null,"my_extras",133.54,0]
+      [1748,46,"Slaughterhouse",90,"",null,null,null,"my_extras",131.76,0]
     ],
     "14460": [
       [2659,30,"Avernus",57,"",null,null,null,"my_extras",105.88,0]
@@ -394,30 +391,27 @@
       [2687,31,"Spectre",85,"",null,null,null,"my_extras",143.39,0]
     ],
     "14517": [
-      [1724,39,"Kyouki",98,"",null,null,null,"my_extras",160.38,0]
+      [1724,40,"Kyouki",98,"",null,null,null,"my_extras",158.4,0]
     ],
     "14520": [
-      [1750,51,"Deimos",87,"",null,null,null,"my_extras",117.02,0]
+      [1750,52,"Deimos",87,"",null,null,null,"my_extras",113.58,0]
     ],
     "14549": [
       [2684,11,"Nullscapes",83,"",null,null,null,"my_extras",243.6,0],
       [2713,12,"BOOBAWAMBA",60,"",null,null,null,"my_extras",168.57,0]
     ],
     "14643": [
-      [2688,68,"KOSETSU",83,"",null,null,null,"my_extras",55.35,0]
+      [2688,69,"KOSETSU",83,"",null,null,null,"my_extras",52.09,0]
     ],
     "14715": [
       [2873,25,"andromeda",72,"",null,null,null,"my_extras",134.24,0],
       [2656,35,"Acheron",98,"",null,null,null,"my_extras",168.23,0]
     ],
-    "14800": [
-      [3281,55,"CHIL",100,"",null,null,null,"my_extras",240,0]
-    ],
     "15022": [
       [2928,18,"Every End",82,"",null,null,null,"my_extras",181.84,0]
     ],
     "15324": [
-      [1748,45,"Slaughterhouse",80,"",null,null,null,"my_extras",115.24,0]
+      [1748,46,"Slaughterhouse",80,"",null,null,null,"my_extras",113.71,0]
     ],
     "15791": [
       [2809,28,"Anathema",83,"",null,null,null,"my_extras",144.22,0]
@@ -433,23 +427,23 @@
     ],
     "16829": [
       [2653,21,"Silent clubstep",65,"",36,null,null,"my_extras",146.22,102.05],
-      [2050,74,"poocubed",80,"",null,null,null,"my_extras",35.64,0],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
-      [1707,251,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
+      [2050,75,"poocubed",80,"",null,null,null,"my_extras",32.4,0],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
+      [1707,252,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
     ],
     "16903": [
-      [2485,65,"Firework",79,"",null,null,null,"my_extras",61.82,0],
-      [2688,68,"KOSETSU",70,"",null,null,null,"my_extras",45.07,0],
-      [1981,78,"Saul Goodman",68,"",null,null,null,"my_extras",25.24,0]
+      [2485,66,"Firework",79,"",null,null,null,"my_extras",58.73,0],
+      [2688,69,"KOSETSU",70,"",null,null,null,"my_extras",42.42,0],
+      [1981,79,"Saul Goodman",68,"",null,null,null,"my_extras",24.91,0]
     ],
     "16971": [
-      [2050,74,"poocubed",100,"",null,null,null,"my_extras",88,0]
+      [2050,75,"poocubed",100,"",null,null,null,"my_extras",80,0]
     ],
     "16996": [
-      [1981,78,"Saul Goodman",100,"",null,null,null,"my_extras",77,0]
+      [1981,79,"Saul Goodman",100,"",null,null,null,"my_extras",76,0]
     ],
     "17004": [
-      [2050,74,"poocubed",92,"",null,null,null,"my_extras",40.92,0]
+      [2050,75,"poocubed",92,"",null,null,null,"my_extras",37.2,0]
     ],
     "17030": [
       [2653,21,"Silent clubstep",64,"",null,null,null,"my_extras",144.69,0]
@@ -457,14 +451,10 @@
     "17043": [
       [2928,18,"Every End",61,"",null,null,null,"my_extras",134.69,0]
     ],
-    "17075": [
-      [1740,158,"Oblivion",100,"",null,null,null,"my_extras",4.6,0],
-      [1746,183,"Aerial Gleam",100,"",null,null,null,"my_extras",3.4,0]
-    ],
     "17106": [
-      [2050,74,"poocubed",60,"",null,null,null,"my_extras",26.84,0],
-      [1981,78,"Saul Goodman",88,"",null,null,null,"my_extras",33.79,0],
-      [2535,80,"The Hallucination",81,"",null,null,null,"my_extras",31.25,0]
+      [2050,75,"poocubed",60,"",null,null,null,"my_extras",24.4,0],
+      [1981,79,"Saul Goodman",88,"",null,null,null,"my_extras",33.36,0],
+      [2535,81,"The Hallucination",81,"",null,null,null,"my_extras",30.83,0]
     ],
     "17204": [
       [2653,21,"Silent clubstep",51,"",null,null,null,"my_extras",124.89,0]
@@ -473,12 +463,12 @@
       [2656,35,"Acheron",72,"",61,null,null,"my_extras",122.19,102.71]
     ],
     "17282": [
-      [1733,144,"UNKNOWN",100,"",null,null,null,"my_extras",11,0]
+      [1733,145,"UNKNOWN",100,"",null,null,null,"my_extras",10,0]
     ],
     "17465": [
       [2656,35,"Acheron",83,"",58,null,null,"my_extras",141.67,97.4],
-      [1748,45,"Slaughterhouse",75,"",null,null,null,"my_extras",106.1,0],
-      [2050,74,"poocubed",100,"",69,null,null,"my_extras",88,30.8]
+      [1748,46,"Slaughterhouse",75,"",null,null,null,"my_extras",104.68,0],
+      [2050,75,"poocubed",100,"",69,null,null,"my_extras",80,28]
     ],
     "17526": [
       [3368,19,"Ashley Wave Trials",65,"",null,null,null,"my_extras",149.49,0]
@@ -487,30 +477,30 @@
       [2657,38,"Tunnel of Despair",92,"",81,null,null,"my_extras",148.06,123]
     ],
     "17714": [
-      [2843,106,"The Plunge",73,"",null,null,null,"my_extras",16.54,0],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [2843,107,"The Plunge",73,"",null,null,null,"my_extras",16.2,0],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "17731": [
-      [1733,144,"UNKNOWN",100,"",null,null,null,"my_extras",11,0]
+      [1733,145,"UNKNOWN",100,"",null,null,null,"my_extras",10,0]
     ],
     "17785": [
-      [2287,228,"Promethean",100,"",null,null,null,"my_extras",1.8,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0],
-      [2307,242,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
+      [2287,229,"Promethean",100,"",null,null,null,"my_extras",1.8,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0],
+      [2307,243,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
     ],
     "17910": [
-      [1733,144,"UNKNOWN",100,"",null,null,null,"my_extras",11,0],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0],
-      [1707,251,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [1733,145,"UNKNOWN",100,"",null,null,null,"my_extras",10,0],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0],
+      [1707,252,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "18012": [
-      [2563,115,"ORDINARY",100,"",null,null,null,"my_extras",40,0],
-      [1733,144,"UNKNOWN",100,"",95,null,null,"my_extras",11,5.21],
-      [2236,154,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [2563,116,"ORDINARY",100,"",null,null,null,"my_extras",39,0],
+      [1733,145,"UNKNOWN",100,"",95,null,null,"my_extras",10,4.74],
+      [2236,155,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "18046": [
       [2660,8,"Tidal Wave",73,"",null,null,null,"my_extras",251.16,0]
@@ -519,7 +509,7 @@
       [3275,23,"Subsuming Vortex",80,"",null,null,null,"my_extras",139.79,0]
     ],
     "18311": [
-      [1748,45,"Slaughterhouse",79,"",null,null,null,"my_extras",113.41,0]
+      [1748,46,"Slaughterhouse",79,"",null,null,null,"my_extras",111.9,0]
     ],
     "18649": [
       [3226,4,"Thinking Space II",77,"",null,null,null,"my_extras",297.65,0],
@@ -529,151 +519,142 @@
       [2653,21,"Silent clubstep",66,"",null,null,null,"my_extras",147.74,0]
     ],
     "18903": [
-      [2843,106,"The Plunge",100,"",null,null,null,"my_extras",49,0],
-      [1733,144,"UNKNOWN",100,"",null,null,null,"my_extras",11,0]
-    ],
-    "19006": [
-      [2692,141,"Waterfall",100,"",null,null,null,"my_extras",14,0]
+      [2843,107,"The Plunge",100,"",null,null,null,"my_extras",48,0],
+      [1733,145,"UNKNOWN",100,"",null,null,null,"my_extras",10,0]
     ],
     "19032": [
       [2653,21,"Silent clubstep",65,"",null,null,null,"my_extras",146.22,0],
       [3320,22,"Penumbral",96,"",null,null,null,"my_extras",189.61,0]
     ],
     "19066": [
-      [1724,39,"Kyouki",98,"",null,null,null,"my_extras",160.38,0]
+      [1724,40,"Kyouki",98,"",null,null,null,"my_extras",158.4,0]
     ],
     "19219": [
-      [3353,193,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0]
+      [3353,194,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0]
     ],
     "19309": [
-      [2083,102,"Mayhem",100,"",null,null,null,"my_extras",53,0],
-      [1725,215,"Widestep",100,"",null,null,null,"my_extras",2.2,0]
+      [2083,103,"Mayhem",100,"",null,null,null,"my_extras",52,0],
+      [1725,216,"Widestep",100,"",null,null,null,"my_extras",2.2,0]
     ],
     "19390": [
-      [3124,137,"Funky Amalgamation",100,"",null,null,null,"my_extras",18,0],
-      [2287,228,"Promethean",100,"",null,null,null,"my_extras",1.8,0]
+      [3124,138,"Funky Amalgamation",100,"",null,null,null,"my_extras",17,0],
+      [2287,229,"Promethean",100,"",null,null,null,"my_extras",1.8,0]
     ],
     "19474": [
-      [1748,45,"Slaughterhouse",59,"",null,null,null,"my_extras",76.83,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [1748,46,"Slaughterhouse",59,"",null,null,null,"my_extras",75.8,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "19570": [
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "19612": [
       [2656,35,"Acheron",89,"",null,null,null,"my_extras",152.29,0]
     ],
     "19658": [
-      [1952,233,"Trotil",100,"",null,null,null,"my_extras",1.4,0]
+      [1952,234,"Trotil",100,"",null,null,null,"my_extras",1.4,0]
     ],
     "19664": [
       [2656,35,"Acheron",69,"",null,null,null,"my_extras",116.88,0]
     ],
     "19667": [
-      [3459,181,"INCENDIUM",100,"",null,null,null,"my_extras",3.4,0]
+      [3459,182,"INCENDIUM",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "19796": [
-      [3432,63,"Wild Roses",100,"",null,null,null,"my_extras",176,0]
+      [3432,64,"Wild Roses",100,"",null,null,null,"my_extras",168,0]
     ],
     "20016": [
       [2656,35,"Acheron",100,"",null,null,null,"my_extras",340,0],
-      [2563,115,"ORDINARY",100,"",null,null,null,"my_extras",40,0]
+      [2563,116,"ORDINARY",100,"",null,null,null,"my_extras",39,0]
     ],
     "20074": [
-      [1748,45,"Slaughterhouse",93,"",75,null,null,"my_extras",139.02,106.1]
+      [1748,46,"Slaughterhouse",93,"",75,null,null,"my_extras",137.17,104.68]
     ],
     "20231": [
-      [1915,139,"The Wonder of You",100,"",null,null,null,"my_extras",16,0]
+      [1915,140,"The Wonder of You",100,"",null,null,null,"my_extras",15,0]
     ],
     "20649": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0],
-      [1748,45,"Slaughterhouse",75,"",null,null,null,"my_extras",106.1,0]
+      [1748,46,"Slaughterhouse",75,"",null,null,null,"my_extras",104.68,0]
     ],
     "20695": [
-      [2707,199,"Judgement Knights",100,"",72,null,null,"my_extras",3,1.07]
+      [2707,200,"Judgement Knights",100,"",72,null,null,"my_extras",3,1.07]
     ],
     "20796": [
-      [2050,74,"poocubed",88,"",null,null,null,"my_extras",39.16,0]
-    ],
-    "21108": [
-      [1995,227,"Cold Sweat",100,"",null,null,null,"my_extras",1.8,0]
+      [2050,75,"poocubed",88,"",null,null,null,"my_extras",35.6,0]
     ],
     "21275": [
-      [2050,74,"poocubed",83,"",null,null,null,"my_extras",36.96,0]
+      [2050,75,"poocubed",83,"",null,null,null,"my_extras",33.6,0]
     ],
     "21325": [
       [2684,11,"Nullscapes",59,"",null,null,null,"my_extras",174,0]
     ],
     "21519": [
-      [1740,158,"Oblivion",100,"",62,null,null,"my_extras",4.6,1.35]
+      [1740,159,"Oblivion",100,"",62,null,null,"my_extras",4.6,1.35]
     ],
     "21596": [
-      [1754,140,"Tartarus",100,"",null,null,null,"my_extras",15,0]
+      [1754,141,"Tartarus",100,"",null,null,null,"my_extras",14,0]
     ],
     "21713": [
-      [2264,91,"Edge of Destiny",75,"",null,null,null,"my_extras",23.07,0]
+      [2264,92,"Edge of Destiny",75,"",null,null,null,"my_extras",22.71,0]
     ],
     "21715": [
-      [1981,78,"Saul Goodman",100,"",null,null,null,"my_extras",77,0],
-      [1740,158,"Oblivion",100,"",null,null,null,"my_extras",4.6,0]
+      [1981,79,"Saul Goodman",100,"",null,null,null,"my_extras",76,0],
+      [1740,159,"Oblivion",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "21789": [
-      [1915,139,"The Wonder of You",100,"",null,null,null,"my_extras",16,0],
-      [2287,228,"Promethean",100,"",null,null,null,"my_extras",1.8,0]
+      [1915,140,"The Wonder of You",100,"",null,null,null,"my_extras",15,0],
+      [2287,229,"Promethean",100,"",null,null,null,"my_extras",1.8,0]
     ],
     "21935": [
       [2928,18,"Every End",52,"",null,null,null,"my_extras",114.49,0]
     ],
     "21973": [
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "22288": [
-      [2707,199,"Judgement Knights",100,"",null,null,null,"my_extras",3,0],
-      [2296,232,"Renevant",100,"",null,null,null,"my_extras",1.4,0],
-      [1783,235,"Sky Shredder",100,"",null,null,null,"my_extras",1.4,0]
+      [2707,200,"Judgement Knights",100,"",null,null,null,"my_extras",3,0],
+      [2296,233,"Renevant",100,"",null,null,null,"my_extras",1.4,0],
+      [1783,236,"Sky Shredder",100,"",null,null,null,"my_extras",1.4,0]
     ],
     "23034": [
-      [1707,251,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
+      [1707,252,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
     ],
     "23154": [
-      [3353,193,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0]
+      [3353,194,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0]
     ],
     "23458": [
-      [1952,233,"Trotil",100,"",null,null,null,"my_extras",1.4,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0],
-      [2237,247,"Cognition",100,"",null,null,null,"my_extras",1,0]
+      [1952,234,"Trotil",100,"",null,null,null,"my_extras",1.4,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0],
+      [2237,248,"Cognition",100,"",null,null,null,"my_extras",1,0]
     ],
     "23817": [
       [3299,14,"Sakupen circles",66,"",null,null,null,"my_extras",130,0],
-      [1707,251,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
+      [1707,252,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
     ],
     "24093": [
-      [2050,74,"poocubed",100,"",null,null,null,"my_extras",88,0],
-      [2843,106,"The Plunge",100,"",null,null,null,"my_extras",49,0],
-      [2236,154,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [2050,75,"poocubed",100,"",null,null,null,"my_extras",80,0],
+      [2843,107,"The Plunge",100,"",null,null,null,"my_extras",48,0],
+      [2236,155,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "24400": [
-      [2237,247,"Cognition",100,"",null,null,null,"my_extras",1,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [2237,248,"Cognition",100,"",null,null,null,"my_extras",1,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "24420": [
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "24537": [
-      [2050,74,"poocubed",71,"",null,null,null,"my_extras",31.68,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [2050,75,"poocubed",71,"",null,null,null,"my_extras",28.8,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "24820": [
       [2656,35,"Acheron",100,"",null,null,null,"my_extras",340,0]
     ],
     "24861": [
-      [1732,66,"Sakupen Circles",100,"",null,null,null,"my_extras",152,0],
-      [1707,251,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
-    ],
-    "25076": [
-      [3401,98,"Make Paul Dance",100,"",null,null,null,"my_extras",57,0]
+      [1732,67,"Sakupen Circles",100,"",null,null,null,"my_extras",144,0],
+      [1707,252,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
     ],
     "25787": [
       [2873,25,"andromeda",73,"",null,null,null,"my_extras",136.3,0]
@@ -682,140 +663,143 @@
       [3441,32,"FOREST OF SPIKES",79,"",78,null,null,"my_extras",135.07,133.02]
     ],
     "26120": [
-      [2692,141,"Waterfall",100,"",null,null,null,"my_extras",14,0],
-      [1892,147,"Jigsaw",100,"",null,null,null,"my_extras",8,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [2692,142,"Waterfall",100,"",null,null,null,"my_extras",13,0],
+      [1892,148,"Jigsaw",100,"",null,null,null,"my_extras",7,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "26429": [
-      [3061,86,"Sevvend Clubstep",100,"",null,null,null,"my_extras",69,0]
+      [3061,87,"Sevvend Clubstep",100,"",null,null,null,"my_extras",68,0]
     ],
     "26503": [
-      [2485,65,"Firework",61,"",null,null,null,"my_extras",45.45,0]
+      [2485,66,"Firework",61,"",null,null,null,"my_extras",43.18,0]
     ],
     "26550": [
-      [2050,74,"poocubed",75,"",null,null,null,"my_extras",33.44,0]
+      [2050,75,"poocubed",75,"",null,null,null,"my_extras",30.4,0]
     ],
     "26708": [
-      [2435,277,"Ragnarok",100,"",null,null,null,"my_extras",0.98,0]
+      [2435,278,"Ragnarok",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "26762": [
-      [2692,141,"Waterfall",100,"",null,null,null,"my_extras",14,0],
-      [2236,154,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
-      [1783,235,"Sky Shredder",100,"",null,null,null,"my_extras",1.4,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [2692,142,"Waterfall",100,"",null,null,null,"my_extras",13,0],
+      [2236,155,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
+      [1783,236,"Sky Shredder",100,"",null,null,null,"my_extras",1.4,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "26780": [
       [2656,35,"Acheron",59,"",null,null,null,"my_extras",99.17,0]
     ],
     "26874": [
-      [2535,80,"The Hallucination",100,"",null,null,null,"my_extras",75,0],
-      [3438,100,"Skystrike",100,"",null,null,null,"my_extras",55,0]
+      [2535,81,"The Hallucination",100,"",null,null,null,"my_extras",74,0],
+      [3438,101,"Skystrike",100,"",null,null,null,"my_extras",54,0]
+    ],
+    "26924": [
+      [2050,75,"poocubed",77,"",null,null,null,"my_extras",31.2,0]
     ],
     "27236": [
-      [3351,42,"Thinking Space II",78,"",null,null,null,"my_extras",103.16,0],
-      [2418,93,"Solar Flare",100,"",65,null,null,"my_extras",62,20.67],
-      [1740,158,"Oblivion",100,"",null,null,null,"my_extras",4.6,0]
+      [3351,43,"Thinking Space II",78,"",null,null,null,"my_extras",101.84,0],
+      [2418,94,"Solar Flare",100,"",65,null,null,"my_extras",61,20.33],
+      [1740,159,"Oblivion",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "27585": [
-      [2854,95,"Collapse",94,"",null,null,null,"my_extras",28.13,0],
-      [3302,203,"chrome hearts",100,"",null,null,null,"my_extras",2.6,0]
+      [2854,96,"Collapse",94,"",null,null,null,"my_extras",27.66,0],
+      [3302,204,"chrome hearts",100,"",null,null,null,"my_extras",2.6,0]
     ],
     "27721": [
-      [2700,142,"BPATA MPAKA",100,"",null,null,null,"my_extras",13,0]
+      [2700,143,"BPATA MPAKA",100,"",null,null,null,"my_extras",12,0]
     ],
     "28952": [
-      [1732,66,"Sakupen Circles",100,"",null,null,null,"my_extras",152,0]
+      [1732,67,"Sakupen Circles",100,"",null,null,null,"my_extras",144,0]
     ],
     "28956": [
-      [1748,45,"Slaughterhouse",78,"",null,null,null,"my_extras",111.59,0]
+      [1748,46,"Slaughterhouse",78,"",null,null,null,"my_extras",110.1,0]
     ],
     "29486": [
-      [3432,63,"Wild Roses",50,"",null,null,null,"my_extras",44.88,0]
+      [3432,64,"Wild Roses",50,"",null,null,null,"my_extras",42.84,0]
     ],
     "29533": [
-      [1732,66,"Sakupen Circles",100,"",null,null,null,"my_extras",152,0]
+      [1732,67,"Sakupen Circles",100,"",null,null,null,"my_extras",144,0]
     ],
     "30271": [
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "30621": [
       [1706,33,"Abyss of Darkness",73,"",null,null,null,"my_extras",124.83,0],
-      [1591,185,"Trueffet",100,"",57,null,null,"my_extras",3.4,0.92]
+      [1591,186,"Trueffet",100,"",57,null,null,"my_extras",3.4,0.92]
     ],
     "30753": [
-      [1740,158,"Oblivion",100,"",null,null,null,"my_extras",4.6,0]
+      [1740,159,"Oblivion",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "32412": [
       [3226,4,"Thinking Space II",77,"",null,null,null,"my_extras",297.65,0]
     ],
     "32454": [
-      [2050,74,"poocubed",100,"",null,null,null,"my_extras",88,0]
+      [2050,75,"poocubed",100,"",null,null,null,"my_extras",80,0]
     ],
     "33187": [
-      [2264,91,"Edge of Destiny",100,"",null,null,null,"my_extras",64,0],
-      [1754,140,"Tartarus",100,"",null,null,null,"my_extras",15,0],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [2264,92,"Edge of Destiny",100,"",null,null,null,"my_extras",63,0],
+      [1754,141,"Tartarus",100,"",null,null,null,"my_extras",14,0],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "33261": [
-      [2843,106,"The Plunge",100,"",68,null,null,"my_extras",49,15.01],
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [2843,107,"The Plunge",100,"",68,null,null,"my_extras",48,14.7],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "33417": [
       [2659,30,"Avernus",77,"",null,null,null,"my_extras",141.18,0]
     ],
     "33743": [
-      [1995,227,"Cold Sweat",100,"",null,null,null,"my_extras",1.8,0]
+      [1995,228,"Cold Sweat",100,"",null,null,null,"my_extras",1.8,0]
     ],
     "34092": [
-      [2485,65,"Firework",100,"",null,null,null,"my_extras",160,0],
-      [3061,86,"Sevvend Clubstep",100,"",null,null,null,"my_extras",69,0]
+      [2485,66,"Firework",100,"",null,null,null,"my_extras",152,0],
+      [3061,87,"Sevvend Clubstep",100,"",null,null,null,"my_extras",68,0]
     ],
     "34156": [
-      [3432,63,"Wild Roses",50,"",null,null,null,"my_extras",44.88,0]
+      [3432,64,"Wild Roses",50,"",null,null,null,"my_extras",42.84,0]
     ],
     "34360": [
-      [1563,241,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "34692": [
-      [1732,66,"Sakupen Circles",100,"",null,null,null,"my_extras",152,0],
-      [2513,79,"MINUSdry",59,"",null,null,null,"my_extras",22.8,0],
-      [3061,86,"Sevvend Clubstep",83,"",null,null,null,"my_extras",27.93,0]
+      [1732,67,"Sakupen Circles",100,"",null,null,null,"my_extras",144,0],
+      [2513,80,"MINUSdry",59,"",null,null,null,"my_extras",22.5,0],
+      [3061,87,"Sevvend Clubstep",83,"",null,null,null,"my_extras",27.52,0]
     ],
     "34894": [
-      [2692,141,"Waterfall",100,"",null,null,null,"my_extras",14,0],
-      [1591,185,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
+      [2692,142,"Waterfall",100,"",null,null,null,"my_extras",13,0],
+      [1591,186,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "35450": [
       [2928,18,"Every End",100,"",69,null,null,"my_extras",440,152.65]
     ],
     "35482": [
-      [2222,156,"Verdant Landscape",100,"",null,null,null,"my_extras",4.6,0]
+      [2222,157,"Verdant Landscape",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "35542": [
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "35575": [
-      [2050,74,"poocubed",50,"",null,null,null,"my_extras",22.44,0],
-      [3061,86,"Sevvend Clubstep",72,"",null,null,null,"my_extras",23.41,0],
-      [2692,141,"Waterfall",100,"",null,null,null,"my_extras",14,0]
+      [2050,75,"poocubed",50,"",null,null,null,"my_extras",20.4,0],
+      [3061,87,"Sevvend Clubstep",72,"",null,null,null,"my_extras",23.07,0],
+      [2692,142,"Waterfall",100,"",null,null,null,"my_extras",13,0]
     ],
     "35950": [
-      [2513,79,"MINUSdry",100,"",null,null,null,"my_extras",76,0],
-      [2237,247,"Cognition",100,"",null,null,null,"my_extras",1,0]
+      [2513,80,"MINUSdry",100,"",null,null,null,"my_extras",75,0],
+      [2237,248,"Cognition",100,"",null,null,null,"my_extras",1,0]
     ],
     "35989": [
-      [1732,66,"Sakupen Circles",100,"",null,null,null,"my_extras",152,0],
-      [1754,140,"Tartarus",100,"",null,null,null,"my_extras",15,0],
-      [2689,143,"Checked Steam",100,"",null,null,null,"my_extras",12,0],
-      [2544,253,"FACESHOPPING",100,"",null,null,null,"my_extras",0.99,0]
+      [1732,67,"Sakupen Circles",100,"",null,null,null,"my_extras",144,0],
+      [1754,141,"Tartarus",100,"",null,null,null,"my_extras",14,0],
+      [2689,144,"Checked Steam",100,"",null,null,null,"my_extras",11,0],
+      [2544,254,"FACESHOPPING",100,"",null,null,null,"my_extras",0.99,0]
     ],
     "36180": [
-      [3125,60,"Snowbound",82,"",null,null,null,"my_extras",81.52,0]
+      [3125,61,"Snowbound",82,"",null,null,null,"my_extras",78.26,0]
     ],
     "36698": [
-      [1754,140,"Tartarus",100,"",null,null,null,"my_extras",15,0],
-      [2926,245,"ta1LSD0ll",100,"",null,null,null,"my_extras",1,0]
+      [1754,141,"Tartarus",100,"",null,null,null,"my_extras",14,0],
+      [2926,246,"ta1LSD0ll",100,"",null,null,null,"my_extras",1,0]
     ],
     "41363": [
       [3226,4,"Thinking Space II",71,"",null,null,null,"my_extras",258.82,0]
@@ -824,55 +808,56 @@
       [2928,18,"Every End",66,"",null,null,null,"my_extras",145.92,0]
     ],
     "42845": [
-      [2050,74,"poocubed",50,"",null,null,null,"my_extras",22.44,0],
-      [1754,140,"Tartarus",95,"",null,null,null,"my_extras",7.21,0],
-      [3353,193,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0]
+      [2050,75,"poocubed",50,"",null,null,null,"my_extras",20.4,0],
+      [1754,141,"Tartarus",95,"",null,null,null,"my_extras",6.73,0],
+      [3353,194,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0]
     ],
     "42893": [
-      [1853,244,"qoUEO",100,"",null,null,null,"my_extras",1,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [1853,245,"qoUEO",100,"",null,null,null,"my_extras",1,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "45796": [
       [3320,22,"Penumbral",92,"",null,null,null,"my_extras",181.09,0]
     ],
     "47339": [
-      [1748,45,"Slaughterhouse",100,"",null,null,null,"my_extras",300,0],
-      [3410,67,"NervHell",100,"",null,null,null,"my_extras",144,0],
-      [2050,74,"poocubed",100,"",null,null,null,"my_extras",88,0],
-      [1981,78,"Saul Goodman",100,"",null,null,null,"my_extras",77,0]
+      [1748,46,"Slaughterhouse",100,"",null,null,null,"my_extras",296,0],
+      [3410,68,"NervHell",100,"",null,null,null,"my_extras",136,0],
+      [2050,75,"poocubed",100,"",null,null,null,"my_extras",80,0],
+      [1981,79,"Saul Goodman",100,"",null,null,null,"my_extras",76,0]
     ],
     "48076": [
-      [1754,140,"Tartarus",100,"",null,null,null,"my_extras",15,0],
-      [2304,280,"Amalgam",100,"",null,null,null,"my_extras",0.98,0]
+      [1754,141,"Tartarus",100,"",null,null,null,"my_extras",14,0],
+      [2304,281,"Amalgam",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "49631": [
       [2659,30,"Avernus",100,"",null,null,null,"my_extras",360,0]
     ],
     "51317": [
-      [3409,7,"Green Bullet",78,"",73,null,null,"my_extras",307.45,290.18]
+      [3409,7,"Green Bullet",86,"",73,null,null,"my_extras",335.09,290.18]
     ],
     "54876": [
-      [1578,226,"Thinking Space",100,"",null,null,null,"my_extras",1.8,0]
+      [1578,227,"Thinking Space",100,"",null,null,null,"my_extras",1.8,0],
+      [1563,242,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "56287": [
       [2660,8,"Tidal Wave",87,"",null,null,null,"my_extras",309.77,0]
     ],
     "56922": [
-      [2449,206,"Zodiac",100,"",null,null,null,"my_extras",2.6,0],
-      [2018,275,"Shardscapes",100,"",null,null,null,"my_extras",0.98,0],
-      [1704,279,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
+      [2449,207,"Zodiac",100,"",null,null,null,"my_extras",2.6,0],
+      [2018,276,"Shardscapes",100,"",null,null,null,"my_extras",0.98,0],
+      [1704,280,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "58522": [
-      [1748,45,"Slaughterhouse",66,"",null,null,null,"my_extras",89.63,0]
+      [1748,46,"Slaughterhouse",66,"",null,null,null,"my_extras",88.44,0]
     ],
     "60132": [
-      [3371,213,"BLITZ",100,"",null,null,null,"my_extras",2.2,0],
-      [2307,242,"Crimson Planet",100,"",null,null,null,"my_extras",1,0],
-      [2711,265,"Rigel",100,"",null,null,null,"my_extras",0.99,0]
+      [3371,214,"BLITZ",100,"",null,null,null,"my_extras",2.2,0],
+      [2307,243,"Crimson Planet",100,"",null,null,null,"my_extras",1,0],
+      [2711,266,"Rigel",100,"",null,null,null,"my_extras",0.99,0]
     ],
     "64612": [
       [2684,11,"Nullscapes",63,"",null,null,null,"my_extras",185.6,0],
-      [1748,45,"Slaughterhouse",95,"",null,null,null,"my_extras",142.68,0]
+      [1748,46,"Slaughterhouse",95,"",null,null,null,"my_extras",140.78,0]
     ],
     "65437": [
       [3429,10,"Antarctic Lights",67,"",null,null,null,"my_extras",185.71,0]
