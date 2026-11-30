@@ -207,35 +207,32 @@
 68. id 65977 (id 65977) — 1
      #144 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=UcWABZfRwto
 
-69. id 65980 (id 65980) — 1
-     #45 Slaughterhouse — 82%  [OK] https://www.youtube.com/live/SiFifiHMD2I?t=5934
-
-70. id 66015 (id 66015) — 1
+69. id 66015 (id 66015) — 1
      #35 Acheron — 51%  [OK] https://www.youtube.com/watch?v=ZXtYJQ7IbHM
 
-71. id 66064 (id 66064) — 1
+70. id 66064 (id 66064) — 1
      #93 Solar Flare — 51%  [OK] https://youtu.be/9M-1QT4f-yY?is=jSbMIgeHSTcu2_bg
 
-72. id 66067 (id 66067) — 1
+71. id 66067 (id 66067) — 1
      #8 Tidal Wave — 57%  [OK] https://www.youtube.com/watch?v=YbmzN5UUW2w
 
-73. id 66246 (id 66246) — 1
+72. id 66246 (id 66246) — 1
      #93 Solar Flare — 76%  [OK] https://youtu.be/hdN_nS6gzgQ?si=IcldeTUKct9bbp-B
 
-74. id 66285 (id 66285) — 1
+73. id 66285 (id 66285) — 1
      #45 Slaughterhouse — 60%  [OK] https://www.youtube.com/watch?v=xDsTI4cpk2s
 
-75. id 66488 (id 66488) — 1
+74. id 66488 (id 66488) — 1
      #136 Sonic Wave Infinity — 59%  [OK] https://youtu.be/19iDz10_BCA?si=uHNTWKywFvEVGTRU
 
-76. id 66562 (id 66562) — 1
+75. id 66562 (id 66562) — 1
      #86 Sevvend Clubstep — 86%  [OK] https://youtu.be/4d8do23GUCE
 
-77. id 67214 (id 67214) — 1
+76. id 67214 (id 67214) — 1
      #93 Solar Flare — 100%  [OK] https://youtu.be/wX9xu3-PBVo
 
-78. id 67364 (id 67364) — 1
+77. id 67364 (id 67364) — 1
      #131 Trickshot — 75%  [OK] https://youtu.be/gwVQ8bizO6k
 
-79. id 8527 (id 8527) — 1
+78. id 8527 (id 8527) — 1
      #25 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
