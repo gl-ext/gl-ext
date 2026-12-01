@@ -1,6 +1,12 @@
 {
   "users": {
-    "2895": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""]]},
-    "2896": {"nick": "Evs5", "country_code": null, "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]}
+    "2895": {"nick": "RwandanRhubarb6", "country_code": "GB", "gdr_id": "pc71970", "records": [["Slaughterhouse", 100, ""]]},
+    "2896": {"nick": "Whiteoff", "country_code": "BR", "gdr_id": "pc63479", "records": [["Sakupen Circles", 100, ""]]},
+    "2897": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""]]},
+    "2898": {"nick": "Batthumbs", "country_code": "US", "gdr_id": "31818", "records": [["poocubed", 100, ""]]},
+    "2899": {"nick": "Evs5", "country_code": null, "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]},
+    "2900": {"nick": "SirAlekReal", "country_code": "PL", "gdr_id": "pc68926", "records": [["CHIL", 85, ""], ["Goober Rage Stage", 100, ""]]},
+    "2901": {"nick": "tantyz", "country_code": null, "gdr_id": "pc73432", "records": [["LIMBO", 100, ""]]},
+    "2902": {"nick": "JoshuaRO5", "country_code": null, "gdr_id": "pc73140", "records": [["LIMBO", 100, ""]]}
   }
 }
