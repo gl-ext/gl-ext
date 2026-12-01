@@ -3924,3 +3924,16 @@
     общие каналы: https://www.youtube.com/@VeloxDasher
     поглощено: pc73491 (Velox), аккаунты: {'pointercrate': [73491]}
 
+===== 2026-12-01 02:24:42 UTC: склеено групп 3, поглощено записей 3 =====
+СКЛЕЕНО В 36378 (Lendro)
+    общие каналы: https://www.youtube.com/@gdlendro
+    поглощено: pc73360 (Lendro), аккаунты: {'pointercrate': [73360]}
+
+СКЛЕЕНО В 36670 (SOLARGMD)
+    общие каналы: https://www.youtube.com/@22fabusiekk
+    поглощено: pc73311 ([WEBS] fabusiekk), аккаунты: {'pointercrate': [73311]}
+
+СКЛЕЕНО В 44014 (ethernall60hz)
+    общие каналы: https://www.youtube.com/@eth3rnall
+    поглощено: wml5498 (ethernall60hz), аккаунты: {'wml': [5498]}
+
