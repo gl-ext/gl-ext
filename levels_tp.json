@@ -325,6 +325,7 @@
     "xAbocto": {"name": "Abocto", "like": "Tartarus", "place": 141, "T": 99.0, "t": 50.0},
     "xBLAZEIT": {"name": "BLAZEIT", "like": "NervHell", "place": 68, "T": 99.0, "t": 50.0},
     "xBellatrix": {"name": "Bellatrix", "like": "Snowbound", "place": 61, "T": 85.0, "t": 50.0},
-    "xSKRTSKRTSKRTSKRT": {"name": "SKRTSKRTSKRTSKRT", "like": "Acheron", "place": 35, "T": 99.0, "t": 61.0}
+    "xSKRTSKRTSKRTSKRT": {"name": "SKRTSKRTSKRTSKRT", "like": "Acheron", "place": 35, "T": 99.0, "t": 61.0},
+    "xSevvend Clubstar": {"name": "Sevvend Clubstar", "like": "Quanteuse processing", "place": 13, "T": 94.0, "t": 57.0}
   }
 }
