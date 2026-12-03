@@ -3950,3 +3950,20 @@
     общие каналы: https://www.youtube.com/@Jayvian_G16
     поглощено: pc63739 (Jayvian), аккаунты: {'pointercrate': [63739]}
 
+===== 2026-12-03 07:41:46 UTC: склеено групп 4, поглощено записей 4 =====
+СКЛЕЕНО В 6664 (termintort)
+    общие каналы: https://www.youtube.com/@termintort
+    поглощено: pc58627 (termintort), аккаунты: {'pointercrate': [58627]}
+
+СКЛЕЕНО В 26497 (Idkmynn)
+    общие каналы: https://www.youtube.com/@Idkmynn_GD
+    поглощено: wml5136 (Idkmynn), аккаунты: {'wml': [5136]}
+
+СКЛЕЕНО В 37856 (blanktehvali)
+    общие каналы: https://www.youtube.com/@blanktehvali
+    поглощено: pc73403 (Blanktehvali), аккаунты: {'pointercrate': [73403]}
+
+СКЛЕЕНО В 64648 (Glowclear)
+    общие каналы: https://www.youtube.com/@glowclearYT
+    поглощено: pc73535 (Glowclear), аккаунты: {'pointercrate': [73535]}
+
