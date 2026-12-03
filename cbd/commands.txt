@@ -2,30 +2,8 @@
 /fulladd craig0, Thinking Space II 85%, https://www.youtube.com/watch?v=bZhqaahOp80
 /try craig0, Thinking Space II 85%
 
-Видео: Pointercrate
-/fulladd Lorde, Firework, https://www.youtube.com/watch?v=pfRK8TvXKkY
-/try Lorde, Firework
+/fulladd nikabri, poocubed,
+/try nikabri, poocubed
 
-Видео: Pointercrate
-/fulladd pumben, Solar Flare, https://www.youtube.com/watch?v=z6eGPUnStM8
-/try pumben, Solar Flare
-
-Видео: Pointercrate
-/fulladd Hexz, ORDINARY, https://www.youtube.com/watch?v=BhkA4PD3wTg
-/try Hexz, ORDINARY
-
-Видео: Pointercrate
-/fulladd Phantomm, Slaughterhouse, https://www.youtube.com/watch?v=jjsGCp2qtCI
-/try Phantomm, Slaughterhouse
-
-Видео: Pointercrate
-/fulladd AlejandroGD, Loops of Fury, https://www.youtube.com/watch?v=EsXgBU8iVTY
-/try AlejandroGD, Loops of Fury
-
-Видео: Pointercrate
-/fulladd Thinman, Sinister Silence, https://www.youtube.com/watch?v=TZJMI0JuZqI
-/try Thinman, Sinister Silence
-
-Видео: Pointercrate
-/fulladd Wuffels_GD, UNKNOWN, https://www.youtube.com/watch?v=Yj0ufftQT_Y
-/try Wuffels_GD, UNKNOWN
+/fulladd vaflya, Firework,
+/try vaflya, Firework
