@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:53:27.584Z",
+ "generated": "2026-12-03T19:15:59.092Z",
  "users": [
   {
    "place": 1,
@@ -67,6 +67,15 @@
   {
    "place": 8,
    "oldPlace": 8,
+   "id": "14197",
+   "name": "Sharkified",
+   "country": "United-States",
+   "points": 6138.34,
+   "basePoints": 6138.34
+  },
+  {
+   "place": 9,
+   "oldPlace": 9,
    "id": "5527",
    "name": "Andreya6",
    "country": "Russia",
@@ -74,8 +83,8 @@
    "basePoints": 5899.78
   },
   {
-   "place": 9,
-   "oldPlace": 9,
+   "place": 10,
+   "oldPlace": 10,
    "id": "3695",
    "name": "Nickname",
    "country": "Russia",
@@ -83,8 +92,8 @@
    "basePoints": 5895.56
   },
   {
-   "place": 10,
-   "oldPlace": 10,
+   "place": 11,
+   "oldPlace": 11,
    "id": "13661",
    "name": "kloone",
    "country": "Finland",
@@ -92,8 +101,8 @@
    "basePoints": 5838.62
   },
   {
-   "place": 11,
-   "oldPlace": 11,
+   "place": 12,
+   "oldPlace": 12,
    "id": "13508",
    "name": "w3rty",
    "country": "Russia",
@@ -101,8 +110,8 @@
    "basePoints": 5793.7
   },
   {
-   "place": 12,
-   "oldPlace": 12,
+   "place": 13,
+   "oldPlace": 13,
    "id": "15566",
    "name": "weyolll3",
    "country": "Spain",
@@ -110,8 +119,8 @@
    "basePoints": 5449.33
   },
   {
-   "place": 13,
-   "oldPlace": 13,
+   "place": 14,
+   "oldPlace": 14,
    "id": "14541",
    "name": "eastshark",
    "country": "Spain",
@@ -119,8 +128,8 @@
    "basePoints": 5323.45
   },
   {
-   "place": 14,
-   "oldPlace": 14,
+   "place": 15,
+   "oldPlace": 15,
    "id": "26548",
    "name": "dovvin_",
    "country": "Poland",
@@ -128,22 +137,13 @@
    "basePoints": 5218.66
   },
   {
-   "place": 15,
-   "oldPlace": 15,
+   "place": 16,
+   "oldPlace": 16,
    "id": "14433",
    "name": "Thnnder",
    "country": "United-States",
    "points": 5215.68,
    "basePoints": 5215.68
-  },
-  {
-   "place": 16,
-   "oldPlace": 16,
-   "id": "14197",
-   "name": "Sharkified",
-   "country": "United-States",
-   "points": 5214.34,
-   "basePoints": 5214.34
   },
   {
    "place": 17,
@@ -174,21 +174,21 @@
   },
   {
    "place": 20,
+   "oldPlace": 21,
+   "id": "16572",
+   "name": "Doggie",
+   "country": "United-States",
+   "points": 4673.54,
+   "basePoints": 4434.13
+  },
+  {
+   "place": 21,
    "oldPlace": 19,
    "id": "14452",
    "name": "Cookie",
    "country": "United-States",
    "points": 4636.47,
    "basePoints": 4636.47
-  },
-  {
-   "place": 21,
-   "oldPlace": 21,
-   "id": "16572",
-   "name": "Doggie",
-   "country": "United-States",
-   "points": 4434.13,
-   "basePoints": 4434.13
   },
   {
    "place": 22,
@@ -282,7 +282,16 @@
   },
   {
    "place": 32,
-   "oldPlace": 33,
+   "oldPlace": 32,
+   "id": "14466",
+   "name": "ProudGiraffe311",
+   "country": "United-States",
+   "points": 3535.92,
+   "basePoints": 3535.92
+  },
+  {
+   "place": 33,
+   "oldPlace": 34,
    "id": "51317",
    "name": "Cryostazz",
    "country": "France",
@@ -290,8 +299,8 @@
    "basePoints": 3486.25
   },
   {
-   "place": 33,
-   "oldPlace": 32,
+   "place": 34,
+   "oldPlace": 33,
    "id": "14473",
    "name": "LAMINGTON",
    "country": "Australia",
@@ -299,8 +308,8 @@
    "basePoints": 3496.64
   },
   {
-   "place": 34,
-   "oldPlace": 40,
+   "place": 35,
+   "oldPlace": 41,
    "id": "11811",
    "name": "XaLVaL",
    "country": "Russia",
@@ -308,8 +317,8 @@
    "basePoints": 3188.13
   },
   {
-   "place": 35,
-   "oldPlace": 34,
+   "place": 36,
+   "oldPlace": 35,
    "id": "16529",
    "name": "Albert",
    "country": "United-States",
@@ -317,8 +326,8 @@
    "basePoints": 3379.24
   },
   {
-   "place": 36,
-   "oldPlace": 35,
+   "place": 37,
+   "oldPlace": 36,
    "id": "14436",
    "name": "Laniakea",
    "country": "South-Korea",
@@ -326,8 +335,8 @@
    "basePoints": 3364.79
   },
   {
-   "place": 37,
-   "oldPlace": 36,
+   "place": 38,
+   "oldPlace": 37,
    "id": "14431",
    "name": "Axinity",
    "country": "Denmark",
@@ -335,8 +344,8 @@
    "basePoints": 3354.2
   },
   {
-   "place": 38,
-   "oldPlace": 37,
+   "place": 39,
+   "oldPlace": 38,
    "id": "14544",
    "name": "Hqmy",
    "country": "United-States",
@@ -344,8 +353,8 @@
    "basePoints": 3353.62
   },
   {
-   "place": 39,
-   "oldPlace": 41,
+   "place": 40,
+   "oldPlace": 42,
    "id": "14440",
    "name": "Kaza",
    "country": "Romania",
@@ -353,8 +362,8 @@
    "basePoints": 3159.29
   },
   {
-   "place": 40,
-   "oldPlace": 38,
+   "place": 41,
+   "oldPlace": 39,
    "id": "14447",
    "name": "Abdieldevil",
    "country": "Peru",
@@ -362,8 +371,8 @@
    "basePoints": 3266.29
   },
   {
-   "place": 41,
-   "oldPlace": 39,
+   "place": 42,
+   "oldPlace": 40,
    "id": "14445",
    "name": "Laysah",
    "country": "United-Kingdom",
@@ -371,8 +380,8 @@
    "basePoints": 3225.55
   },
   {
-   "place": 42,
-   "oldPlace": 44,
+   "place": 43,
+   "oldPlace": 45,
    "id": "14430",
    "name": "Cursed",
    "country": "United-Kingdom",
@@ -380,8 +389,8 @@
    "basePoints": 2954.84
   },
   {
-   "place": 43,
-   "oldPlace": 45,
+   "place": 44,
+   "oldPlace": 46,
    "id": "18046",
    "name": "ItzDexii",
    "country": "Ukraine",
@@ -389,7 +398,7 @@
    "basePoints": 2953
   },
   {
-   "place": 44,
+   "place": 45,
    "oldPlace": 49,
    "id": "14549",
    "name": "Whizkid05",
@@ -398,8 +407,8 @@
    "basePoints": 2759.63
   },
   {
-   "place": 45,
-   "oldPlace": 42,
+   "place": 46,
+   "oldPlace": 43,
    "id": "4825",
    "name": "Tunax",
    "country": "Norway",
@@ -407,8 +416,8 @@
    "basePoints": 3043.56
   },
   {
-   "place": 46,
-   "oldPlace": 43,
+   "place": 47,
+   "oldPlace": 44,
    "id": "14192",
    "name": "donley",
    "country": "Canada",
@@ -416,8 +425,8 @@
    "basePoints": 3036.8
   },
   {
-   "place": 47,
-   "oldPlace": 46,
+   "place": 48,
+   "oldPlace": 47,
    "id": "15864",
    "name": "MeQ8cNv43s6A",
    "country": "Japan",
@@ -425,22 +434,13 @@
    "basePoints": 2916.84
   },
   {
-   "place": 48,
+   "place": 49,
    "oldPlace": 51,
    "id": "45796",
    "name": "Komet01",
    "country": "Poland",
    "points": 2848.29,
    "basePoints": 2667.2
-  },
-  {
-   "place": 49,
-   "oldPlace": 47,
-   "id": "14466",
-   "name": "ProudGiraffe311",
-   "country": "United-States",
-   "points": 2799.92,
-   "basePoints": 2799.92
   },
   {
    "place": 50,
