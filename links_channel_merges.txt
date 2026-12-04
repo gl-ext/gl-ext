@@ -3967,3 +3967,8 @@
     общие каналы: https://www.youtube.com/@glowclearYT
     поглощено: pc73535 (Glowclear), аккаунты: {'pointercrate': [73535]}
 
+===== 2026-12-04 08:08:15 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 67747 (envy)
+    общие каналы: https://www.youtube.com/@envyixy
+    поглощено: pc56381 ([IQB7] envyixy), аккаунты: {'pointercrate': [56381]}
+
