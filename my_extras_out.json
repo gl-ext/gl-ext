@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T19:15:59.092Z",
+  "generated": "2026-12-04T09:58:13.976Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -62,6 +62,9 @@
     "3700": [
       [3096,34,"Defeated Circles",54,"",null,null,null,"my_extras",100.33,0]
     ],
+    "3722": [
+      [2843,108,"The Plunge",100,"",null,null,null,"my_extras",47,0]
+    ],
     "3723": [
       [2235,182,"Kenos",100,"",null,null,null,"my_extras",3.4,0]
     ],
@@ -107,8 +110,8 @@
       [1706,33,"Abyss of Darkness",78,"",null,null,null,"my_extras",134.28,0]
     ],
     "5602": [
-      [2236,156,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
-      [1746,185,"Aerial Gleam",100,"",null,null,null,"my_extras",3.4,0]
+      [2535,82,"The Hallucination",100,"",null,null,null,"my_extras",73,0],
+      [2236,156,"The Golden",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "5609": [
       [3368,19,"Ashley Wave Trials",93,"",null,null,null,"my_extras",199.32,0]
@@ -245,6 +248,9 @@
     "7787": [
       [2656,35,"Acheron",62,"",null,null,null,"my_extras",104.48,0]
     ],
+    "7796": [
+      [2307,244,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
+    ],
     "7939": [
       [2050,76,"poocubed",92,"",null,null,null,"my_extras",36.74,0]
     ],
@@ -367,6 +373,9 @@
     "14460": [
       [2659,30,"Avernus",57,"",null,null,null,"my_extras",105.88,0]
     ],
+    "14471": [
+      [2809,28,"Anathema",100,"",null,null,null,"my_extras",368,0]
+    ],
     "14495": [
       [2687,31,"Spectre",85,"",null,null,null,"my_extras",143.39,0]
     ],
@@ -381,7 +390,8 @@
       [2713,12,"BOOBAWAMBA",60,"",null,null,null,"my_extras",168.57,0]
     ],
     "14557": [
-      [3461,39,"Fiberglass",100,"",null,null,null,"my_extras",324,0]
+      [3461,39,"Fiberglass",100,"",null,null,null,"my_extras",324,0],
+      [3352,54,"zorin",100,"",null,null,null,"my_extras",248,0]
     ],
     "14643": [
       [2688,70,"KOSETSU",83,"",null,null,null,"my_extras",48.84,0]
@@ -408,11 +418,20 @@
     "16500": [
       [2684,11,"Nullscapes",82,"",78,null,null,"my_extras",240.7,229.1]
     ],
+    "16534": [
+      [3412,24,"Ultra Paracosm",100,"",null,null,null,"my_extras",384,0]
+    ],
+    "16571": [
+      [2485,67,"Firework",100,"",null,null,null,"my_extras",144,0]
+    ],
     "16572": [
-      [3226,4,"Thinking Space II",68,"",null,null,null,"my_extras",239.41,0]
+      [3226,4,"Thinking Space II",73,"",null,null,null,"my_extras",271.76,0]
     ],
     "16574": [
       [3199,6,"Flamewall",47,"",null,null,null,"my_extras",214.29,0]
+    ],
+    "16576": [
+      [2809,28,"Anathema",92,"",null,null,null,"my_extras",166.59,0]
     ],
     "16652": [
       [2657,38,"Tunnel of Despair",71,"",null,null,null,"my_extras",100.22,0]
@@ -524,9 +543,6 @@
       [3320,22,"Penumbral",96,"",null,null,null,"my_extras",189.61,0],
       [1706,33,"Abyss of Darkness",98,"",null,null,null,"my_extras",172.11,0]
     ],
-    "19066": [
-      [1724,40,"Kyouki",98,"",null,null,null,"my_extras",158.4,0]
-    ],
     "19104": [
       [2264,93,"Edge of Destiny",100,"",null,null,null,"my_extras",62,0],
       [3282,162,"Heavenly Sakupen",100,"",null,null,null,"my_extras",4.2,0]
@@ -592,7 +608,7 @@
       [2050,76,"poocubed",88,"",null,null,null,"my_extras",35.16,0]
     ],
     "21129": [
-      [1750,52,"Deimos",66,"",null,null,null,"my_extras",81.35,0]
+      [1750,52,"Deimos",68,"",null,null,null,"my_extras",84.42,0]
     ],
     "21275": [
       [2050,76,"poocubed",83,"",null,null,null,"my_extras",33.18,0]
@@ -689,6 +705,9 @@
     ],
     "26503": [
       [2485,67,"Firework",61,"",null,null,null,"my_extras",40.91,0]
+    ],
+    "26542": [
+      [1733,146,"UNKNOWN",100,"",null,null,null,"my_extras",9,0]
     ],
     "26550": [
       [2050,76,"poocubed",75,"",null,null,null,"my_extras",30.02,0]
@@ -800,6 +819,9 @@
     "35482": [
       [2222,158,"Verdant Landscape",100,"",null,null,null,"my_extras",4.6,0]
     ],
+    "35510": [
+      [2655,48,"KOCMOC",100,"",76,null,null,"my_extras",288,96.69]
+    ],
     "35542": [
       [1704,281,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
     ],
@@ -825,7 +847,6 @@
       [2066,50,"The Lightning Rod",100,"",null,null,null,"my_extras",280,0]
     ],
     "36698": [
-      [1754,142,"Tartarus",100,"",null,null,null,"my_extras",13,0],
       [2926,247,"ta1LSD0ll",100,"",null,null,null,"my_extras",1,0]
     ],
     "37721": [
