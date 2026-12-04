@@ -3972,3 +3972,8 @@
     общие каналы: https://www.youtube.com/@envyixy
     поглощено: pc56381 ([IQB7] envyixy), аккаунты: {'pointercrate': [56381]}
 
+===== 2026-12-04 21:07:36 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 6420 (Kengaran)
+    общие каналы: https://www.youtube.com/@Luxzium
+    поглощено: pc73593 (Luxzium), аккаунты: {'pointercrate': [73593]}
+
