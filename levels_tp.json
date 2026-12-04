@@ -305,7 +305,7 @@
     "xTrue Innards": {"name": "True Innards", "like": "Firework", "place": 67, "T": 98.0, "t": 49.0},
     "xEternal Silence": {"name": "Eternal Silence", "like": "Flamewall", "place": 6, "T": 98.0, "t": 34.0},
     "xEscalator": {"name": "Escalator", "like": "BOOBAWAMBA", "place": 12, "T": 85.0, "t": 48.0},
-    "xIT MEANS EVERYTHING": {"name": "IT MEANS EVERYTHING", "like": "Flamewall", "place": 6, "T": 97.0, "t": 47.0},
+    "xIT MEANS EVERYTHING": {"name": "IT MEANS EVERYTHING", "like": "Flamewall", "place": 6, "T": 97.0, "t": 50.0},
     "xTunnel of Serpent": {"name": "Tunnel of Serpent", "like": "Tidal Wave", "place": 8, "T": 87.0, "t": 44.0},
     "xSilent Circles (Starchman)": {"name": "Silent Circles (Starchman)", "like": "Flamewall", "place": 6, "T": 97.0, "t": 63.0},
     "xSilent Oppenheimer": {"name": "Silent Oppenheimer", "like": "Antarctic Lights", "place": 10, "T": 84.0, "t": 41.0},
@@ -326,7 +326,7 @@
     "xBLAZEIT": {"name": "BLAZEIT", "like": "NervHell", "place": 69, "T": 99.0, "t": 50.0},
     "xBellatrix": {"name": "Bellatrix", "like": "Snowbound", "place": 61, "T": 85.0, "t": 50.0},
     "xSKRTSKRTSKRTSKRT": {"name": "SKRTSKRTSKRTSKRT", "like": "Acheron", "place": 35, "T": 99.0, "t": 61.0},
-    "xSevvend Clubstar": {"name": "Sevvend Clubstar", "like": "Quanteuse processing", "place": 13, "T": 94.0, "t": 57.0},
+    "xSevvend Clubstar": {"name": "Sevvend Clubstar", "like": "The Bloop", "place": 16, "T": 94.0, "t": 57.0},
     "xi n j u r y": {"name": "i n j u r y", "like": "The Bloop", "place": 16, "T": 96.0, "t": 48.0}
   }
 }
