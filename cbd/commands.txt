@@ -2,8 +2,10 @@
 /fulladd craig0, Thinking Space II 85%, https://www.youtube.com/watch?v=bZhqaahOp80
 /try craig0, Thinking Space II 85%
 
-/fulladd nikabri, poocubed,
-/try nikabri, poocubed
+Видео: Pointercrate
+/fulladd TobideGD, Calibrate, https://www.youtube.com/watch?v=aknDucBhPbg
+/try TobideGD, Calibrate
 
-/fulladd vaflya, Firework,
-/try vaflya, Firework
+Видео: Pointercrate
+/fulladd TobideGD, walter white, https://www.youtube.com/watch?v=9GJl5EQxVEQ
+/try TobideGD, walter white
