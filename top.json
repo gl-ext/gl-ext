@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:46:26.252Z",
+ "generated": "2026-12-05T01:30:54.853Z",
  "users": [
   {
    "place": 1,
@@ -291,15 +291,6 @@
   },
   {
    "place": 33,
-   "oldPlace": 34,
-   "id": "51317",
-   "name": "Cryostazz",
-   "country": "France",
-   "points": 3531.16,
-   "basePoints": 3486.25
-  },
-  {
-   "place": 34,
    "oldPlace": 33,
    "id": "14473",
    "name": "LAMINGTON",
@@ -308,13 +299,22 @@
    "basePoints": 3496.64
   },
   {
-   "place": 35,
+   "place": 34,
    "oldPlace": 41,
    "id": "11811",
    "name": "XaLVaL",
    "country": "Russia",
    "points": 3492.25,
    "basePoints": 3188.13
+  },
+  {
+   "place": 35,
+   "oldPlace": 34,
+   "id": "51317",
+   "name": "Cryostazz",
+   "country": "France",
+   "points": 3486.25,
+   "basePoints": 3486.25
   },
   {
    "place": 36,

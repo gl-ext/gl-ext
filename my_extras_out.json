@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T18:46:26.252Z",
+  "generated": "2026-12-05T01:30:54.853Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -101,7 +101,7 @@
       [3448,20,"Old Orochi",55,"",null,null,null,"my_extras",130.16,0]
     ],
     "5595": [
-      [2656,35,"Acheron",87,"",81,null,null,"my_extras",148.75,138.13]
+      [2656,35,"Acheron",100,"",81,null,null,"my_extras",340,138.13]
     ],
     "5596": [
       [2656,35,"Acheron",62,"",null,null,null,"my_extras",104.48,0]
@@ -262,12 +262,13 @@
     ],
     "8415": [
       [2656,35,"Acheron",89,"",null,null,null,"my_extras",152.29,0],
+      [1748,46,"Slaughterhouse",100,"",null,null,null,"my_extras",296,0],
       [2050,76,"poocubed",100,"",null,null,null,"my_extras",79,0],
       [3061,88,"Sevvend Clubstep",100,"",null,null,null,"my_extras",67,0],
       [2537,126,"Climax",100,"",null,null,null,"my_extras",29,0]
     ],
     "8695": [
-      [2485,67,"Firework",88,"",null,null,null,"my_extras",63,0],
+      [2485,67,"Firework",100,"",null,null,null,"my_extras",144,0],
       [1749,147,"Delta",100,"",null,null,null,"my_extras",8,0],
       [2236,156,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
       [2707,201,"Judgement Knights",100,"",null,null,null,"my_extras",2.6,0]
@@ -481,6 +482,9 @@
     ],
     "17620": [
       [2657,38,"Tunnel of Despair",92,"",81,null,null,"my_extras",148.06,123]
+    ],
+    "17631": [
+      [3126,212,"IRIS",100,"",null,null,null,"my_extras",2.2,0]
     ],
     "17714": [
       [2843,108,"The Plunge",73,"",null,null,null,"my_extras",15.86,0],
@@ -883,9 +887,6 @@
     "48076": [
       [1754,142,"Tartarus",100,"",null,null,null,"my_extras",13,0],
       [2304,282,"Amalgam",100,"",null,null,null,"my_extras",0.98,0]
-    ],
-    "51317": [
-      [3409,7,"Green Bullet",86,"",73,null,null,"my_extras",335.09,290.18]
     ],
     "53440": [
       [3096,34,"Defeated Circles",100,"",null,null,null,"my_extras",344,0]
