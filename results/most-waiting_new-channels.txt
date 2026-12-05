@@ -77,9 +77,9 @@
      #68 Sakupen Circles — 100%  https://youtu.be/AoZLG72pd7s
 
 ════════ НОВЫЙ КАНАЛ — у игрока уже есть другие каналы, а это видео на новом ════════
-(игроков: 69)
+(игроков: 70)
 
-1. id 20163 (id 20163) — 12; уже известные каналы: https://www.youtube.com/@windix7718
+1. id 20163 (id 20163) — 9; уже известные каналы: https://www.youtube.com/@windix7718
    новый канал https://www.youtube.com/@windix69
      #392 Arctic Lights — 100%  https://youtu.be/T58DDLzztGk
      #573 Devil Vortex — 100%  https://youtu.be/ByYC9GUXbKo
@@ -88,10 +88,7 @@
      #743 Ouroboros Startpos 2 — 100%  https://youtu.be/0y6pd70sOKA?si=oxxYo2VdeEStGj4A
      #809 milo — 100%  https://youtu.be/OnBSu-1-O94
      #932 EXPLICIT — 100%  https://youtu.be/lirMJ4ae1Is?si=4JWlGvC_2hDRgw0d
-     #1186 Evening Star — 100%  https://youtu.be/4if77vw6tH4
-     #1653 Robi — 100%  https://youtu.be/M8UKE5MEJEE
      #1681 AcropoliX — 100%  https://youtu.be/0y6pd70sOKA
-     #1694 Forbidden Isle — 100%  https://youtu.be/XXSaWYvGAds
      #1730 BRUTAL — 100%  https://youtu.be/0y6pd70sOKA
 
 2. id 33449 (id 33449) — 7; уже известные каналы: https://www.youtube.com/@itselorin, https://www.youtube.com/@selorin_n
@@ -396,22 +393,26 @@
    новый канал https://www.youtube.com/@sharkmangmd2
      #936 Blade of Justice — 100%  https://www.youtube.com/watch?v=X2w-8giD48M
 
-65. id 60120 (id 60120) — 1; уже известные каналы: https://www.youtube.com/@legendagmd
+65. id 59639 (id 59639) — 1; уже известные каналы: https://www.youtube.com/@becauseofme.mp3
+   новый канал https://www.youtube.com/@любительрозовыхцветов
+     #1752 Through The Decay — 100%  https://youtu.be/pZPUD0MnRr8
+
+66. id 60120 (id 60120) — 1; уже известные каналы: https://www.youtube.com/@legendagmd
    новый канал https://www.youtube.com/@legendaperut
      #1666 Sweater Weather — 100%  https://youtu.be/xI4Zeo3VTMA?si=ua4e2LS09wCBm1HQ
 
-66. id 60305 (id 60305) — 1; уже известные каналы: https://www.youtube.com/@darkflowgd11
+67. id 60305 (id 60305) — 1; уже известные каналы: https://www.youtube.com/@darkflowgd11
    новый канал https://www.youtube.com/@darkflow61
      #1574 SUBVERSIVE — 100%  https://youtu.be/JfxAI5fbAAE
 
-67. id 60545 (id 60545) — 1; уже известные каналы: https://www.youtube.com/@bossoffkkl40520
+68. id 60545 (id 60545) — 1; уже известные каналы: https://www.youtube.com/@bossoffkkl40520
    новый канал https://www.youtube.com/@äätu12323
      #281 Cobwebs — 100%  https://www.youtube.com/watch?v=YtRre6ZbsjQ
 
-68. id 61992 (id 61992) — 1; уже известные каналы: https://www.youtube.com/@foyrigsde
+69. id 61992 (id 61992) — 1; уже известные каналы: https://www.youtube.com/@foyrigsde
    новый канал https://www.youtube.com/@imsorrydaddy1
      #1511 doradura — 100%  https://youtu.be/swULRU26tq0?si=tBhy5lVWp7elWe_6
 
-69. id 8248 (id 8248) — 1; уже известные каналы: https://www.youtube.com/@miloy_orig, https://www.youtube.com/@mishavf1
+70. id 8248 (id 8248) — 1; уже известные каналы: https://www.youtube.com/@miloy_orig, https://www.youtube.com/@mishavf1
    новый канал https://www.youtube.com/@m1shavf
      #743 Ouroboros Startpos 2 — 100%  https://youtu.be/0ky4wT9qFyE?is=kLwTexrkIpXXhg0W
