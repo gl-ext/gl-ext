@@ -1,12 +1,12 @@
 {
   "users": {
-    "2926": {"nick": "MegaCatMan2", "country_code": "United-States", "gdr_id": "30433", "records": [["Amethyst", 52, "https://youtu.be/A5y3NaANBCg"], ["KOCMOC", 82, ""]]},
-    "2927": {"nick": "Xakaro2", "country_code": "Russia", "gdr_id": "8027", "records": [["KOCMOC", 100, "https://youtu.be/Iufz0-hqbEc"], ["The Golden", 100, ""], ["BarbarosFinaleFinale", 100, ""]]},
-    "2928": {"nick": "zCrystalGD2", "country_code": "United-Kingdom", "gdr_id": "18764", "records": [["Loops of Fury", 100, "https://www.youtube.com/watch?v=ozb2I4-f-s4"], ["Rigel", 100, ""], ["Twilight", 100, "https://youtu.be/MbPGH_Pc718"], ["Amalgam", 100, "https://youtu.be/uVGRgfjSpPs"]]},
-    "2929": {"nick": "el1ot2", "country_code": "Russia", "gdr_id": "27660", "records": [["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=-ZWQyeD-Kb0"], ["The Golden", 100, "https://youtu.be/EIjPSQrteT4"], ["SUPERHATEMEWORLD", 100, ""]]},
-    "2930": {"nick": "rocky2", "country_code": "Belarus", "gdr_id": "17950", "records": [["UNKNOWN", 100, "https://youtu.be/n41FpjuwOFo?si=izWf9MbaVok0MB5i"], ["Sky Shredder", 100, "https://youtu.be/7JNUvCGdsus?si=P0IomJZjCSlxy6Qt"], ["Cognition", 100, ""], ["Cobwebs", 100, "https://youtu.be/UQHoRzm_AQQ?si=CkzNlZHLM6G9Gchb"]]},
-    "2931": {"nick": "gmdzeroxreal2", "country_code": "Belarus", "gdr_id": "31671", "records": [["Trickshot", 100, "https://www.youtube.com/watch?v=gdhge336SEo"], ["shimmer", 100, ""], ["Axiom Asterism", 100, ""], ["NYUTOPIA", 100, "https://www.youtube.com/watch?v=bcGhN-idxGQ"]]},
-    "2932": {"nick": "L1kees2", "country_code": "Russia", "gdr_id": "19546", "records": [["Trueffet", 100, ""], ["Trotil", 100, "https://www.youtube.com/watch?v=8C3VCHhuUh4"], ["shimmer", 100, "https://www.youtube.com/watch?v=-1dWvZjgemk"], ["ta1LSD0ll", 100, "https://www.youtube.com/watch?v=pcBfvQoDnxQ"]]},
-    "2933": {"nick": "tyhlii_tyshkan2", "country_code": "Russia", "gdr_id": "29676", "records": [["Tartarus", 100, ""], ["Zodiac", 100, "https://youtu.be/EQze5AmxLdk?si=LCnXTS5rn0qg-np1"]]}
+    "2929": {"nick": "MegaCatMan2", "country_code": "United-States", "gdr_id": "30433", "records": [["Amethyst", 52, "https://youtu.be/A5y3NaANBCg"], ["KOCMOC", 82, ""]]},
+    "2930": {"nick": "Xakaro2", "country_code": "Russia", "gdr_id": "8027", "records": [["KOCMOC", 100, "https://youtu.be/Iufz0-hqbEc"], ["The Golden", 100, ""], ["BarbarosFinaleFinale", 100, ""]]},
+    "2931": {"nick": "zCrystalGD2", "country_code": "United-Kingdom", "gdr_id": "18764", "records": [["Loops of Fury", 100, "https://www.youtube.com/watch?v=ozb2I4-f-s4"], ["Rigel", 100, ""], ["Twilight", 100, "https://youtu.be/MbPGH_Pc718"], ["Amalgam", 100, "https://youtu.be/uVGRgfjSpPs"]]},
+    "2932": {"nick": "el1ot2", "country_code": "Russia", "gdr_id": "27660", "records": [["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=-ZWQyeD-Kb0"], ["The Golden", 100, "https://youtu.be/EIjPSQrteT4"], ["SUPERHATEMEWORLD", 100, ""]]},
+    "2933": {"nick": "rocky2", "country_code": "Belarus", "gdr_id": "17950", "records": [["UNKNOWN", 100, "https://youtu.be/n41FpjuwOFo?si=izWf9MbaVok0MB5i"], ["Sky Shredder", 100, "https://youtu.be/7JNUvCGdsus?si=P0IomJZjCSlxy6Qt"], ["Cognition", 100, ""], ["Cobwebs", 100, "https://youtu.be/UQHoRzm_AQQ?si=CkzNlZHLM6G9Gchb"]]},
+    "2934": {"nick": "gmdzeroxreal2", "country_code": "Belarus", "gdr_id": "31671", "records": [["Trickshot", 100, "https://www.youtube.com/watch?v=gdhge336SEo"], ["shimmer", 100, ""], ["Axiom Asterism", 100, ""], ["NYUTOPIA", 100, "https://www.youtube.com/watch?v=bcGhN-idxGQ"]]},
+    "2935": {"nick": "L1kees2", "country_code": "Russia", "gdr_id": "19546", "records": [["Trueffet", 100, ""], ["Trotil", 100, "https://www.youtube.com/watch?v=8C3VCHhuUh4"], ["shimmer", 100, "https://www.youtube.com/watch?v=-1dWvZjgemk"], ["ta1LSD0ll", 100, "https://www.youtube.com/watch?v=pcBfvQoDnxQ"]]},
+    "2936": {"nick": "tyhlii_tyshkan2", "country_code": "Russia", "gdr_id": "29676", "records": [["Tartarus", 100, ""], ["Zodiac", 100, "https://youtu.be/EQze5AmxLdk?si=LCnXTS5rn0qg-np1"]]}
   }
 }
