@@ -3982,3 +3982,12 @@
     общие каналы: https://www.youtube.com/@nicoledahob
     поглощено: pc68842 (MeikoDahob), аккаунты: {'pointercrate': [68842]}
 
+===== 2026-12-05 20:44:51 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 27660 (el1ot)
+    общие каналы: https://www.youtube.com/@el1otgmd
+    поглощено: pc72328 (el1ot), аккаунты: {'pointercrate': [72328]}
+
+СКЛЕЕНО В 33409 (Cyndaver)
+    общие каналы: https://www.youtube.com/@Cyndaver
+    поглощено: wml5161 (cyndave_r), аккаунты: {'wml': [5161]}
+
