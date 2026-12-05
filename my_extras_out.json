@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T01:30:54.853Z",
+  "generated": "2026-12-05T09:42:47.107Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -426,7 +426,7 @@
       [2485,67,"Firework",100,"",null,null,null,"my_extras",144,0]
     ],
     "16572": [
-      [3226,4,"Thinking Space II",73,"",null,null,null,"my_extras",271.76,0]
+      [3226,4,"Thinking Space II",77,"",null,null,null,"my_extras",297.65,0]
     ],
     "16574": [
       [3199,6,"Flamewall",47,"",null,null,null,"my_extras",214.29,0]
@@ -442,6 +442,9 @@
       [2050,76,"poocubed",80,"",null,null,null,"my_extras",32,0],
       [1591,187,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
       [1707,253,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
+    ],
+    "16872": [
+      [1915,141,"The Wonder of You",100,"",null,null,null,"my_extras",14,0]
     ],
     "16903": [
       [2485,67,"Firework",79,"",null,null,null,"my_extras",55.64,0],
@@ -479,6 +482,9 @@
     "17465": [
       [2656,35,"Acheron",83,"",58,null,null,"my_extras",141.67,97.4],
       [1748,46,"Slaughterhouse",75,"",null,null,null,"my_extras",104.68,0]
+    ],
+    "17526": [
+      [3368,19,"Ashley Wave Trials",66,"",65,null,null,"my_extras",151.27,149.49]
     ],
     "17620": [
       [2657,38,"Tunnel of Despair",92,"",81,null,null,"my_extras",148.06,123]
@@ -755,7 +761,8 @@
       [1748,46,"Slaughterhouse",78,"",null,null,null,"my_extras",110.1,0]
     ],
     "29486": [
-      [3432,64,"Wild Roses",50,"",null,null,null,"my_extras",42.84,0]
+      [3432,64,"Wild Roses",50,"",null,null,null,"my_extras",42.84,0],
+      [2235,182,"Kenos",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "29533": [
       [1732,68,"Sakupen Circles",100,"",null,null,null,"my_extras",136,0]
@@ -809,6 +816,9 @@
       [1732,68,"Sakupen Circles",100,"",null,null,null,"my_extras",136,0],
       [2513,81,"MINUSdry",59,"",null,null,null,"my_extras",22.2,0],
       [3061,88,"Sevvend Clubstep",83,"",null,null,null,"my_extras",27.12,0]
+    ],
+    "34866": [
+      [1748,46,"Slaughterhouse",81,"",null,null,null,"my_extras",115.51,0]
     ],
     "34894": [
       [2692,143,"Waterfall",100,"",null,null,null,"my_extras",12,0],
@@ -912,8 +922,7 @@
       [2711,267,"Rigel",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "64612": [
-      [2684,11,"Nullscapes",63,"",null,null,null,"my_extras",185.6,0],
-      [1748,46,"Slaughterhouse",95,"",null,null,null,"my_extras",140.78,0]
+      [2684,11,"Nullscapes",63,"",null,null,null,"my_extras",185.6,0]
     ],
     "65437": [
       [3429,10,"Antarctic Lights",67,"",null,null,null,"my_extras",185.71,0]
