@@ -1,24 +1,25 @@
 Игроки без accepted-рекордов, у которых все 'waiting' — только в топ-150
 
-1. id 48034 (id 48034) — 2
+1. id 67423 (id 67423) — 3
+     #22 Penumbral — 53%  [OK] https://youtu.be/QgAU8b4xRYw
+     #68 Sakupen Circles — 100%  [OK] https://youtu.be/AoZLG72pd7s
+     #142 Tartarus — 100%  [OK] https://youtu.be/GwWL0Y9O00I
+
+2. id 48034 (id 48034) — 2
      #46 Slaughterhouse — 64%  [OK] https://youtu.be/fBbhWZhTCLo?si=yq0qtPfq-AuaXL9l
      #142 Tartarus — 100%  [OK] https://youtu.be/twxHXY0kpCg?si=Dvnfwl83SY8yRaSl
 
-2. id 50133 (id 50133) — 2
+3. id 50133 (id 50133) — 2
      #37 Menace — 65%  [OK] https://youtu.be/POjj4__yHSg?si=Cc0uE2n3ZtnAFqTE
      #112 The Yangire — 100%  [OK] https://youtu.be/Q-EtV0seT30?si=cRSQSp4Ox9f92Kvh
 
-3. id 52063 (id 52063) — 2
+4. id 52063 (id 52063) — 2
      #46 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=bbSqJf7rq8U&t=120s
      #48 KOCMOC — 88%  [OK] https://www.youtube.com/watch?v=cr8j2KQQtVA
 
-4. id 66341 (id 66341) — 2
+5. id 66341 (id 66341) — 2
      #46 Slaughterhouse — 100%  [OK] https://youtu.be/eVXIkL1kQLI?si=5NL5Uv2MwjajTtMc
      #68 Sakupen Circles — 100%  [OK] https://youtu.be/NBbfPmZ_2C4?si=xd5PR2aH4PWLbIpu
-
-5. id 67423 (id 67423) — 2
-     #68 Sakupen Circles — 100%  [OK] https://youtu.be/AoZLG72pd7s
-     #142 Tartarus — 100%  [OK] https://youtu.be/GwWL0Y9O00I
 
 6. id 67596 (id 67596) — 2
      #24 Ultra Paracosm — 41%  [OK] https://youtu.be/fETWFWOUSC0?is=ytV8R0T--g6JKQZc
@@ -273,5 +274,8 @@
 89. id 67817 (id 67817) — 1
      #46 Slaughterhouse — 100%  [OK] https://youtu.be/L5OmVKbMEoE
 
-90. id 8527 (id 8527) — 1
+90. id 67847 (id 67847) — 1
+     #108 The Plunge — 67%  [OK] https://www.youtube.com/watch?v=c5AC7hFTnvU
+
+91. id 8527 (id 8527) — 1
      #25 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
