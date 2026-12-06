@@ -3991,3 +3991,20 @@
     общие каналы: https://www.youtube.com/@Cyndaver
     поглощено: wml5161 (cyndave_r), аккаунты: {'wml': [5161]}
 
+===== 2026-12-06 20:46:53 UTC: склеено групп 4, поглощено записей 4 =====
+СКЛЕЕНО В 24827 (pepsi4412)
+    общие каналы: https://www.youtube.com/@pepsiiiiiii
+    поглощено: pc73088 (pepsi4412), аккаунты: {'pointercrate': [73088]}
+
+СКЛЕЕНО В 31671 (gmdzeroxreal)
+    общие каналы: https://www.youtube.com/@gmdzeroxreal
+    поглощено: pc67006 (gmdzerox), аккаунты: {'pointercrate': [67006]}
+
+СКЛЕЕНО В 50133 (gdaidenn)
+    общие каналы: https://www.youtube.com/@gdaidenn
+    поглощено: pc71720 (gdaidenn), аккаунты: {'pointercrate': [71720]}
+
+СКЛЕЕНО В 66067 (Pxlishgmd)
+    общие каналы: https://www.youtube.com/@Pxlish
+    поглощено: pc62368 (Pxlish), аккаунты: {'pointercrate': [62368]}
+
