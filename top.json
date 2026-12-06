@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:58:04.270Z",
+ "generated": "2026-12-06T16:51:47.415Z",
  "users": [
   {
    "place": 1,
@@ -111,6 +111,15 @@
   },
   {
    "place": 13,
+   "oldPlace": 15,
+   "id": "26548",
+   "name": "dovvin_",
+   "country": "Poland",
+   "points": 5638.66,
+   "basePoints": 5218.66
+  },
+  {
+   "place": 14,
    "oldPlace": 13,
    "id": "15566",
    "name": "weyolll3",
@@ -119,22 +128,13 @@
    "basePoints": 5449.35
   },
   {
-   "place": 14,
+   "place": 15,
    "oldPlace": 14,
    "id": "14541",
    "name": "eastshark",
    "country": "Spain",
    "points": 5323.47,
    "basePoints": 5323.47
-  },
-  {
-   "place": 15,
-   "oldPlace": 15,
-   "id": "26548",
-   "name": "dovvin_",
-   "country": "Poland",
-   "points": 5218.66,
-   "basePoints": 5218.66
   },
   {
    "place": 16,
@@ -291,21 +291,21 @@
   },
   {
    "place": 33,
+   "oldPlace": 41,
+   "id": "11811",
+   "name": "XaLVaL",
+   "country": "Russia",
+   "points": 3518.13,
+   "basePoints": 3188.13
+  },
+  {
+   "place": 34,
    "oldPlace": 33,
    "id": "14473",
    "name": "LAMINGTON",
    "country": "Australia",
    "points": 3496.64,
    "basePoints": 3496.64
-  },
-  {
-   "place": 34,
-   "oldPlace": 41,
-   "id": "11811",
-   "name": "XaLVaL",
-   "country": "Russia",
-   "points": 3492.25,
-   "basePoints": 3188.13
   },
   {
    "place": 35,
