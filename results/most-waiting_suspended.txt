@@ -209,7 +209,7 @@
      #46 Slaughterhouse — 59%  [OK] https://youtu.be/Mrdfv7Dhs84?si=rQYQdV8J4kFEVeOx
 
 68. id 64834 (id 64834) — 1
-     #46 Slaughterhouse — 100%  [OK] https://youtu.be/ySSAku4Y1K4
+     #46 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=ySSAku4Y1K4
 
 69. id 64856 (id 64856) — 1
      #73 NOMAD — 55%  [OK] https://youtu.be/B3h0kYgIA1Q
@@ -271,11 +271,14 @@
 88. id 67727 (id 67727) — 1
      #46 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=KeC0v5Nj8io
 
-89. id 67817 (id 67817) — 1
-     #46 Slaughterhouse — 100%  [OK] https://youtu.be/L5OmVKbMEoE
-
-90. id 67847 (id 67847) — 1
+89. id 67847 (id 67847) — 1
      #108 The Plunge — 67%  [OK] https://www.youtube.com/watch?v=c5AC7hFTnvU
 
-91. id 8527 (id 8527) — 1
+90. id 67901 (id 67901) — 1
+     #46 Slaughterhouse — 100%  [OK] https://vt.tiktok.com/ZSsW3TNfG/
+
+91. id 67904 (id 67904) — 1
+     #46 Slaughterhouse — 100%  [OK] https://youtu.be/txNu0LcESr8?is=GmfCP2GRy3q8V9Ov
+
+92. id 8527 (id 8527) — 1
      #25 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
