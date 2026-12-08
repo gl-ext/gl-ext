@@ -1,10 +1,11 @@
 {
   "users": {
-    "3071": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
-    "3072": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
-    "3073": {"nick": "Krivar", "country_code": null, "gdr_id": "pc72951", "records": [["BEING HOME", 100, ""]]},
-    "3074": {"nick": "샤인", "country_code": null, "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
-    "3075": {"nick": "Evs5", "country_code": null, "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]},
-    "3076": {"nick": "PlayboiMalin", "country_code": null, "gdr_id": "pc73603", "records": [["Sevvend Clubstep", 100, ""]]}
+    "3075": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
+    "1585": {"nick": "AJXPRO", "country_code": "PR", "gdr_id": "19104", "records": [["Slaughterhouse", 100, ""], ["Edge of Destiny", 100, ""], ["Sonic Wave Infinity", 100, ""], ["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""], ["Sakupen Circles", 70, ""]]},
+    "2372": {"nick": "#pc65113", "country_code": "NL", "gdr_id": "pc65113", "records": [["The Golden", 100, ""], ["Oblivion", 100, ""], ["Shukketsu", 100, ""], ["shimmer", 100, ""]]},
+    "3076": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
+    "3077": {"nick": "DemoXD", "country_code": "MX", "gdr_id": "1916", "records": [["Tartarus", 100, ""], ["Zodiac", 100, ""], ["Thinking Space", 100, ""], ["Cosmic Cyclone", 100, ""]]},
+    "3078": {"nick": "샤인", "country_code": null, "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
+    "3079": {"nick": "Evs5", "country_code": null, "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]}
   }
 }
