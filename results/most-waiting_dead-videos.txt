@@ -11,137 +11,62 @@
      #168 Levigo — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=R5N5W3z9jWs
      #208 Zodiac — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6YgMOWrT278
 
-3. id 22345 (id 22345) — 1
-     #774 Hyper Paradox — 100%  [УДАЛЕНО] https://youtu.be/NJOEbemh20I?si=Rb9lEIkR83mwMagh
-
-4. id 27083 (id 27083) — 1
-     #955 Sakupen Hell — 100%  [ПРИВАТНОЕ] https://youtu.be/1ueG82z2JpQ
-
-5. id 30399 (id 30399) — 1
-     #725 Black Blizzard — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=Y0EqzfsTYXw
-
-6. id 33103 (id 33103) — 1
+3. id 33103 (id 33103) — 1
      #244 Crimson Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=5x8ZvpliJDk
 
-7. id 34692 (id 34692) — 1
+4. id 34692 (id 34692) — 1
      #88 Sevvend Clubstep — 80%  [ПРИВАТНОЕ] https://youtu.be/Ug_fJZKn_i0?si=jZgvktB_DfbVEEUL
 
-8. id 35444 (id 35444) — 1
-     #1666 Sweater Weather — 100%  [ПРИВАТНОЕ] https://youtu.be/vBZcmNh_D5g
-
-9. id 36305 (id 36305) — 1
-     #1717 Cataclysm — 100%  [УДАЛЕНО] https://www.youtube.com/wach?v=C8iG8k-IB_s
-
-10. id 44713 (id 44713) — 1
+5. id 44713 (id 44713) — 1
      #1816 Acu — 100%  [УДАЛЕНО] https://youtube.com/shorts/HQHVK1t949I?si=5O-zwJbbGuY82vrK
 
-11. id 48661 (id 48661) — 1
+6. id 48661 (id 48661) — 1
      #253 SUPERHATEMEWORLD — 100%  [404] https://medal.tv/games/geometry-dash/clips/nQ9fOAGnNvljUD9h1?invite=cr-MSwySTksNjA4NzIzNzQ1
 
-12. id 52250 (id 52250) — 1
-     #1717 Cataclysm — 100%  [УДАЛЕНО] https://youtu.be/n_Lkkk7POoA?si=xv86YkZX0JUaz4sy
+7. id 52798 (id 52798) — 1
+     #1085 Bloodbath — 100%  [УДАЛЕНО] https://www.youtube.com/watcwh?v=VqcHh_82pA&t=4s
 
-13. id 5452 (id 5452) — 1
+8. id 5452 (id 5452) — 1
      #721 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
 
-14. id 54864 (id 54864) — 1
-     #1085 Bloodbath — 100%  [УДАЛЕНО] https://youtu.be/WqqCTj6Zc48?is=tGiogbSY-FSGWCo7
-
-15. id 57914 (id 57914) — 1
+9. id 57914 (id 57914) — 1
      #142 Tartarus — 100%  [ПРИВАТНОЕ] https://youtu.be/J-4Dc4BkEK8
 
-16. id 58011 (id 58011) — 1
-     #935 Silentium Gradas — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=qQRcbRMEDq4
-
-17. id 58451 (id 58451) — 1
+10. id 58451 (id 58451) — 1
      #1742 Azurite — 100%  [404] https://medal.tv/clips/o1XHfOKHZ5sFcPJYi
 
-18. id 59237 (id 59237) — 1
+11. id 59237 (id 59237) — 1
      #185 Aerial Gleam — 100%  [УДАЛЕНО] https://youtu.be/OwqSOvFFP6w?si=k3noGeJ_37VvzYqz
 
-19. id 59326 (id 59326) — 1
-     #197 Hard Machine — 100%  [УДАЛЕНО] https://youtu.be/RmchrdHNLSM?si=g7wOr6hpS9DTUF9l
-
-20. id 59915 (id 59915) — 1
+12. id 59915 (id 59915) — 1
      #1816 Acu — 100%  [401] https://drive.google.com/file/d/1fzCUlqq0tbiv0Os1RnSOJ7d7EWcoNtF0/view?usp=drivesdk
 
-21. id 61617 (id 61617) — 1
+13. id 61617 (id 61617) — 1
      #1085 Bloodbath — 100%  [401] https://drive.google.com/file/d/1aGXZbrNno0FMlrThsvHmzn-iW1ARI8xT/view?usp=drive_link
 
-22. id 62498 (id 62498) — 1
-     #146 UNKNOWN — 100%  [УДАЛЕНО] https://youtu.be/nfi0PoK6OPc?si=JbVSaUw5XO6hADF_
-
-23. id 63219 (id 63219) — 1
+14. id 63219 (id 63219) — 1
      #112 The Yangire — 100%  [УДАЛЕНО] https://youtu.be/7Q8HbEOiha8?si=KZJjfdaCqIBzYnzA
 
-24. id 64284 (id 64284) — 1
+15. id 64284 (id 64284) — 1
      #1816 Acu — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=zx-dZfzvHtE
 
-25. id 64384 (id 64384) — 1
-     #1732 niwa — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=hfcdt-nZS1k
-
-26. id 64819 (id 64819) — 1
-     #761 Astral Divinity — 100%  [УДАЛЕНО] https://www.youtube.com/@LacuffiOfficial
-
-27. id 64948 (id 64948) — 1
-     #1784 Prismatic — 100%  [УДАЛЕНО] https://youtu.be/pA4LXQuj314?si=MkzYrSnnBAoq5Ykl
-
-28. id 64966 (id 64966) — 1
-     #1859 Leyak — 100%  [УДАЛЕНО] https://youtu.be/zzVy_aKE7Gw?si=Ukwv80e9qsYX98D3
-
-29. id 64971 (id 64971) — 1
+16. id 64971 (id 64971) — 1
      #1752 Through The Decay — 100%  [ПРИВАТНОЕ] https://youtu.be/Jth95lkd3pc?is=FkFIdomT06UIBfRR
 
-30. id 65003 (id 65003) — 1
-     #1315 Grand Eclipse — 100%  [УДАЛЕНО] https://youtu.be/4KTeR4F1lKA
-
-31. id 65088 (id 65088) — 1
-     #1085 Bloodbath — 100%  [ПРИВАТНОЕ] https://youtu.be/L3XnVO6CgjY?si=yZC0jdWtZ9OoUK_X
-
-32. id 65280 (id 65280) — 1
-     #143 Waterfall — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=CWf3LKtjMuU
-
-33. id 65304 (id 65304) — 1
-     #725 Black Blizzard — 100%  [УДАЛЕНО] https://youtu.be/ZlClEB01Mec
-
-34. id 65332 (id 65332) — 1
-     #1013 moment — 100%  [ПРИВАТНОЕ] https://youtu.be/koKDWpIcF0E?si=VXtOpBtsfTaxTqZH
-
-35. id 65394 (id 65394) — 1
+17. id 65394 (id 65394) — 1
      #488 Sonic Wave — 100%  [УДАЛЕНО] https://youtube.com/shorts/7DCXWQ3sleQ?is=s-Cjl5tntju9V8ow
 
-36. id 65541 (id 65541) — 1
-     #1810 Red World — 100%  [УДАЛЕНО] https://youtube.com/g67ib648dce5967tyrfuytyft7ser
-
-37. id 65770 (id 65770) — 1
-     #1717 Cataclysm — 100%  [УДАЛЕНО] https://youtu.be/HuL6ShHAmn8?si=p8gBSiFmdga7XHkn
-
-38. id 6584 (id 6584) — 1
-     #955 Sakupen Hell — 100%  [УДАЛЕНО] https://www.youtube.com/@nfy1263
-
-39. id 66598 (id 66598) — 1
-     #1074 Aura — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=y0JGC-c9n5c
-
-40. id 66825 (id 66825) — 1
+18. id 66825 (id 66825) — 1
      #1859 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
 
-41. id 66925 (id 66925) — 1
+19. id 66925 (id 66925) — 1
      #223 Galeforce — 100%  [ПРИВАТНОЕ] https://youtu.be/pCJTirXaNiU
 
-42. id 66977 (id 66977) — 1
-     #666 Stereo Extremeness — 100%  [УДАЛЕНО] https://youtu.be/B_EBG3b5oIo?si=CCJmsHszZ25nuKtJ
-
-43. id 66982 (id 66982) — 1
-     #304 Deimos — 100%  [УДАЛЕНО] https://youtu.be/_929Ir9cX9M?si=O-_uJ0d9evRsPhJ3
-
-44. id 67242 (id 67242) — 1
-     #1717 Cataclysm — 100%  [УДАЛЕНО] https://youtube.com/AFuACKKuL25DyChxA
-
-45. id 67272 (id 67272) — 1
+20. id 67272 (id 67272) — 1
      #693 GREFG — 100%  [ПРИВАТНОЕ] https://youtu.be/8_bk-MW8Rpw
 
-46. id 67434 (id 67434) — 1
+21. id 67434 (id 67434) — 1
      #1178 Cat Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=KZk6sI-p9zM
 
-47. id 6890 (id 6890) — 1
+22. id 6890 (id 6890) — 1
      #208 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
