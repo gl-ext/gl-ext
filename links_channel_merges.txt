@@ -4013,3 +4013,8 @@
     общие каналы: https://www.youtube.com/@oliverbum
     поглощено: pc73710 (oliverbum), аккаунты: {'pointercrate': [73710]}
 
+===== 2026-12-08 18:46:19 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 7665 (ksojeweu)
+    общие каналы: https://www.youtube.com/@ksojeweu
+    поглощено: wml5572 (ksojeweu), аккаунты: {'wml': [5572]}
+
