@@ -4008,3 +4008,8 @@
     общие каналы: https://www.youtube.com/@Pxlish
     поглощено: pc62368 (Pxlish), аккаунты: {'pointercrate': [62368]}
 
+===== 2026-12-08 02:16:52 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 37840 (oliverbum)
+    общие каналы: https://www.youtube.com/@oliverbum
+    поглощено: pc73710 (oliverbum), аккаунты: {'pointercrate': [73710]}
+
