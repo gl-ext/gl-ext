@@ -1,7 +1,23 @@
 Видео: GlobalList
-/fulladd Trick, Anathema, https://www.youtube.com/watch?v=vU1B2fA_B9I
-/try Trick, Anathema
-
-Видео: GlobalList
 /fulladd GreenZz, poocubed, https://www.youtube.com/watch?v=T7gv2Tcd1E8
 /try GreenZz, poocubed
+
+Видео: Pointercrate
+/fulladd Tunax, andromeda, https://www.youtube.com/watch?v=qyWLURGU2mc
+/try Tunax, andromeda
+
+Видео: GlobalList
+/fulladd Timy, Azure Flare 66%, https://www.youtube.com/watch?v=fjWlRsZsJNA
+/try Timy, Azure Flare 66%
+
+Видео: Pointercrate
+/fulladd QillaqGD, NervHell, https://www.youtube.com/watch?v=KYzDoKryawI
+/try QillaqGD, NervHell
+
+Видео: Pointercrate
+/fulladd Jytr, poocubed, https://www.youtube.com/watch?v=rF8EQSm9KxM
+/try Jytr, poocubed
+
+Видео: Pointercrate
+/fulladd Eskimi, Acheron 83%, https://www.youtube.com/watch?v=l8BdCpJB6Qk
+/try Eskimi, Acheron 83%
