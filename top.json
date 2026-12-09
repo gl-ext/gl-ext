@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:51:22.841Z",
+ "generated": "2026-12-09T14:08:33.594Z",
  "users": [
   {
    "place": 1,
@@ -70,7 +70,7 @@
    "id": "14197",
    "name": "Sharkified",
    "country": "United-States",
-   "points": 6605.34,
+   "points": 6841.05,
    "basePoints": 6605.34
   },
   {
@@ -426,15 +426,6 @@
   },
   {
    "place": 48,
-   "oldPlace": 65,
-   "id": "14557",
-   "name": "CuatrocientosYT",
-   "country": "Spain",
-   "points": 2971.26,
-   "basePoints": 2399.26
-  },
-  {
-   "place": 49,
    "oldPlace": 47,
    "id": "15864",
    "name": "MeQ8cNv43s6A",
@@ -443,13 +434,22 @@
    "basePoints": 2910.84
   },
   {
-   "place": 50,
+   "place": 49,
    "oldPlace": 52,
    "id": "45796",
    "name": "Komet01",
    "country": "Poland",
    "points": 2842.44,
    "basePoints": 2663.2
+  },
+  {
+   "place": 50,
+   "oldPlace": 61,
+   "id": "997",
+   "name": "lanx",
+   "country": "Poland",
+   "points": 2787.48,
+   "basePoints": 2451.48
   }
  ]
 }
