@@ -1,11 +1,14 @@
 {
   "users": {
-    "3075": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
-    "1585": {"nick": "AJXPRO", "country_code": "PR", "gdr_id": "19104", "records": [["Slaughterhouse", 100, ""], ["Edge of Destiny", 100, ""], ["Sonic Wave Infinity", 100, ""], ["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""], ["Sakupen Circles", 70, ""]]},
-    "2372": {"nick": "#pc65113", "country_code": "NL", "gdr_id": "pc65113", "records": [["The Golden", 100, ""], ["Oblivion", 100, ""], ["Shukketsu", 100, ""], ["shimmer", 100, ""]]},
-    "3076": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
-    "3077": {"nick": "DemoXD", "country_code": "MX", "gdr_id": "1916", "records": [["Tartarus", 100, ""], ["Zodiac", 100, ""], ["Thinking Space", 100, ""], ["Cosmic Cyclone", 100, ""]]},
-    "3078": {"nick": "샤인", "country_code": null, "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
-    "3079": {"nick": "Evs5", "country_code": null, "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]}
+    "3078": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
+    "3079": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
+    "3080": {"nick": "Tïpower", "country_code": null, "gdr_id": "pc63825", "records": [["KOCMOC", 100, ""]]},
+    "3081": {"nick": "nile64", "country_code": "US", "gdr_id": "pc62810", "records": [["Through The Gates", 100, ""], ["Thinking Space", 100, ""]]},
+    "2154": {"nick": "#pc69355", "country_code": null, "gdr_id": "pc69355", "records": [["Tartarus", 100, ""], ["Levigo", 100, ""], ["Zodiac", 100, ""]]},
+    "3082": {"nick": "omxrz", "country_code": "EG", "gdr_id": "pc69394", "records": [["Verdant Landscape", 100, ""], ["paranoia", 100, ""], ["Zodiac", 100, ""]]},
+    "3083": {"nick": "샤인", "country_code": null, "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
+    "2616": {"nick": "#pc71196", "country_code": null, "gdr_id": "pc71196", "records": [["BRITNEY NO SCLEARS", 100, ""]]},
+    "3084": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
+    "3085": {"nick": "Evs5", "country_code": null, "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]}
   }
 }
