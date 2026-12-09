@@ -1,7 +1,7 @@
 Рекорды 'waiting', добавляющие игроку YouTube-канал (сверка с links.json)
 
 ════════ ЧУЖОЙ КАНАЛ — видео на канале другого игрока ════════
-(игроков: 11)
+(игроков: 10)
 
 1. id 64457 (id 64457) — 7
    чужой канал https://www.youtube.com/@chasegd123 — принадлежит: chaseqwe (id 34866)
@@ -60,10 +60,6 @@
    чужой канал https://www.youtube.com/@vadimka888-b9u — принадлежит: LIMBO41GD (id 20503)
      #1740 Anya III — 100%  https://youtu.be/C0pim5Wg_DY?si=F5hbmDDYyARlx4yP
 
-11. id 66658 (id 66658) — 1
-   чужой канал https://www.youtube.com/@doggiedasher — принадлежит: Doggie (id 16572)
-     #7 Green Bullet — 100%  https://www.youtube.com/watch?v=gB8slBPlOjc
-
 ════════ НОВЫЙ КАНАЛ — у игрока уже есть другие каналы, а это видео на новом ════════
 (игроков: 78)
 
@@ -105,32 +101,33 @@
      #1633 HyperSonic — 100%  https://youtu.be/7gEUGkQN0hI?si=9Y2HLQ_yvTutJO3M
      #1666 Sweater Weather — 100%  https://youtu.be/kjfq5miclmo
 
-5. id 55318 (id 55318) — 4; уже известные каналы: https://www.youtube.com/@frofen1337
+5. id 19425 (id 19425) — 4; уже известные каналы: https://www.youtube.com/@aknucatikgd
+   новый канал https://www.youtube.com/@catphyyyyy
+     #234 Renevant — 100%  https://youtu.be/IzI88hhKf-M?si=GRDJSBKh6qHtRnRd
+     #698 Quantum Processing — 100%  https://youtu.be/hF-BhkUm7Rc?si=pqdDKQX672cnfvHo
+     #700 Artificial Ascent — 100%  https://youtu.be/vborl1dXJuY?si=sPC1Wy4JnC2ARoMz
+     #1274 Caution — 100%  https://youtu.be/MKush63lMbM
+
+6. id 55318 (id 55318) — 4; уже известные каналы: https://www.youtube.com/@frofen1337
    новый канал https://www.youtube.com/@frofen
      #1365 Red World Rebirth — 100%  https://www.youtube.com/watch?v=5013LS-D3QY
      #1511 doradura — 100%  https://www.youtube.com/watch?v=q5jET_gC8HE
      #1591 The Flawless — 100%  https://www.youtube.com/watch?v=Bl5itb7I1S0
      #1810 Red World — 100%  https://www.youtube.com/watch?v=CyWMLFzVPIQ
 
-6. id 58726 (id 58726) — 4; уже известные каналы: https://www.youtube.com/@felipeleal6098
+7. id 58726 (id 58726) — 4; уже известные каналы: https://www.youtube.com/@felipeleal6098
    новый канал https://www.youtube.com/@felipelealbr
      #1013 moment — 100%  https://youtu.be/sggKl0WLa0U?is=ogtiluiGwu-mTxtX
      #1060 Prismatic Haze — 100%  https://youtu.be/8AI0YFS7AAg?is=_fyTvjPx7RymvnwR
      #1457 Napalm — 100%  https://youtu.be/Ah_lStQEbAQ?is=YQ5IRk-Z9QVH-68T
      #1859 Leyak — 100%  https://youtu.be/MRGcJC7WWMc?is=Qbh_j55r6aXKs5pm
 
-7. id 61456 (id 61456) — 4; уже известные каналы: https://www.youtube.com/@danik87430
+8. id 61456 (id 61456) — 4; уже известные каналы: https://www.youtube.com/@danik87430
    новый канал https://www.youtube.com/@daniil-verhushka
      #1178 Cat Planet — 100%  https://youtu.be/IFpskzAgVUM?si=B1MC2znZP4QwgJ_c
      #1631 The Lost Existence — 100%  https://youtu.be/9oItI2XprYY?si=RC12_Qd7gYH2an1Y
      #1666 Sweater Weather — 100%  https://youtu.be/IunCYVjy3PY
      #1788 Thanatophobia — 100%  https://youtu.be/qha-KvX7zCE
-
-8. id 19425 (id 19425) — 3; уже известные каналы: https://www.youtube.com/@aknucatikgd
-   новый канал https://www.youtube.com/@catphyyyyy
-     #234 Renevant — 100%  https://youtu.be/IzI88hhKf-M?si=GRDJSBKh6qHtRnRd
-     #698 Quantum Processing — 100%  https://youtu.be/hF-BhkUm7Rc?si=pqdDKQX672cnfvHo
-     #700 Artificial Ascent — 100%  https://youtu.be/vborl1dXJuY?si=sPC1Wy4JnC2ARoMz
 
 9. id 27522 (id 27522) — 3; уже известные каналы: https://www.youtube.com/@c3h8gd
    новый канал https://www.youtube.com/@lampo4ka5
