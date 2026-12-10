@@ -98432,7 +98432,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@Matvey-u7k"
+        "https://www.youtube.com/@Matvey-u7k",
+        "https://www.youtube.com/@briscrouleygmd"
       ]
     }
   },
@@ -117539,7 +117540,8 @@
     },
     "channels": {
       "tiktok": [
-        "https://www.tiktok.com/@binelchik"
+        "https://www.tiktok.com/@binelchik",
+        "https://www.tiktok.com/@binel4ik"
       ]
     }
   },
@@ -383896,6 +383898,11 @@
         73676
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@spookibii"
+      ]
     }
   },
   "pc73677": {
@@ -385190,6 +385197,11 @@
     "other_lists": {
       "pointercrate": [],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@GD_TheRealBadKiaros"
+      ]
     }
   },
   "64977": {
@@ -385331,6 +385343,141 @@
         73735
       ],
       "wml": []
+    }
+  },
+  "44119": {
+    "_name": "Vova",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@shokoladkavovasiu"
+      ]
+    }
+  },
+  "45260": {
+    "_name": "FluffyKORD",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@ThatKORD"
+      ]
+    }
+  },
+  "55354": {
+    "_name": "naoharv",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@hori_z0NGD"
+      ]
+    }
+  },
+  "58042": {
+    "_name": "Bo0bawamba",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@TJTheStormChaser1"
+      ]
+    }
+  },
+  "65067": {
+    "_name": "Jaws",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@gulp2.0-0"
+      ]
+    }
+  },
+  "68206": {
+    "_name": "fufu!",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@fufu.nation"
+      ]
+    }
+  },
+  "pc73736": {
+    "_name": "JackAndTheSlackAndTheGeometryDash",
+    "other_lists": {
+      "pointercrate": [
+        73736
+      ],
+      "wml": []
+    }
+  },
+  "pc73737": {
+    "_name": "KenzzLOL",
+    "other_lists": {
+      "pointercrate": [
+        73737
+      ],
+      "wml": []
+    }
+  },
+  "pc73738": {
+    "_name": "vFai",
+    "other_lists": {
+      "pointercrate": [
+        73738
+      ],
+      "wml": []
+    }
+  },
+  "pc73739": {
+    "_name": "HunorTgd (AxiomGD)",
+    "other_lists": {
+      "pointercrate": [
+        73739
+      ],
+      "wml": []
+    }
+  },
+  "pc73740": {
+    "_name": "Kappa",
+    "other_lists": {
+      "pointercrate": [
+        73740
+      ],
+      "wml": []
+    }
+  },
+  "pc73742": {
+    "_name": "soundserpent",
+    "other_lists": {
+      "pointercrate": [
+        73742
+      ],
+      "wml": []
+    }
+  },
+  "wml5695": {
+    "_name": "Esc4pe",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": [
+        5695
+      ]
     }
   }
 }
