@@ -3,45 +3,59 @@
 /try GreenZz, poocubed
 
 Видео: Pointercrate
-/fulladd Scotchtape, KOSETSU, https://www.youtube.com/watch?v=WvWY5uSssoY
-/try Scotchtape, KOSETSU
+/fulladd Gokill, andromeda, https://www.youtube.com/watch?v=mes9fWXvXWU
+/try Gokill, andromeda
+
+Видео: Pointercrate
+/fulladd CHOOONK, FOREST OF SPIKES, https://www.youtube.com/watch?v=kV6PIWwX-qM
+/try CHOOONK, FOREST OF SPIKES
 
 Видео: GlobalList
 /fulladd Timy, Azure Flare 66%, https://www.youtube.com/watch?v=fjWlRsZsJNA
 /try Timy, Azure Flare 66%
 
-Видео: Pointercrate
-/fulladd choko, Solar Flare, https://www.youtube.com/watch?v=_TVDvhFMdyc
-/try choko, Solar Flare
+/fulladd Raluca, УРОВЕНЬ xAbocto,
+/try Raluca, УРОВЕНЬ xAbocto
 
 Видео: Pointercrate
-/fulladd hundeguten, Trickshot, https://www.youtube.com/watch?v=LdkdIjndh9Y
-/try hundeguten, Trickshot
+/fulladd BockXO, TrakineS, https://www.youtube.com/watch?v=PxxiPLDUJzE
+/try BockXO, TrakineS
 
 Видео: Pointercrate
-/fulladd DrexX16, Verdant Landscape, https://www.youtube.com/watch?v=pT0c9GOHwoo
-/try DrexX16, Verdant Landscape
+/fulladd Mone, Tartarus, https://www.youtube.com/watch?v=QdG3lVUIeNc
+/try Mone, Tartarus
 
 Видео: Pointercrate
-/fulladd tablesalt, poocubed, https://www.youtube.com/watch?v=AlpONLy5dJk
-/try tablesalt, poocubed
+/fulladd UnityHost, Voltage, https://www.youtube.com/watch?v=t5xwYcKd3wI
+/try UnityHost, Voltage
+
+/fulladd Magmeta, УРОВЕНЬ xAbocto,
+/try Magmeta, УРОВЕНЬ xAbocto
 
 Видео: Pointercrate
-/fulladd Thinman, ORDINARY, https://www.youtube.com/watch?v=ameuQfpbrk4
-/try Thinman, ORDINARY
+/fulladd diabolix, Climax, https://www.youtube.com/watch?v=NyhceFgppF0
+/try diabolix, Climax
 
 Видео: Pointercrate
-/fulladd ioi890, paranoia, https://www.youtube.com/watch?v=1DDODsY2HTE
-/try ioi890, paranoia
+/fulladd CZOPIKS, Tartarus, https://www.youtube.com/watch?v=FAxpyjI5Heo
+/try CZOPIKS, Tartarus
 
 Видео: Pointercrate
-/fulladd L3S, ORDINARY, https://www.youtube.com/watch?v=7L73jrfjgrs
-/try L3S, ORDINARY
+/fulladd HunajaMeloni, Critical Heat, https://www.youtube.com/watch?v=Beb5_lb1SDM
+/try HunajaMeloni, Critical Heat
 
 Видео: Pointercrate
-/fulladd Teniux, CHROMACAVE, https://www.youtube.com/watch?v=7LWD_XtZu5s
-/try Teniux, CHROMACAVE
+/fulladd SpaceDK, Sanctity, https://www.youtube.com/watch?v=apt9DpIUrY4
+/try SpaceDK, Sanctity
 
 Видео: Pointercrate
-/fulladd Deathrange, Sanctity, https://www.youtube.com/watch?v=Q3Gl6bNwlRQ
-/try Deathrange, Sanctity
+/fulladd Detrezo, Oblivion, https://www.youtube.com/watch?v=p9O8vqrZOuY
+/try Detrezo, Oblivion
+
+Видео: Pointercrate
+/fulladd TurtleMaster, Climax, https://www.youtube.com/watch?v=vqSxQ83iR2U
+/try TurtleMaster, Climax
+
+Видео: Pointercrate
+/fulladd Amine1278, KOCMOC 73%, https://www.youtube.com/watch?v=OFexlQlZgvw
+/try Amine1278, KOCMOC 73%
