@@ -22,20 +22,17 @@
 7. id 5452 (id 5452) — 1
      #722 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
 
-8. id 59915 (id 59915) — 1
-     #1817 Acu — 100%  [401] https://drive.google.com/file/d/1fzCUlqq0tbiv0Os1RnSOJ7d7EWcoNtF0/view?usp=drivesdk
-
-9. id 61617 (id 61617) — 1
+8. id 61617 (id 61617) — 1
      #1086 Bloodbath — 100%  [401] https://drive.google.com/file/d/1aGXZbrNno0FMlrThsvHmzn-iW1ARI8xT/view?usp=drive_link
 
-10. id 66825 (id 66825) — 1
+9. id 66825 (id 66825) — 1
      #1860 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
 
-11. id 67325 (id 67325) — 1
+10. id 67325 (id 67325) — 1
      #1785 Prismatic — 100%  [OK] https://docs.google.com/videos/d/1KyVFV9_Oq0cVviFpIN5I5XW9d3HjYuqKk2kUS1mh_Vk/play?usp=sharing
 
-12. id 67974 (id 67974) — 1
+11. id 67974 (id 67974) — 1
      #1718 Cataclysm — 100%  [OK] https://drive.google.com/file/d/1Dvd1cghU9AEQm-r6dfqKCH5KOK2mHSzU/view?usp=drive_link
 
-13. id 68157 (id 68157) — 1
+12. id 68157 (id 68157) — 1
      #1817 Acu — 100%  [OK] https://drive.google.com/file/d/183o9sJa-fSkxLNtayvOwDjnw0iNlcbti/view?usp=drive_link
