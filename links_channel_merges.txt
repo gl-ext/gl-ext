@@ -4032,3 +4032,12 @@
     общие каналы: https://www.youtube.com/@CZOPIKS
     поглощено: pc73672 (czopi), аккаунты: {'pointercrate': [73672]}
 
+===== 2026-12-11 15:24:13 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 26762 (RayZ)
+    общие каналы: https://www.youtube.com/@gmdrayz
+    поглощено: pc73607 (Rayz[GD]), аккаунты: {'pointercrate': [73607]}
+
+СКЛЕЕНО В 63041 (vengefol)
+    общие каналы: https://www.youtube.com/@vengefol
+    поглощено: pc73695 (vengefol), аккаунты: {'pointercrate': [73695]}
+
