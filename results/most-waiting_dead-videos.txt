@@ -1,29 +1,43 @@
 Рекорды 'waiting' с удалённым или недоступным видео
 
-1. id 58627 (id 58627) — 3
+1. id 45351 (id 45351) — 12
+     #213 IRIS — 100%  [УДАЛЕНО] https://youtu.be/3E1WzJIisbc?si=TpLSAw9kmGiWRHh-
+     #350 Ghoul — 100%  [УДАЛЕНО] https://youtu.be/UcUZoWTsku0
+     #527 Chromatic Haze — 100%  [УДАЛЕНО] https://youtu.be/lkLM8shg3Jw
+     #763 Balengu Vortex — 100%  [УДАЛЕНО] https://youtu.be/NH9Op8bD5MY
+     #852 hot rod — 100%  [УДАЛЕНО] https://youtu.be/sKhJfwlaDSk?si=KVY6JFbeoscohsi2
+     #972 Carcano — 100%  [УДАЛЕНО] https://youtu.be/AJ9uoDMgBuM
+     #1061 Prismatic Haze — 100%  [УДАЛЕНО] https://youtu.be/Bi8o9FnXMO8
+     #1086 Bloodbath — 100%  [УДАЛЕНО] https://youtu.be/ekHTOzGEgyw
+     #1512 doradura — 100%  [УДАЛЕНО] https://youtu.be/-KDO5BqnnjU
+     #1529 Crowd Control — 100%  [УДАЛЕНО] https://youtu.be/p1ncH24kuS0
+     #1530 Steel Terrors — 100%  [УДАЛЕНО] https://youtu.be/adozPXK138c
+     #1807 troll level — 100%  [УДАЛЕНО] https://youtu.be/lQh9PboBR0A
+
+2. id 930 (id 930) — 4
+     #765 TURN THE LIGHTS OFF — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
+     #937 Blade of Justice — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
+     #1481 reverence — 100%  [ПРИВАТНОЕ] https://youtu.be/tpVdfp9KQJk?si=qDRgPoEuMz8RqVBW
+     #1513 Tung Tung Sahurcles — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
+
+3. id 58627 (id 58627) — 3
      #393 Arctic Lights — 100%  [ПРИВАТНОЕ] https://youtu.be/jiHgsg3y8e8?si=tEglZWwCU7mplViJ
      #800 Dolos — 100%  [ПРИВАТНОЕ] https://youtu.be/2hMR-N0_mcE?si=_8Ip-TqwBSozCWvj
      #1811 Red World — 100%  [ПРИВАТНОЕ] https://youtu.be/esBeZHJuB8w?si=QRf6roqcrc0HwZhd
 
-2. id 65802 (id 65802) — 3
+4. id 65802 (id 65802) — 3
      #143 Tartarus — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6XMqiGS8GoY
      #169 Levigo — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=R5N5W3z9jWs
      #209 Zodiac — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6YgMOWrT278
 
-3. id 14699 (id 14699) — 1
-     #1308 SOAP — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=giT50GoJ4D8
-
-4. id 21104 (id 21104) — 1
+5. id 21104 (id 21104) — 1
      #1106 Pale Machine — 100%  [ПРИВАТНОЕ] https://youtu.be/HjttlXDfAOk
 
-5. id 32629 (id 32629) — 1
+6. id 32629 (id 32629) — 1
      #1718 Cataclysm — 100%  [УДАЛЕНО] https://youtube.com/@zxoul-y1h?si=6CZhkZGMvWFwcMQ3
 
-6. id 33019 (id 33019) — 1
+7. id 33019 (id 33019) — 1
      #1753 Through The Decay — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=qwTAa-H-kHk
-
-7. id 33103 (id 33103) — 1
-     #245 Crimson Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=5x8ZvpliJDk
 
 8. id 34692 (id 34692) — 1
      #88 Sevvend Clubstep — 80%  [ПРИВАТНОЕ] https://youtu.be/Ug_fJZKn_i0?si=jZgvktB_DfbVEEUL
@@ -64,20 +78,23 @@
 20. id 65394 (id 65394) — 1
      #489 Sonic Wave — 100%  [УДАЛЕНО] https://youtube.com/shorts/7DCXWQ3sleQ?is=s-Cjl5tntju9V8ow
 
-21. id 66492 (id 66492) — 1
+21. id 65588 (id 65588) — 1
+     #1733 niwa — 100%  [ПРИВАТНОЕ] https://youtu.be/DBh6gM35SCE?si=EvB44MGWm3A4gp23
+
+22. id 66492 (id 66492) — 1
      #1718 Cataclysm — 100%  [404] https://medal.tv/games/geometry-dash/clips/nUvQXeGEggEz8Fl6Q
 
-22. id 66821 (id 66821) — 1
+23. id 66821 (id 66821) — 1
      #1817 Acu — 100%  [404] https://medal.tv/games/geometry-dash/clips/nZvd7G8gdShPaCKcO?invite=cr-MSxnYnQsMjU1MzgwNDg2
 
-23. id 66825 (id 66825) — 1
+24. id 66825 (id 66825) — 1
      #1860 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
 
-24. id 67272 (id 67272) — 1
+25. id 67272 (id 67272) — 1
      #694 GREFG — 100%  [ПРИВАТНОЕ] https://youtu.be/8_bk-MW8Rpw
 
-25. id 67434 (id 67434) — 1
+26. id 67434 (id 67434) — 1
      #1179 Cat Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=KZk6sI-p9zM
 
-26. id 6890 (id 6890) — 1
+27. id 6890 (id 6890) — 1
      #209 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
