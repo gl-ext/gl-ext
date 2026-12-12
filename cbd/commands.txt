@@ -1,19 +1,25 @@
 Видео: Pointercrate
-/fulladd Jyvl01, Subterminal Point, https://www.youtube.com/watch?v=DByI6GeT288
-/try Jyvl01, Subterminal Point
+/fulladd Brian_Cheese, Ashley Wave Trials 78%, https://www.youtube.com/watch?v=qBxuStTMWD4
+/try Brian_Cheese, Ashley Wave Trials 78%
+
+/fulladd lovemycorpse, Acheron,
+/try lovemycorpse, Acheron
 
 Видео: Pointercrate
-/fulladd Dylanadv, Critical Heat, https://www.youtube.com/watch?v=wqzxck9f9LM
-/try Dylanadv, Critical Heat
+/fulladd infin1ty111, paranoia, https://www.youtube.com/watch?v=xBfUqepmi-I
+/try infin1ty111, paranoia
 
 Видео: Pointercrate
-/fulladd theGabinpro88, Sanctity, https://www.youtube.com/watch?v=2KG6Bst1WyM
-/try theGabinpro88, Sanctity
+/fulladd Jacob Nilsson, ORDINARY, https://www.youtube.com/watch?v=qcBNbpK34iU
+/try Jacob Nilsson, ORDINARY
 
 Видео: Pointercrate
-/fulladd PlayerMarto, Slaughterhouse, https://www.youtube.com/watch?v=6GzbCVkpDHo
-/try PlayerMarto, Slaughterhouse
+/fulladd kas ia, paranoia, https://www.youtube.com/watch?v=H92nj9YnhMY
+/try kas ia, paranoia
 
 Видео: Pointercrate
-/fulladd KennethGTW, Tartarus, https://www.youtube.com/watch?v=iSgrzjvzKD8
-/try KennethGTW, Tartarus
+/fulladd JV409, Slaughterhouse 80%, https://www.youtube.com/watch?v=_cKz_6LZYx0
+/try JV409, Slaughterhouse 80%
+
+/fulladd vaflya, Renevant,
+/try vaflya, Renevant
