@@ -1,42 +1,27 @@
 Видео: Pointercrate
-/fulladd hibachidefect, Slaughterhouse 87%, https://www.youtube.com/watch?v=oTkahvE7zQI
-/try hibachidefect, Slaughterhouse 87%
+/fulladd geodom, Acheron, https://www.youtube.com/watch?v=5usKyqfWj2s
+/try geodom, Acheron
 
 Видео: Pointercrate
-/fulladd TheSantyyy, Calibrate, https://www.youtube.com/watch?v=--iBAqp1cDE
-/try TheSantyyy, Calibrate
-
-Видео: GlobalList
-/fulladd yomayoCB, Trickshot, https://www.youtube.com/watch?v=dJ06kR7FsT0
-/try yomayoCB, Trickshot
+/fulladd mancersito, Saul Goodman, https://www.youtube.com/watch?v=QJpc6IPHH40
+/try mancersito, Saul Goodman
 
 Видео: Pointercrate
-/fulladd ApparentlyDan, Abyss of Darkness, https://www.youtube.com/watch?v=5C1uG_YhzGo
-/try ApparentlyDan, Abyss of Darkness
-
-Видео: GlobalList
-/fulladd kovosrutek, LIMBO, https://www.youtube.com/watch?v=AmCIv4bm6Us
-/try kovosrutek, LIMBO
+/fulladd TheFireInside, poocubed, https://www.youtube.com/watch?v=PVMvdsNoD0I
+/try TheFireInside, poocubed
 
 Видео: Pointercrate
-/fulladd maciussigma5, The Golden, https://www.youtube.com/watch?v=WPF6HDImh9s
-/try maciussigma5, The Golden
-
-/fulladd avudn, Trueffet,
-/try avudn, Trueffet
+/fulladd piesy, Calibrate, https://www.twitch.tv/videos/2952553923
+/try piesy, Calibrate
 
 Видео: Pointercrate
-/fulladd JV409, paranoia, https://www.youtube.com/watch?v=wcXKZVleSoA
-/try JV409, paranoia
+/fulladd ImCax, Sevvend Clubstep, https://www.youtube.com/watch?v=lZGH_dpbVDo
+/try ImCax, Sevvend Clubstep
 
 Видео: Pointercrate
-/fulladd Banani, The Golden, https://www.youtube.com/watch?v=L7Mr_OaIn0A
-/try Banani, The Golden
+/fulladd Pallo76, Sonic Wave Infinity, https://www.youtube.com/watch?v=uxzzvA5Efp4
+/try Pallo76, Sonic Wave Infinity
 
 Видео: Pointercrate
-/fulladd nootmax, Gaggatrondra, https://www.youtube.com/watch?v=5T2399I03AA
-/try nootmax, Gaggatrondra
-
-Видео: Pointercrate
-/fulladd Cooge, The Golden, https://www.youtube.com/watch?v=IrGcSk3XKDA
-/try Cooge, The Golden
+/fulladd hammy, paranoia, https://www.youtube.com/watch?v=wRAAp1WTVkc
+/try hammy, paranoia
