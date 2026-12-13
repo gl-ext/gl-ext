@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:14:09.805Z",
+ "generated": "2026-12-13T07:59:20.575Z",
  "users": [
   {
    "place": 1,
@@ -25,7 +25,7 @@
    "id": "16579",
    "name": "Netermind",
    "country": "United-States",
-   "points": 9396.43,
+   "points": 9650,
    "basePoints": 9396.43
   },
   {
@@ -264,6 +264,15 @@
   },
   {
    "place": 30,
+   "oldPlace": 39,
+   "id": "14431",
+   "name": "Axinity",
+   "country": "Denmark",
+   "points": 3695.38,
+   "basePoints": 3339.38
+  },
+  {
+   "place": 31,
    "oldPlace": 30,
    "id": "18719",
    "name": "ChopBlox",
@@ -272,7 +281,7 @@
    "basePoints": 3676.84
   },
   {
-   "place": 31,
+   "place": 32,
    "oldPlace": 31,
    "id": "14485",
    "name": "PoCle",
@@ -281,7 +290,7 @@
    "basePoints": 3616.02
   },
   {
-   "place": 32,
+   "place": 33,
    "oldPlace": 32,
    "id": "4825",
    "name": "Tunax",
@@ -290,7 +299,7 @@
    "basePoints": 3592.31
   },
   {
-   "place": 33,
+   "place": 34,
    "oldPlace": 33,
    "id": "14473",
    "name": "LAMINGTON",
@@ -299,7 +308,7 @@
    "basePoints": 3559.24
   },
   {
-   "place": 34,
+   "place": 35,
    "oldPlace": 35,
    "id": "51317",
    "name": "Cryostazz",
@@ -308,7 +317,7 @@
    "basePoints": 3483.25
   },
   {
-   "place": 35,
+   "place": 36,
    "oldPlace": 42,
    "id": "14557",
    "name": "CuatrocientosYT",
@@ -317,7 +326,7 @@
    "basePoints": 3205.41
   },
   {
-   "place": 36,
+   "place": 37,
    "oldPlace": 34,
    "id": "14466",
    "name": "ProudGiraffe311",
@@ -326,7 +335,7 @@
    "basePoints": 3526.49
   },
   {
-   "place": 37,
+   "place": 38,
    "oldPlace": 43,
    "id": "11811",
    "name": "XaLVaL",
@@ -335,7 +344,7 @@
    "basePoints": 3177.73
   },
   {
-   "place": 38,
+   "place": 39,
    "oldPlace": 36,
    "id": "16529",
    "name": "Albert",
@@ -344,7 +353,7 @@
    "basePoints": 3369.82
   },
   {
-   "place": 39,
+   "place": 40,
    "oldPlace": 37,
    "id": "14436",
    "name": "Laniakea",
@@ -353,22 +362,13 @@
    "basePoints": 3359.53
   },
   {
-   "place": 40,
+   "place": 41,
    "oldPlace": 38,
    "id": "14544",
    "name": "Hqmy",
    "country": "United-States",
    "points": 3345.65,
    "basePoints": 3345.65
-  },
-  {
-   "place": 41,
-   "oldPlace": 39,
-   "id": "14431",
-   "name": "Axinity",
-   "country": "Denmark",
-   "points": 3339.38,
-   "basePoints": 3339.38
   },
   {
    "place": 42,
