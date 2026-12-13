@@ -4067,3 +4067,16 @@
     общие каналы: https://www.youtube.com/@zsequel
     поглощено: wml5749 (zsequel), аккаунты: {'wml': [5749]}
 
+===== 2026-12-13 21:55:08 UTC: склеено групп 3, поглощено записей 3 =====
+СКЛЕЕНО В 27054 (Limestone)
+    общие каналы: https://www.youtube.com/@Limestone727
+    поглощено: pc73725 (Limestone), аккаунты: {'pointercrate': [73725]}
+
+СКЛЕЕНО В 28956 (fofaNN)
+    общие каналы: https://www.youtube.com/@fofaNNNNN
+    поглощено: pc72449 (fofaNN), аккаунты: {'pointercrate': [72449]}
+
+СКЛЕЕНО В 38584 (Goydaslav)
+    общие каналы: https://www.youtube.com/@GMDaun
+    поглощено: wml5131 (AchkihZhirliy), аккаунты: {'wml': [5131]}
+
