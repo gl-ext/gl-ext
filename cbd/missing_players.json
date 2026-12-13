@@ -1,10 +1,12 @@
 {
   "users": {
-    "3094": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
-    "3095": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
-    "3096": {"nick": "Geeg", "country_code": null, "gdr_id": "pc73139", "records": [["Slaughterhouse", 100, ""]]},
+    "3095": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
+    "81": {"nick": "UzuDen", "country_code": "RU", "gdr_id": "6617", "records": [["Silent clubstep", 100, ""]]},
+    "3096": {"nick": "Bloff", "country_code": null, "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
+    "127": {"nick": "privarskii", "country_code": "RU", "gdr_id": "17526", "records": [["Ashley Wave Trials", 89, ""]]},
     "3097": {"nick": "샤인", "country_code": null, "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
-    "3098": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
-    "3099": {"nick": "Evs5", "country_code": null, "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]}
+    "3098": {"nick": "CrimsonRedVermillion", "country_code": null, "gdr_id": "pc69411", "records": [["Sakupen Circles", 100, ""]]},
+    "3099": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
+    "3100": {"nick": "Evs5", "country_code": null, "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]}
   }
 }
