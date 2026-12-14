@@ -4080,3 +4080,12 @@
     общие каналы: https://www.youtube.com/@GMDaun
     поглощено: wml5131 (AchkihZhirliy), аккаунты: {'wml': [5131]}
 
+===== 2026-12-14 14:25:39 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 29783 (ReyX24)
+    общие каналы: https://www.youtube.com/@reytrvp
+    поглощено: pc73812 (Rey Trvp), аккаунты: {'pointercrate': [73812]}
+
+СКЛЕЕНО В 48015 (vFai)
+    общие каналы: https://www.youtube.com/@divineFaid
+    поглощено: pc73738 (vFai), аккаунты: {'pointercrate': [73738]}
+
