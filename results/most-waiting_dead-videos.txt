@@ -1,115 +1,113 @@
 Рекорды 'waiting' с удалённым или недоступным видео
 
 1. id 45351 (id 45351) — 12
-     #213 IRIS — 100%  [УДАЛЕНО] https://youtu.be/3E1WzJIisbc?si=TpLSAw9kmGiWRHh-
-     #350 Ghoul — 100%  [УДАЛЕНО] https://youtu.be/UcUZoWTsku0
-     #527 Chromatic Haze — 100%  [УДАЛЕНО] https://youtu.be/lkLM8shg3Jw
-     #763 Balengu Vortex — 100%  [УДАЛЕНО] https://youtu.be/NH9Op8bD5MY
-     #852 hot rod — 100%  [УДАЛЕНО] https://youtu.be/sKhJfwlaDSk?si=KVY6JFbeoscohsi2
-     #972 Carcano — 100%  [УДАЛЕНО] https://youtu.be/AJ9uoDMgBuM
-     #1061 Prismatic Haze — 100%  [УДАЛЕНО] https://youtu.be/Bi8o9FnXMO8
-     #1086 Bloodbath — 100%  [УДАЛЕНО] https://youtu.be/ekHTOzGEgyw
-     #1512 doradura — 100%  [УДАЛЕНО] https://youtu.be/-KDO5BqnnjU
-     #1529 Crowd Control — 100%  [УДАЛЕНО] https://youtu.be/p1ncH24kuS0
-     #1530 Steel Terrors — 100%  [УДАЛЕНО] https://youtu.be/adozPXK138c
-     #1807 troll level — 100%  [УДАЛЕНО] https://youtu.be/lQh9PboBR0A
+     #214 IRIS — 100%  [УДАЛЕНО] https://youtu.be/3E1WzJIisbc?si=TpLSAw9kmGiWRHh-
+     #351 Ghoul — 100%  [УДАЛЕНО] https://youtu.be/UcUZoWTsku0
+     #528 Chromatic Haze — 100%  [УДАЛЕНО] https://youtu.be/lkLM8shg3Jw
+     #764 Balengu Vortex — 100%  [УДАЛЕНО] https://youtu.be/NH9Op8bD5MY
+     #853 hot rod — 100%  [УДАЛЕНО] https://youtu.be/sKhJfwlaDSk?si=KVY6JFbeoscohsi2
+     #973 Carcano — 100%  [УДАЛЕНО] https://youtu.be/AJ9uoDMgBuM
+     #1062 Prismatic Haze — 100%  [УДАЛЕНО] https://youtu.be/Bi8o9FnXMO8
+     #1087 Bloodbath — 100%  [УДАЛЕНО] https://youtu.be/ekHTOzGEgyw
+     #1513 doradura — 100%  [УДАЛЕНО] https://youtu.be/-KDO5BqnnjU
+     #1530 Crowd Control — 100%  [УДАЛЕНО] https://youtu.be/p1ncH24kuS0
+     #1531 Steel Terrors — 100%  [УДАЛЕНО] https://youtu.be/adozPXK138c
+     #1808 troll level — 100%  [УДАЛЕНО] https://youtu.be/lQh9PboBR0A
 
-2. id 930 (id 930) — 4
-     #765 TURN THE LIGHTS OFF — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
-     #937 Blade of Justice — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
-     #1481 reverence — 100%  [ПРИВАТНОЕ] https://youtu.be/tpVdfp9KQJk?si=qDRgPoEuMz8RqVBW
-     #1513 Tung Tung Sahurcles — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
+2. id 58627 (id 58627) — 4
+     #394 Arctic Lights — 100%  [ПРИВАТНОЕ] https://youtu.be/jiHgsg3y8e8?si=tEglZWwCU7mplViJ
+     #490 Sonic Wave — 100%  [ПРИВАТНОЕ] https://youtu.be/03Dq87YfVE0?si=MGs4ALLu1i82WAGy
+     #801 Dolos — 100%  [ПРИВАТНОЕ] https://youtu.be/2hMR-N0_mcE?si=_8Ip-TqwBSozCWvj
+     #1812 Red World — 100%  [ПРИВАТНОЕ] https://youtu.be/esBeZHJuB8w?si=QRf6roqcrc0HwZhd
 
-3. id 58627 (id 58627) — 3
-     #393 Arctic Lights — 100%  [ПРИВАТНОЕ] https://youtu.be/jiHgsg3y8e8?si=tEglZWwCU7mplViJ
-     #800 Dolos — 100%  [ПРИВАТНОЕ] https://youtu.be/2hMR-N0_mcE?si=_8Ip-TqwBSozCWvj
-     #1811 Red World — 100%  [ПРИВАТНОЕ] https://youtu.be/esBeZHJuB8w?si=QRf6roqcrc0HwZhd
+3. id 930 (id 930) — 4
+     #766 TURN THE LIGHTS OFF — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
+     #938 Blade of Justice — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
+     #1482 reverence — 100%  [ПРИВАТНОЕ] https://youtu.be/tpVdfp9KQJk?si=qDRgPoEuMz8RqVBW
+     #1514 Tung Tung Sahurcles — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
 
 4. id 65802 (id 65802) — 3
-     #143 Tartarus — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6XMqiGS8GoY
-     #169 Levigo — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=R5N5W3z9jWs
-     #209 Zodiac — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6YgMOWrT278
+     #144 Tartarus — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6XMqiGS8GoY
+     #170 Levigo — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=R5N5W3z9jWs
+     #210 Zodiac — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6YgMOWrT278
 
 5. id 10611 (id 10611) — 1
-     #1370 Heartbeat — 100%  [УДАЛЕНО] https://youtu.be/pZ64KDv-FEk
+     #1371 Heartbeat — 100%  [УДАЛЕНО] https://youtu.be/pZ64KDv-FEk
 
 6. id 21104 (id 21104) — 1
-     #1106 Pale Machine — 100%  [ПРИВАТНОЕ] https://youtu.be/HjttlXDfAOk
+     #1107 Pale Machine — 100%  [ПРИВАТНОЕ] https://youtu.be/HjttlXDfAOk
 
 7. id 32629 (id 32629) — 1
-     #1718 Cataclysm — 100%  [УДАЛЕНО] https://youtube.com/@zxoul-y1h?si=6CZhkZGMvWFwcMQ3
+     #1719 Cataclysm — 100%  [УДАЛЕНО] https://youtube.com/@zxoul-y1h?si=6CZhkZGMvWFwcMQ3
 
 8. id 33019 (id 33019) — 1
-     #1753 Through The Decay — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=qwTAa-H-kHk
+     #1754 Through The Decay — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=qwTAa-H-kHk
 
 9. id 34692 (id 34692) — 1
-     #88 Sevvend Clubstep — 80%  [ПРИВАТНОЕ] https://youtu.be/Ug_fJZKn_i0?si=jZgvktB_DfbVEEUL
+     #89 Sevvend Clubstep — 80%  [ПРИВАТНОЕ] https://youtu.be/Ug_fJZKn_i0?si=jZgvktB_DfbVEEUL
 
-10. id 39237 (id 39237) — 1
-     #1718 Cataclysm — 100%  [ПРИВАТНОЕ] https://youtu.be/9oq6jTyc5Fk
+10. id 44713 (id 44713) — 1
+     #1818 Acu — 100%  [УДАЛЕНО] https://youtube.com/shorts/HQHVK1t949I?si=5O-zwJbbGuY82vrK
 
-11. id 44713 (id 44713) — 1
-     #1817 Acu — 100%  [УДАЛЕНО] https://youtube.com/shorts/HQHVK1t949I?si=5O-zwJbbGuY82vrK
+11. id 48661 (id 48661) — 1
+     #255 SUPERHATEMEWORLD — 100%  [404] https://medal.tv/games/geometry-dash/clips/nQ9fOAGnNvljUD9h1?invite=cr-MSwySTksNjA4NzIzNzQ1
 
-12. id 48661 (id 48661) — 1
-     #254 SUPERHATEMEWORLD — 100%  [404] https://medal.tv/games/geometry-dash/clips/nQ9fOAGnNvljUD9h1?invite=cr-MSwySTksNjA4NzIzNzQ1
+12. id 5452 (id 5452) — 1
+     #723 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
 
-13. id 5452 (id 5452) — 1
-     #722 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
+13. id 55006 (id 55006) — 1
+     #69 Sakupen Circles — 68%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=gof_38BVwOs
 
-14. id 55006 (id 55006) — 1
-     #68 Sakupen Circles — 68%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=gof_38BVwOs
+14. id 57914 (id 57914) — 1
+     #144 Tartarus — 100%  [ПРИВАТНОЕ] https://youtu.be/J-4Dc4BkEK8
 
-15. id 57914 (id 57914) — 1
-     #143 Tartarus — 100%  [ПРИВАТНОЕ] https://youtu.be/J-4Dc4BkEK8
+15. id 58451 (id 58451) — 1
+     #1744 Azurite — 100%  [404] https://medal.tv/clips/o1XHfOKHZ5sFcPJYi
 
-16. id 58451 (id 58451) — 1
-     #1743 Azurite — 100%  [404] https://medal.tv/clips/o1XHfOKHZ5sFcPJYi
+16. id 59237 (id 59237) — 1
+     #187 Aerial Gleam — 100%  [УДАЛЕНО] https://youtu.be/OwqSOvFFP6w?si=k3noGeJ_37VvzYqz
 
-17. id 59237 (id 59237) — 1
-     #186 Aerial Gleam — 100%  [УДАЛЕНО] https://youtu.be/OwqSOvFFP6w?si=k3noGeJ_37VvzYqz
+17. id 59329 (id 59329) — 1
+     #1818 Acu — 100%  [ПРИВАТНОЕ] https://youtu.be/-eMeIGcSqGw?is=do_IDTKaYHJ4-TfL
 
-18. id 59329 (id 59329) — 1
-     #1817 Acu — 100%  [ПРИВАТНОЕ] https://youtu.be/-eMeIGcSqGw?is=do_IDTKaYHJ4-TfL
+18. id 61005 (id 61005) — 1
+     #1793 Sephtis — 100%  [404] https://medal.tv/games/geometry-dash/clips/nYCQyeUgbU5PJHWva?invite=cr-MSxOTEssNDQyNzUzMzgx
 
-19. id 61005 (id 61005) — 1
-     #1792 Sephtis — 100%  [404] https://medal.tv/games/geometry-dash/clips/nYCQyeUgbU5PJHWva?invite=cr-MSxOTEssNDQyNzUzMzgx
+19. id 61617 (id 61617) — 1
+     #1087 Bloodbath — 100%  [401] https://drive.google.com/file/d/1aGXZbrNno0FMlrThsvHmzn-iW1ARI8xT/view?usp=drive_link
 
-20. id 61617 (id 61617) — 1
-     #1086 Bloodbath — 100%  [401] https://drive.google.com/file/d/1aGXZbrNno0FMlrThsvHmzn-iW1ARI8xT/view?usp=drive_link
+20. id 63219 (id 63219) — 1
+     #113 The Yangire — 100%  [УДАЛЕНО] https://youtu.be/7Q8HbEOiha8?si=KZJjfdaCqIBzYnzA
 
-21. id 63219 (id 63219) — 1
-     #112 The Yangire — 100%  [УДАЛЕНО] https://youtu.be/7Q8HbEOiha8?si=KZJjfdaCqIBzYnzA
+21. id 63433 (id 63433) — 1
+     #158 The Golden — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=hWFYOpoiF6I&t=34s
 
-22. id 63433 (id 63433) — 1
-     #157 The Golden — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=hWFYOpoiF6I&t=34s
+22. id 64284 (id 64284) — 1
+     #1818 Acu — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=zx-dZfzvHtE
 
-23. id 64284 (id 64284) — 1
-     #1817 Acu — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=zx-dZfzvHtE
+23. id 65588 (id 65588) — 1
+     #1734 niwa — 100%  [ПРИВАТНОЕ] https://youtu.be/DBh6gM35SCE?si=EvB44MGWm3A4gp23
 
-24. id 65588 (id 65588) — 1
-     #1733 niwa — 100%  [ПРИВАТНОЕ] https://youtu.be/DBh6gM35SCE?si=EvB44MGWm3A4gp23
+24. id 66006 (id 66006) — 1
+     #1087 Bloodbath — 100%  [ПРИВАТНОЕ] https://youtu.be/q2YRcbUrRZc?si=m920V6IMl-ZkX5LS
 
-25. id 66006 (id 66006) — 1
-     #1086 Bloodbath — 100%  [ПРИВАТНОЕ] https://youtu.be/q2YRcbUrRZc?si=m920V6IMl-ZkX5LS
+25. id 66492 (id 66492) — 1
+     #1719 Cataclysm — 100%  [404] https://medal.tv/games/geometry-dash/clips/nUvQXeGEggEz8Fl6Q
 
-26. id 66492 (id 66492) — 1
-     #1718 Cataclysm — 100%  [404] https://medal.tv/games/geometry-dash/clips/nUvQXeGEggEz8Fl6Q
+26. id 66821 (id 66821) — 1
+     #1818 Acu — 100%  [404] https://medal.tv/games/geometry-dash/clips/nZvd7G8gdShPaCKcO?invite=cr-MSxnYnQsMjU1MzgwNDg2
 
-27. id 66821 (id 66821) — 1
-     #1817 Acu — 100%  [404] https://medal.tv/games/geometry-dash/clips/nZvd7G8gdShPaCKcO?invite=cr-MSxnYnQsMjU1MzgwNDg2
+27. id 66825 (id 66825) — 1
+     #1861 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
 
-28. id 66825 (id 66825) — 1
-     #1860 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
+28. id 67272 (id 67272) — 1
+     #695 GREFG — 100%  [ПРИВАТНОЕ] https://youtu.be/8_bk-MW8Rpw
 
-29. id 67272 (id 67272) — 1
-     #694 GREFG — 100%  [ПРИВАТНОЕ] https://youtu.be/8_bk-MW8Rpw
+29. id 67330 (id 67330) — 1
+     #1087 Bloodbath — 100%  [УДАЛЕНО] https://youtu.be/bvNSduDIo3Y
 
-30. id 67330 (id 67330) — 1
-     #1086 Bloodbath — 100%  [УДАЛЕНО] https://youtu.be/bvNSduDIo3Y
+30. id 67434 (id 67434) — 1
+     #1180 Cat Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=KZk6sI-p9zM
 
-31. id 67434 (id 67434) — 1
-     #1179 Cat Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=KZk6sI-p9zM
-
-32. id 6890 (id 6890) — 1
-     #209 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
+31. id 6890 (id 6890) — 1
+     #210 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
