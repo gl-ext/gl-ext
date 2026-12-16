@@ -120,14 +120,13 @@
      #1683 AcropoliX — 100%  https://youtu.be/0y6pd70sOKA
      #1732 BRUTAL — 100%  https://youtu.be/0y6pd70sOKA
 
-3. id 33449 (id 33449) — 7; уже известные каналы: https://www.youtube.com/@itselorin, https://www.youtube.com/@selorin_n
+3. id 33449 (id 33449) — 6; уже известные каналы: https://www.youtube.com/@itselorin, https://www.youtube.com/@selorin_n
    новый канал https://www.youtube.com/@selorins
      #333 Nhelv — 100%  https://www.youtube.com/watch?v=E_A0mq592ow
      #1606 Alcatraz — 100%  https://www.youtube.com/watch?v=8g1ZQbRQR1g
      #1616 GLISTEN — 100%  https://www.youtube.com/watch?v=Plg9JKNmQ40
      #1640 phantasmagoria — 100%  https://www.youtube.com/watch?v=R31zvAoCb1Y
      #1739 Lost Love — 100%  https://www.youtube.com/watch?v=S32RSGwrJZQ
-     #1806 Proteus — 100%  https://www.youtube.com/watch?v=MQhLOn5Fl5Q
      #1851 rauchkammer — 100%  https://www.youtube.com/watch?v=IA8ryz4BjRA
 
 4. id 18540 (id 18540) — 5; уже известные каналы: https://www.youtube.com/@lennyfeus
@@ -182,44 +181,43 @@
      #1087 Bloodbath — 100%  https://www.youtube.com/live/0oBUnj1oZW8?si=ts8foHQlnwhcbrgX&t=8172
      #1668 Sweater Weather — 100%  https://youtu.be/OidNaDg38bQ
 
-11. id 38120 (id 38120) — 4; уже известные каналы: https://www.youtube.com/@graxis
-   новый канал https://www.youtube.com/@scwoqqq
-     #973 Carcano — 100%  https://youtu.be/PdWPxg5khBY?si=-Hx4hgtIEy2NETuy
-     #1167 cytokinesis — 100%  https://youtu.be/iiiLdyliI90?is=vKYzCUEDTgvkeL4d
-     #1313 Totem — 100%  https://youtu.be/t0lXROXmmFA?is=q0ZEIrgLdrhDk7r3
-     #1513 doradura — 100%  https://youtu.be/vEYa82qna-A?si=ttxEIdbAo4PKfYvy
-
-12. id 55318 (id 55318) — 4; уже известные каналы: https://www.youtube.com/@frofen1337
+11. id 55318 (id 55318) — 4; уже известные каналы: https://www.youtube.com/@frofen1337
    новый канал https://www.youtube.com/@frofen
      #1367 Red World Rebirth — 100%  https://www.youtube.com/watch?v=5013LS-D3QY
      #1513 doradura — 100%  https://www.youtube.com/watch?v=q5jET_gC8HE
      #1593 The Flawless — 100%  https://www.youtube.com/watch?v=Bl5itb7I1S0
      #1812 Red World — 100%  https://www.youtube.com/watch?v=CyWMLFzVPIQ
 
-13. id 55911 (id 55911) — 4; уже известные каналы: https://www.youtube.com/@s55rclllrus
+12. id 55911 (id 55911) — 4; уже известные каналы: https://www.youtube.com/@s55rclllrus
    новый канал https://www.youtube.com/@srclllgmd
      #756 Auditory Breaker — 100%  https://youtu.be/WgYQoOQobsA?si=IX_8eZNe5ThNQ5Cr
      #1719 Cataclysm — 100%  https://youtu.be/ba32BtGAHbU?si=T4G7g1CiVdMprpXz
      #1782 Shine For Me — 100%  https://youtu.be/ZVjMpvvwatY?si=9O1lAVQlVXYFWjwO
      #1812 Red World — 100%  https://youtu.be/ZABmVT19rmE?si=_QT7zm5bbeChJ8Yq
 
-14. id 13347 (id 13347) — 3; уже известные каналы: https://www.youtube.com/@mimchikyt
+13. id 13347 (id 13347) — 3; уже известные каналы: https://www.youtube.com/@mimchikyt
    новый канал https://www.youtube.com/@mimchikgmd
      #700 Quantum Processing — 100%  https://www.youtube.com/watch?v=PNBSsFeIeSM&t=15s
      #1602 Allegiance — 100%  https://www.youtube.com/watch?v=18avYK7FBwQ
      #1719 Cataclysm — 100%  https://www.youtube.com/watch?v=xRwpeDA30fk
 
-15. id 19676 (id 19676) — 3; уже известные каналы: https://www.youtube.com/@aitrof, https://www.youtube.com/@aitrof2
+14. id 19676 (id 19676) — 3; уже известные каналы: https://www.youtube.com/@aitrof, https://www.youtube.com/@aitrof2
    новый канал https://www.youtube.com/@aitgmd
      #939 Tenth Circle — 100%  https://www.youtube.com/watch?v=WY2ldVX4pcY
      #1513 doradura — 100%  https://www.youtube.com/watch?v=zhLYf1-S660
      #1668 Sweater Weather — 100%  https://youtu.be/gogrZd7C1a0
 
-16. id 20035 (id 20035) — 3; уже известные каналы: https://www.youtube.com/@clawesuperior
+15. id 20035 (id 20035) — 3; уже известные каналы: https://www.youtube.com/@clawesuperior
    новый канал https://www.youtube.com/@c-lawe
      #1816 Twitch Denan — 100%  https://youtu.be/poEsjiA0voA?si=zQrzZNhRXcsMGZpv
      #1818 Acu — 100%  https://youtu.be/6d0UtNnJjN4?si=ioDhdbCMCap2yE64
      #1863 MY SONG — 100%  https://youtu.be/eeaET8FH0dI?si=HSQ0SOjYS51YX-cL
+
+16. id 21128 (id 21128) — 3; уже известные каналы: https://www.youtube.com/@dim1x-qwe
+   новый канал https://www.youtube.com/@frickgmd
+     #763 Astral Divinity — 100%  https://www.youtube.com/watch?v=QDdF5eTaYIg
+     #1513 doradura — 100%  https://www.youtube.com/watch?v=7xNLi-4dANA
+     #1668 Sweater Weather — 100%  https://www.youtube.com/watch?v=8kyAtXzF5oI
 
 17. id 23068 (id 23068) — 3; уже известные каналы: https://www.youtube.com/@crimzonovlive
    новый канал https://www.youtube.com/@nuxisgmd
