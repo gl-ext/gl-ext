@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:52:18.674Z",
+  "generated": "2026-12-16T15:01:36.241Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -74,6 +74,7 @@
       [1733,148,"UNKNOWN",100,"",null,null,null,"my_extras",7,0]
     ],
     "4387": [
+      [2841,45,"Subterminal Point",90,"",null,null,null,"my_extras",135.33,0],
       [3228,78,"Hazard Duty Pay",100,"",null,null,null,"my_extras",77,0],
       [3061,89,"Sevvend Clubstep",100,"",null,null,null,"my_extras",66,0]
     ],
@@ -88,7 +89,8 @@
       [1963,92,"Deadlier Clubstep",64,"",null,null,null,"my_extras",19.77,0]
     ],
     "5531": [
-      [2660,8,"Tidal Wave",74,"",null,null,null,"my_extras",255.35,0]
+      [2660,8,"Tidal Wave",74,"",null,null,null,"my_extras",255.35,0],
+      [3125,62,"Snowbound",100,"",null,null,null,"my_extras",184,0]
     ],
     "5532": [
       [1732,69,"Sakupen Circles",67,"",null,null,null,"my_extras",32.97,0]
@@ -179,6 +181,9 @@
     "6455": [
       [2656,35,"Acheron",95,"",null,null,null,"my_extras",162.92,0]
     ],
+    "6542": [
+      [1740,162,"Oblivion",100,"",null,null,null,"my_extras",4.2,0]
+    ],
     "6565": [
       [2485,68,"Firework",74,"",null,null,null,"my_extras",48.68,0],
       [2843,109,"The Plunge",100,"",65,null,null,"my_extras",46,13.23]
@@ -205,14 +210,14 @@
     "6638": [
       [2550,116,"Decks Dark",83,"",null,null,null,"my_extras",15.7,0]
     ],
+    "6779": [
+      [2018,279,"Shardscapes",100,"",null,null,null,"my_extras",0.98,0]
+    ],
     "6786": [
       [2653,22,"Silent clubstep",62,"",null,null,null,"my_extras",140.22,0]
     ],
     "6800": [
       [3061,89,"Sevvend Clubstep",89,"",null,null,null,"my_extras",29.07,0]
-    ],
-    "6836": [
-      [2653,22,"Silent clubstep",100,"",70,null,null,"my_extras",392,152.28]
     ],
     "6839": [
       [2485,68,"Firework",88,"",75,null,null,"my_extras",59.5,49.45]
@@ -425,9 +430,6 @@
     ],
     "16576": [
       [2809,28,"Anathema",92,"",null,null,null,"my_extras",166.59,0]
-    ],
-    "16579": [
-      [3429,10,"Antarctic Lights",86,"",null,null,null,"my_extras",253.57,0]
     ],
     "16652": [
       [2657,38,"Tunnel of Despair",71,"",null,null,null,"my_extras",100.22,0]
@@ -805,6 +807,7 @@
       [1995,231,"Cold Sweat",100,"",null,null,null,"my_extras",1.4,0]
     ],
     "34092": [
+      [3432,65,"Wild Roses",100,"",null,null,null,"my_extras",160,0],
       [2485,68,"Firework",100,"",null,null,null,"my_extras",136,0],
       [3061,89,"Sevvend Clubstep",100,"",null,null,null,"my_extras",66,0]
     ],
@@ -830,7 +833,6 @@
       [3461,40,"Fiberglass",100,"",null,null,null,"my_extras",320,0]
     ],
     "35482": [
-      [1754,144,"Tartarus",100,"",null,null,null,"my_extras",11,0],
       [2222,160,"Verdant Landscape",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "35510": [
