@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:01:36.241Z",
+ "generated": "2026-12-16T22:35:19.601Z",
  "users": [
   {
    "place": 1,
@@ -267,7 +267,7 @@
    "oldPlace": 29,
    "id": "5577",
    "name": "Serpentical",
-   "country": "Unknown",
+   "country": "Hungary",
    "points": 3720.27,
    "basePoints": 3720.27
   },
@@ -435,21 +435,21 @@
   },
   {
    "place": 49,
+   "oldPlace": 50,
+   "id": "14223",
+   "name": "Johnlikesdiamond",
+   "country": "United-States",
+   "points": 2950.13,
+   "basePoints": 2702.13
+  },
+  {
+   "place": 50,
    "oldPlace": 55,
    "id": "13671",
    "name": "Jerpaa",
    "country": "Finland",
    "points": 2918.02,
    "basePoints": 2594.02
-  },
-  {
-   "place": 50,
-   "oldPlace": 48,
-   "id": "15864",
-   "name": "MeQ8cNv43s6A",
-   "country": "Japan",
-   "points": 2859.44,
-   "basePoints": 2859.44
   }
  ]
 }
