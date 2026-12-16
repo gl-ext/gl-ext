@@ -20,19 +20,16 @@
      #801 Dolos — 100%  [ПРИВАТНОЕ] https://youtu.be/2hMR-N0_mcE?si=_8Ip-TqwBSozCWvj
      #1812 Red World — 100%  [ПРИВАТНОЕ] https://youtu.be/esBeZHJuB8w?si=QRf6roqcrc0HwZhd
 
-3. id 930 (id 930) — 4
-     #766 TURN THE LIGHTS OFF — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
-     #938 Blade of Justice — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
-     #1482 reverence — 100%  [ПРИВАТНОЕ] https://youtu.be/tpVdfp9KQJk?si=qDRgPoEuMz8RqVBW
-     #1514 Tung Tung Sahurcles — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=tDF9f_cJfP4
-
-4. id 65802 (id 65802) — 3
+3. id 65802 (id 65802) — 3
      #144 Tartarus — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6XMqiGS8GoY
      #170 Levigo — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=R5N5W3z9jWs
      #210 Zodiac — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6YgMOWrT278
 
-5. id 21104 (id 21104) — 1
+4. id 21104 (id 21104) — 1
      #1107 Pale Machine — 100%  [ПРИВАТНОЕ] https://youtu.be/HjttlXDfAOk
+
+5. id 2981 (id 2981) — 1
+     #69 Sakupen Circles — 100%  [ПРИВАТНОЕ] https://youtu.be/BIPcaV18Vb8
 
 6. id 32629 (id 32629) — 1
      #1719 Cataclysm — 100%  [УДАЛЕНО] https://youtube.com/@zxoul-y1h?si=6CZhkZGMvWFwcMQ3
@@ -91,11 +88,8 @@
 24. id 67272 (id 67272) — 1
      #695 GREFG — 100%  [ПРИВАТНОЕ] https://youtu.be/8_bk-MW8Rpw
 
-25. id 67330 (id 67330) — 1
-     #1087 Bloodbath — 100%  [УДАЛЕНО] https://youtu.be/bvNSduDIo3Y
-
-26. id 67434 (id 67434) — 1
+25. id 67434 (id 67434) — 1
      #1180 Cat Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=KZk6sI-p9zM
 
-27. id 6890 (id 6890) — 1
+26. id 6890 (id 6890) — 1
      #210 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
