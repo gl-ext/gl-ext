@@ -1,9 +1,12 @@
 {
   "users": {
-    "3109": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
-    "3110": {"nick": "Bloff", "country_code": "CA", "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
-    "3111": {"nick": "샤인", "country_code": "KR", "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
-    "3112": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
-    "3113": {"nick": "Evs5", "country_code": "US", "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]}
+    "3113": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
+    "502": {"nick": "Kyy", "country_code": "RO", "gdr_id": "pc61711", "records": [["Silent clubstep", 100, ""], ["Slaughterhouse", 100, ""], ["poocubed", 100, ""], ["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""], ["paranoia", 100, ""]]},
+    "3114": {"nick": "Bloff", "country_code": "CA", "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
+    "3115": {"nick": "샤인", "country_code": "KR", "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
+    "3116": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
+    "3117": {"nick": "gus", "country_code": "BR", "gdr_id": "pc64630", "records": [["Oblivion", 100, ""], ["Saul Goodman", 71, ""], ["Promethean", 100, ""], ["SUPERHATEMEWORLD", 100, ""]]},
+    "3118": {"nick": "Evs5", "country_code": "US", "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]},
+    "3119": {"nick": "vjwhl", "country_code": "KR", "gdr_id": "pc65498", "records": [["Levigo", 100, ""], ["DISCONNECT", 100, ""], ["Cold Sweat", 100, ""]]}
   }
 }
