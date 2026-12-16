@@ -265,5 +265,8 @@
 87. id 68442 (id 68442) — 1
      #26 andromeda — 81%  [OK] https://www.youtube.com/watch?v=Yk63WhM6jG8
 
-88. id 8527 (id 8527) — 1
+88. id 68663 (id 68663) — 1
+     #144 Tartarus — 100%  [OK] https://youtu.be/5qUDF_KREO8?si=LhAa2cpypmDj-yDj
+
+89. id 8527 (id 8527) — 1
      #26 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
