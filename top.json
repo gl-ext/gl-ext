@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:27:37.637Z",
+ "generated": "2026-12-16T03:52:18.674Z",
  "users": [
   {
    "place": 1,
@@ -435,21 +435,21 @@
   },
   {
    "place": 49,
+   "oldPlace": 55,
+   "id": "13671",
+   "name": "Jerpaa",
+   "country": "Finland",
+   "points": 2918.02,
+   "basePoints": 2594.02
+  },
+  {
+   "place": 50,
    "oldPlace": 48,
    "id": "15864",
    "name": "MeQ8cNv43s6A",
    "country": "Japan",
    "points": 2859.44,
    "basePoints": 2859.44
-  },
-  {
-   "place": 50,
-   "oldPlace": 54,
-   "id": "45796",
-   "name": "Komet01",
-   "country": "Poland",
-   "points": 2796.04,
-   "basePoints": 2616.8
   }
  ]
 }
