@@ -268,5 +268,8 @@
 88. id 68663 (id 68663) — 1
      #144 Tartarus — 100%  [OK] https://youtu.be/5qUDF_KREO8?si=LhAa2cpypmDj-yDj
 
-89. id 8527 (id 8527) — 1
+89. id 68709 (id 68709) — 1
+     #10 Antarctic Lights — 86%  [OK] https://youtu.be/FeUsbuCdY1c?is=KZ5DdolpHYGmWPKe
+
+90. id 8527 (id 8527) — 1
      #26 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
