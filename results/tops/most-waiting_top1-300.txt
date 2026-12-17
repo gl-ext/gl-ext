@@ -3129,104 +3129,113 @@
 877. id 68663 (id 68663) — 1
      #144 Tartarus — 100%  [OK] https://youtu.be/5qUDF_KREO8?si=LhAa2cpypmDj-yDj
 
-878. id 68709 (id 68709) — 1
+878. id 68697 (id 68697) — 1
+     #144 Tartarus — 47%  [OK] https://youtu.be/JLjH8so9Pxg
+
+879. id 68709 (id 68709) — 1
      #10 Antarctic Lights — 86%  [OK] https://youtu.be/FeUsbuCdY1c?is=KZ5DdolpHYGmWPKe
 
-879. id 6890 (id 6890) — 1
+880. id 68734 (id 68734) — 1
+     #47 Slaughterhouse — 80%  [OK] https://www.youtube.com/watch?v=qLxVVtfis64
+
+881. id 68738 (id 68738) — 1
+     #5 Amethyst — 100%  [OK] https://youtube.com/shorts/B1YEAv0PAFY?si=btDKZdnlX8VvhZ1o
+
+882. id 6890 (id 6890) — 1
      #210 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
 
-880. id 6892 (id 6892) — 1
+883. id 6892 (id 6892) — 1
      #263 RUST — 100%  [OK] https://youtu.be/FkALSQnbtfA?si=Uz0LOvfafsY2Q4Dp
 
-881. id 6953 (id 6953) — 1
+884. id 6953 (id 6953) — 1
      #279 Shardscapes — 100%  [OK] https://www.youtube.com/watch?v=ZxyHTUGNC6w
 
-882. id 6962 (id 6962) — 1
+885. id 6962 (id 6962) — 1
      #189 Trueffet — 100%  [OK] https://youtu.be/CAKxJCWf9qY?si=ggTyiH5Ir71-nK7R
 
-883. id 6979 (id 6979) — 1
+886. id 6979 (id 6979) — 1
      #148 UNKNOWN — 100%  [OK] https://youtu.be/N9MFgOYNfdg
 
-884. id 7076 (id 7076) — 1
+887. id 7076 (id 7076) — 1
      #143 The Wonder of You — 56%  [OK] https://www.youtube.com/watch?v=muF9ITbJQSc
 
-885. id 7121 (id 7121) — 1
+888. id 7121 (id 7121) — 1
      #260 ATOMIC CANNON Mk II — 100%  [OK] https://youtu.be/yq8FslUYd0E
 
-886. id 7130 (id 7130) — 1
+889. id 7130 (id 7130) — 1
      #182 Fall In Line — 100%  [OK] https://www.youtube.com/watch?v=gv_dj39-0fo
 
-887. id 7138 (id 7138) — 1
+890. id 7138 (id 7138) — 1
      #184 Kenos — 100%  [OK] https://youtu.be/qNrU0GAL2U8
 
-888. id 7181 (id 7181) — 1
+891. id 7181 (id 7181) — 1
      #144 Tartarus — 100%  [OK] https://youtu.be/CbHpKNU9MeA
 
-889. id 7235 (id 7235) — 1
+892. id 7235 (id 7235) — 1
      #255 SUPERHATEMEWORLD — 100%  [OK] https://youtu.be/NeYJbBvgask?si=NOrbruOiE020H2JX
 
-890. id 7269 (id 7269) — 1
+893. id 7269 (id 7269) — 1
      #148 UNKNOWN — 78%  [OK] https://www.youtube.com/watch?v=NqBbtm0ZzXA
 
-891. id 7560 (id 7560) — 1
+894. id 7560 (id 7560) — 1
      #206 Axinie — 100%  [OK] https://youtu.be/Ntg4cr_nFGo?si=IfXns1xQkdXDjH24
 
-892. id 7572 (id 7572) — 1
+895. id 7572 (id 7572) — 1
      #204 Crackhead Circles — 100%  [OK] https://youtu.be/T73vhCh115M
 
-893. id 7607 (id 7607) — 1
+896. id 7607 (id 7607) — 1
      #144 Tartarus — 100%  [OK] https://youtu.be/l0URnW0gxHM
 
-894. id 7624 (id 7624) — 1
+897. id 7624 (id 7624) — 1
      #228 Ascent — 100%  [OK] https://youtu.be/gmEl8rEbQ7g
 
-895. id 7666 (id 7666) — 1
+898. id 7666 (id 7666) — 1
      #237 Trotil — 100%  [OK] https://www.youtube.com/watch?v=JebphBeoi8o
 
-896. id 7891 (id 7891) — 1
+899. id 7891 (id 7891) — 1
      #277 Twilight — 100%  [OK] https://youtu.be/qgFT5uAvL9Q?si=KB-sr4lReW5muIyp
 
-897. id 7939 (id 7939) — 1
+900. id 7939 (id 7939) — 1
      #109 The Plunge — 100%  [OK] https://youtu.be/L4PY6TTVbbg
 
-898. id 8065 (id 8065) — 1
+901. id 8065 (id 8065) — 1
      #255 SUPERHATEMEWORLD — 100%  [OK] https://www.youtube.com/watch?v=4xNnFNblEh0
 
-899. id 8165 (id 8165) — 1
+902. id 8165 (id 8165) — 1
      #237 Trotil — 100%  [OK] https://www.youtube.com/watch?v=pRm0uJkR96c
 
-900. id 8318 (id 8318) — 1
+903. id 8318 (id 8318) — 1
      #148 UNKNOWN — 100%  [OK] https://youtu.be/zzz6WnK5RBA
 
-901. id 8408 (id 8408) — 1
+904. id 8408 (id 8408) — 1
      #239 Sky Shredder — 100%  [OK] https://www.youtube.com/watch?v=X93jkh4wMSg&t=5s
 
-902. id 8527 (id 8527) — 1
+905. id 8527 (id 8527) — 1
      #26 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
 
-903. id 8806 (id 8806) — 1
+906. id 8806 (id 8806) — 1
      #69 Sakupen Circles — 100%  [OK] https://youtu.be/jsz3Kv_Sp4w
 
-904. id 936 (id 936) — 1
+907. id 936 (id 936) — 1
      #237 Trotil — 100%  [OK] https://youtu.be/UCo6skJXdSs?si=sap2v0owRYchC2WH
 
-905. id 9590 (id 9590) — 1
+908. id 9590 (id 9590) — 1
      #203 Judgement Knights — 100%  [OK] https://youtu.be/IA28MzWrEX4?si=Ec7JKyISyRshMYg_
 
-906. id 9715 (id 9715) — 1
+909. id 9715 (id 9715) — 1
      #145 Waterfall — 100%  [OK] https://www.youtube.com/watch?v=LsfpDQJIqH0
 
-907. id 9751 (id 9751) — 1
+910. id 9751 (id 9751) — 1
      #279 Shardscapes — 100%  [OK] https://youtu.be/8NyJcTh2zPY?si=uCNwIWPmhFsQ25Za
 
-908. id 9789 (id 9789) — 1
+911. id 9789 (id 9789) — 1
      #158 The Golden — 100%  [OK] https://youtu.be/FG0RimQvOSs?si=UoyybI8mf8sTZLb0
 
-909. id 980 (id 980) — 1
+912. id 980 (id 980) — 1
      #148 UNKNOWN — 100%  [OK] https://youtu.be/HtD7wc93xUI
 
-910. id 9944 (id 9944) — 1
+913. id 9944 (id 9944) — 1
      #210 Zodiac — 100%  [OK] https://youtu.be/PaBjGXykufs?si=BuW5D3CN74XtxgqI
 
-911. id 9945 (id 9945) — 1
+914. id 9945 (id 9945) — 1
      #145 Waterfall — 65%  [OK] https://youtu.be/r81fsu_L6GI
