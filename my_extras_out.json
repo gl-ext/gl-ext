@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T15:48:41.279Z",
+  "generated": "2026-12-17T20:15:45.477Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -302,9 +302,6 @@
       [2854,98,"Collapse",100,"",null,null,null,"my_extras",57,0],
       [2296,236,"Renevant",100,"",null,null,null,"my_extras",1.4,0]
     ],
-    "10433": [
-      [2656,35,"Acheron",100,"",61,null,null,"my_extras",340,102.71]
-    ],
     "10783": [
       [2485,68,"Firework",76,"",null,null,null,"my_extras",50.23,0],
       [2050,77,"poocubed",77,"",null,null,null,"my_extras",30.42,0]
@@ -332,9 +329,6 @@
     ],
     "13662": [
       [1706,33,"Abyss of Darkness",90,"",null,null,null,"my_extras",156.98,0]
-    ],
-    "13671": [
-      [3468,39,"SKRTSKRTSKRTSKRT",100,"",null,null,null,"my_extras",324,0]
     ],
     "13712": [
       [2535,83,"The Hallucination",100,"",null,null,null,"my_extras",72,0]
@@ -531,9 +525,6 @@
       [1563,245,"shimmer",100,"",null,null,null,"my_extras",1,0],
       [1707,255,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0],
       [1704,283,"Cobwebs",100,"",null,null,null,"my_extras",0.98,0]
-    ],
-    "17918": [
-      [1706,33,"Abyss of Darkness",100,"",null,null,null,"my_extras",348,0]
     ],
     "18012": [
       [2264,94,"Edge of Destiny",79,"",null,null,null,"my_extras",23.41,0],
@@ -848,9 +839,6 @@
     "34894": [
       [2692,145,"Waterfall",100,"",null,null,null,"my_extras",10,0],
       [1591,189,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
-    ],
-    "35285": [
-      [3461,40,"Fiberglass",100,"",null,null,null,"my_extras",320,0]
     ],
     "35482": [
       [2222,160,"Verdant Landscape",100,"",null,null,null,"my_extras",4.6,0]
