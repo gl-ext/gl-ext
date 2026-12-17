@@ -3,9 +3,6 @@
     "3": [
       [2653, 100, "https://www.youtube.com/watch?v=uO2ISQnXm4Q"]
     ],
-    "10": [
-      [2653, 100, "https://www.youtube.com/watch?v=7Bgw2zlS_Jk"]
-    ],
     "52": [
       [2653, 100, "https://www.youtube.com/watch?v=z7OUaFod8Fo"]
     ],
@@ -15,14 +12,23 @@
     "917": [
       [2653, 72, "https://www.youtube.com/watch?v=PzMNFZY26m8"]
     ],
+    "787": [
+      [3354, 100, "https://www.youtube.com/watch?v=FGrCNNkF6Q0"]
+    ],
     "887": [
       [3402, 73, "https://www.youtube.com/watch?v=upqnypExPAY"]
     ],
-    "2493": [
-      [2307, 100, ""]
+    "1476": [
+      [3441, 72, "https://www.youtube.com/watch?v=D2xVfxnbntU"]
+    ],
+    "1715": [
+      [1748, 100, "https://www.youtube.com/watch?v=HK785n8gzLo"]
     ],
     "2557": [
       [3300, 100, "https://www.youtube.com/watch?v=W8itlu3BQMU"]
+    ],
+    "1847": [
+      [2577, 100, "https://www.youtube.com/watch?v=6NyLPtzrlsI"]
     ]
   }
 }
