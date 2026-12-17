@@ -13,11 +13,3 @@
 Видео: GlobalList
 /fulladd paqoe, Silent clubstep, https://www.youtube.com/watch?v=GR4OMkS3SN8
 /try paqoe, Silent clubstep
-
-Видео: Pointercrate
-/fulladd jolpaa, Trickshot, https://www.youtube.com/watch?v=FGrCNNkF6Q0
-/try jolpaa, Trickshot
-
-Видео: Pointercrate
-/fulladd DartHole, Sonic Wave Infinity, https://www.youtube.com/watch?v=6NyLPtzrlsI
-/try DartHole, Sonic Wave Infinity
