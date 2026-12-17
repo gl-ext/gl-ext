@@ -61086,7 +61086,9 @@
   "6942": {
     "_name": "GMD_Zern0",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73793
+      ],
       "wml": []
     },
     "channels": {
@@ -386410,6 +386412,11 @@
         73788
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@baconcat_"
+      ]
     }
   },
   "pc73789": {
@@ -386812,15 +386819,6 @@
       "wml": []
     }
   },
-  "pc73793": {
-    "_name": "GMD_Zern0",
-    "other_lists": {
-      "pointercrate": [
-        73793
-      ],
-      "wml": []
-    }
-  },
   "pc73797": {
     "_name": "Szym1pek",
     "other_lists": {
@@ -386864,6 +386862,11 @@
         73802
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@LightgreenGD"
+      ]
     }
   },
   "26538": {
@@ -388353,6 +388356,81 @@
     "other_lists": {
       "pointercrate": [
         73886
+      ],
+      "wml": []
+    }
+  },
+  "27193": {
+    "_name": "Corruption",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@pocoloco777gp"
+      ]
+    }
+  },
+  "pc73888": {
+    "_name": "sirfire",
+    "other_lists": {
+      "pointercrate": [
+        73888
+      ],
+      "wml": []
+    }
+  },
+  "pc73889": {
+    "_name": "CoolyFox",
+    "other_lists": {
+      "pointercrate": [
+        73889
+      ],
+      "wml": []
+    }
+  },
+  "pc73890": {
+    "_name": "roloop",
+    "other_lists": {
+      "pointercrate": [
+        73890
+      ],
+      "wml": []
+    }
+  },
+  "pc73891": {
+    "_name": "Arrow",
+    "other_lists": {
+      "pointercrate": [
+        73891
+      ],
+      "wml": []
+    }
+  },
+  "pc73892": {
+    "_name": "MMANH",
+    "other_lists": {
+      "pointercrate": [
+        73892
+      ],
+      "wml": []
+    }
+  },
+  "pc73893": {
+    "_name": "MinAY",
+    "other_lists": {
+      "pointercrate": [
+        73893
+      ],
+      "wml": []
+    }
+  },
+  "pc73894": {
+    "_name": "Timorgd",
+    "other_lists": {
+      "pointercrate": [
+        73894
       ],
       "wml": []
     }

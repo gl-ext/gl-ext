@@ -4106,3 +4106,8 @@
     общие каналы: https://www.youtube.com/@Noob_graveyard
     поглощено: wml5306 (Fatseniy86), аккаунты: {'wml': [5306]}
 
+===== 2026-12-17 06:07:47 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 6942 (GMD_Zern0)
+    общие каналы: https://www.youtube.com/@GmdZern0-e9c
+    поглощено: pc73793 (GMD_Zern0), аккаунты: {'pointercrate': [73793]}
+
