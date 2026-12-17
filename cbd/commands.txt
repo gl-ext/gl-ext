@@ -3,6 +3,10 @@
 /try Trick, Silent clubstep
 
 Видео: GlobalList
+/fulladd Netermind, Silent clubstep, https://www.youtube.com/watch?v=7Bgw2zlS_Jk
+/try Netermind, Silent clubstep
+
+Видео: GlobalList
 /fulladd Seturan, Silent clubstep, https://www.youtube.com/watch?v=z7OUaFod8Fo
 /try Seturan, Silent clubstep
 
@@ -11,28 +15,8 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd Eplesmak, Silent clubstep 72%, https://www.youtube.com/watch?v=PzMNFZY26m8
-/try Eplesmak, Silent clubstep 72%
-
-Видео: Pointercrate
 /fulladd jolpaa, Trickshot, https://www.youtube.com/watch?v=FGrCNNkF6Q0
 /try jolpaa, Trickshot
-
-Видео: Pointercrate
-/fulladd merkyB, BEING HOME 73%, https://www.youtube.com/watch?v=upqnypExPAY
-/try merkyB, BEING HOME 73%
-
-Видео: Pointercrate
-/fulladd Cewz, FOREST OF SPIKES 72%, https://www.youtube.com/watch?v=D2xVfxnbntU
-/try Cewz, FOREST OF SPIKES 72%
-
-Видео: Pointercrate
-/fulladd chaseqwe, Slaughterhouse, https://www.youtube.com/watch?v=HK785n8gzLo
-/try chaseqwe, Slaughterhouse
-
-Видео: Pointercrate
-/fulladd Chispii04, Voltage, https://www.youtube.com/watch?v=W8itlu3BQMU
-/try Chispii04, Voltage
 
 Видео: Pointercrate
 /fulladd DartHole, Sonic Wave Infinity, https://www.youtube.com/watch?v=6NyLPtzrlsI
