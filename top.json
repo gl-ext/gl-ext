@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:50:38.579Z",
+ "generated": "2026-12-17T09:11:10.803Z",
  "users": [
   {
    "place": 1,
@@ -25,7 +25,7 @@
    "id": "16579",
    "name": "Netermind",
    "country": "United-States",
-   "points": 9271.02,
+   "points": 9871.02,
    "basePoints": 9271.02
   },
   {
@@ -273,15 +273,6 @@
   },
   {
    "place": 31,
-   "oldPlace": 37,
-   "id": "14431",
-   "name": "Axinity",
-   "country": "Denmark",
-   "points": 3662.37,
-   "basePoints": 3306.37
-  },
-  {
-   "place": 32,
    "oldPlace": 30,
    "id": "18719",
    "name": "ChopBlox",
@@ -290,7 +281,7 @@
    "basePoints": 3606.84
   },
   {
-   "place": 33,
+   "place": 32,
    "oldPlace": 31,
    "id": "14485",
    "name": "PoCle",
@@ -299,7 +290,7 @@
    "basePoints": 3548.01
   },
   {
-   "place": 34,
+   "place": 33,
    "oldPlace": 32,
    "id": "14473",
    "name": "LAMINGTON",
@@ -308,7 +299,7 @@
    "basePoints": 3515.43
   },
   {
-   "place": 35,
+   "place": 34,
    "oldPlace": 33,
    "id": "4825",
    "name": "Tunax",
@@ -317,7 +308,7 @@
    "basePoints": 3505.9
   },
   {
-   "place": 36,
+   "place": 35,
    "oldPlace": 42,
    "id": "11811",
    "name": "XaLVaL",
@@ -326,7 +317,7 @@
    "basePoints": 3156.73
   },
   {
-   "place": 37,
+   "place": 36,
    "oldPlace": 34,
    "id": "14466",
    "name": "ProudGiraffe311",
@@ -335,7 +326,7 @@
    "basePoints": 3466.08
   },
   {
-   "place": 38,
+   "place": 37,
    "oldPlace": 43,
    "id": "14557",
    "name": "CuatrocientosYT",
@@ -344,13 +335,22 @@
    "basePoints": 3139.01
   },
   {
-   "place": 39,
+   "place": 38,
    "oldPlace": 36,
    "id": "16529",
    "name": "Albert",
    "country": "United-States",
    "points": 3321.42,
    "basePoints": 3321.42
+  },
+  {
+   "place": 39,
+   "oldPlace": 37,
+   "id": "14431",
+   "name": "Axinity",
+   "country": "Denmark",
+   "points": 3306.37,
+   "basePoints": 3306.37
   },
   {
    "place": 40,

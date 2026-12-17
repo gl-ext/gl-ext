@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T02:50:38.579Z",
+  "generated": "2026-12-17T09:11:10.803Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -228,7 +228,6 @@
       [1733,148,"UNKNOWN",100,"",null,null,null,"my_extras",7,0]
     ],
     "6942": [
-      [1981,81,"Saul Goodman",100,"",61,null,null,"my_extras",74,21.38],
       [2307,246,"Crimson Planet",100,"",null,null,null,"my_extras",1,0]
     ],
     "6975": [
@@ -382,9 +381,6 @@
     "14430": [
       [3226,4,"Thinking Space II",71,"",null,null,null,"my_extras",258.82,0]
     ],
-    "14431": [
-      [2687,31,"Spectre",100,"",null,null,null,"my_extras",356,0]
-    ],
     "14440": [
       [3429,10,"Antarctic Lights",66,"",null,null,null,"my_extras",182.14,0]
     ],
@@ -440,6 +436,9 @@
     ],
     "16576": [
       [2809,28,"Anathema",92,"",null,null,null,"my_extras",166.59,0]
+    ],
+    "16579": [
+      [3429,10,"Antarctic Lights",100,"",null,null,null,"my_extras",600,0]
     ],
     "16652": [
       [2657,38,"Tunnel of Despair",71,"",null,null,null,"my_extras",100.22,0]
@@ -837,9 +836,6 @@
       [1732,69,"Sakupen Circles",100,"",null,null,null,"my_extras",128,0],
       [3061,89,"Sevvend Clubstep",83,"",null,null,null,"my_extras",26.71,0],
       [1733,148,"UNKNOWN",100,"",null,null,null,"my_extras",7,0]
-    ],
-    "34866": [
-      [1748,47,"Slaughterhouse",81,"",null,null,null,"my_extras",113.95,0]
     ],
     "34894": [
       [2692,145,"Waterfall",100,"",null,null,null,"my_extras",10,0],
