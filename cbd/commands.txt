@@ -6,6 +6,10 @@
 /fulladd Netermind, Silent clubstep, https://www.youtube.com/watch?v=7Bgw2zlS_Jk
 /try Netermind, Silent clubstep
 
+Видео: Pointercrate
+/fulladd Diamond, Acheron, https://www.youtube.com/watch?v=3xBeYjPAcMc
+/try Diamond, Acheron
+
 Видео: GlobalList
 /fulladd Seturan, Silent clubstep, https://www.youtube.com/watch?v=z7OUaFod8Fo
 /try Seturan, Silent clubstep
@@ -13,3 +17,47 @@
 Видео: GlobalList
 /fulladd paqoe, Silent clubstep, https://www.youtube.com/watch?v=GR4OMkS3SN8
 /try paqoe, Silent clubstep
+
+Видео: Pointercrate
+/fulladd Bladed, UNKNOWN, https://www.youtube.com/watch?v=KZyKPSHOIT8
+/try Bladed, UNKNOWN
+
+Видео: Pointercrate
+/fulladd Jyvl01, Pinnacle of Life, https://www.youtube.com/watch?v=xWAgnjG1gKQ
+/try Jyvl01, Pinnacle of Life
+
+Видео: Pointercrate
+/fulladd Lomeno, Gaggatrondra, https://www.youtube.com/watch?v=H0zNBY81yCc
+/try Lomeno, Gaggatrondra
+
+Видео: Pointercrate
+/fulladd Girg, UNKNOWN, https://www.youtube.com/watch?v=TN1hWBVfqvM
+/try Girg, UNKNOWN
+
+Видео: Pointercrate
+/fulladd spaceFL, UNKNOWN, https://www.youtube.com/watch?v=UP7jnBc9v9s
+/try spaceFL, UNKNOWN
+
+Видео: Pointercrate
+/fulladd Rylanmmb, Trickshot, https://www.youtube.com/watch?v=xqvlyu3akj8
+/try Rylanmmb, Trickshot
+
+Видео: Pointercrate
+/fulladd Kirious, Avernus 75%, https://www.youtube.com/watch?v=maoKLv_hhsg
+/try Kirious, Avernus 75%
+
+Видео: Pointercrate
+/fulladd BastianAK, Sevvend Clubstep, https://www.youtube.com/watch?v=TOu_Cy09gPc
+/try BastianAK, Sevvend Clubstep
+
+Видео: Pointercrate
+/fulladd Pythrox, Slaughterhouse 79%, https://www.youtube.com/watch?v=9uiuSLVig3k
+/try Pythrox, Slaughterhouse 79%
+
+Видео: Pointercrate
+/fulladd DeimCGD, Sevvend Clubstep 73%, https://www.youtube.com/watch?v=xiyjPBQxQik
+/try DeimCGD, Sevvend Clubstep 73%
+
+Видео: Pointercrate
+/fulladd GamerAJG, poocubed 88%, https://www.youtube.com/watch?v=A0soH9TWRoA
+/try GamerAJG, poocubed 88%
