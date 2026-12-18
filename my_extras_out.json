@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T02:45:23.516Z",
+  "generated": "2026-12-18T08:51:54.985Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -151,9 +151,6 @@
     ],
     "5963": [
       [1748,47,"Slaughterhouse",64,"",null,null,null,"my_extras",83.68,0]
-    ],
-    "6040": [
-      [1981,81,"Saul Goodman",100,"",null,null,null,"my_extras",74,0]
     ],
     "6090": [
       [2656,35,"Acheron",100,"",null,null,null,"my_extras",340,0],
@@ -438,9 +435,6 @@
     ],
     "16576": [
       [2809,28,"Anathema",92,"",null,null,null,"my_extras",166.59,0]
-    ],
-    "16579": [
-      [3429,10,"Antarctic Lights",100,"",null,null,null,"my_extras",600,0]
     ],
     "16652": [
       [2657,38,"Tunnel of Despair",71,"",null,null,null,"my_extras",100.22,0]
@@ -743,9 +737,6 @@
     "26550": [
       [2050,77,"poocubed",75,"",null,null,null,"my_extras",29.64,0]
     ],
-    "26707": [
-      [3251,75,"Loops of Fury",100,"",null,null,null,"my_extras",80,0]
-    ],
     "26708": [
       [2435,281,"Ragnarok",100,"",null,null,null,"my_extras",0.98,0]
     ],
@@ -776,7 +767,6 @@
       [1732,69,"Sakupen Circles",100,"",null,null,null,"my_extras",128,0]
     ],
     "29486": [
-      [2563,118,"ORDINARY",100,"",63,null,null,"my_extras",37,10.18],
       [2235,184,"Kenos",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "29533": [
@@ -871,9 +861,6 @@
     ],
     "36698": [
       [2926,249,"ta1LSD0ll",100,"",null,null,null,"my_extras",1,0]
-    ],
-    "41349": [
-      [2656,35,"Acheron",100,"",null,null,null,"my_extras",340,0]
     ],
     "41363": [
       [3226,4,"Thinking Space II",71,"",null,null,null,"my_extras",258.82,0]
