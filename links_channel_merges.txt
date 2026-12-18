@@ -4111,3 +4111,12 @@
     общие каналы: https://www.youtube.com/@GmdZern0-e9c
     поглощено: pc73793 (GMD_Zern0), аккаунты: {'pointercrate': [73793]}
 
+===== 2026-12-18 13:05:13 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 29689 (Oveeer)
+    общие каналы: https://www.youtube.com/@Oveeergoat
+    поглощено: pc73757 (Oveeer), аккаунты: {'pointercrate': [73757]}
+
+СКЛЕЕНО В 30695 (chain)
+    общие каналы: https://www.youtube.com/@chainazoid
+    поглощено: pc73758 (chainazoid), аккаунты: {'pointercrate': [73758]}
+
