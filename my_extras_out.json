@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T15:34:49.392Z",
+  "generated": "2026-12-18T23:42:32.459Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -21,9 +21,6 @@
     ],
     "2080": [
       [2656,35,"Acheron",76,"",null,null,null,"my_extras",129.27,0]
-    ],
-    "3132": [
-      [2535,83,"The Hallucination",100,"",null,null,null,"my_extras",72,0]
     ],
     "3232": [
       [1732,69,"Sakupen Circles",100,"",null,null,null,"my_extras",128,0]
@@ -226,6 +223,9 @@
     "6800": [
       [3061,89,"Sevvend Clubstep",89,"",null,null,null,"my_extras",29.07,0]
     ],
+    "6810": [
+      [1748,47,"Slaughterhouse",100,"",null,null,null,"my_extras",292,0]
+    ],
     "6839": [
       [2485,68,"Firework",88,"",75,null,null,"my_extras",59.5,49.45]
     ],
@@ -261,9 +261,6 @@
     ],
     "7787": [
       [2656,35,"Acheron",62,"",null,null,null,"my_extras",104.48,0]
-    ],
-    "7796": [
-      [3354,136,"Trickshot",100,"",null,null,null,"my_extras",19,0]
     ],
     "7939": [
       [2050,77,"poocubed",92,"",null,null,null,"my_extras",36.27,0]
@@ -343,9 +340,6 @@
       [1578,231,"Thinking Space",100,"",null,null,null,"my_extras",1.4,0],
       [2006,264,"RUST",100,"",null,null,null,"my_extras",0.99,0],
       [1551,297,"BarbarosFinaleFinale",100,"",null,null,null,"my_extras",0.97,0]
-    ],
-    "14106": [
-      [2843,109,"The Plunge",100,"",null,null,null,"my_extras",46,0]
     ],
     "14137": [
       [1706,33,"Abyss of Darkness",77,"",null,null,null,"my_extras",132.39,0]
@@ -468,7 +462,7 @@
       [2653,22,"Silent clubstep",64,"",null,null,null,"my_extras",143.23,0]
     ],
     "17043": [
-      [2928,18,"Every End",79,"",null,null,null,"my_extras",175.1,0]
+      [2928,18,"Every End",100,"",null,null,null,"my_extras",440,0]
     ],
     "17106": [
       [2050,77,"poocubed",60,"",null,null,null,"my_extras",23.79,0],
@@ -489,6 +483,9 @@
     ],
     "17282": [
       [1733,148,"UNKNOWN",100,"",null,null,null,"my_extras",7,0]
+    ],
+    "17354": [
+      [2655,49,"KOCMOC",100,"",null,null,null,"my_extras",284,0]
     ],
     "17375": [
       [2684,11,"Nullscapes",100,"",79,null,null,"my_extras",580,232]
@@ -906,6 +903,9 @@
     "48076": [
       [1754,144,"Tartarus",100,"",null,null,null,"my_extras",11,0],
       [2304,286,"Amalgam",100,"",null,null,null,"my_extras",0.97,0]
+    ],
+    "51306": [
+      [2660,8,"Tidal Wave",84,"",null,null,null,"my_extras",297.21,0]
     ],
     "51317": [
       [3409,7,"Green Bullet",100,"",73,null,null,"my_extras",760,290.18]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T15:34:49.392Z",
+ "generated": "2026-12-18T23:42:32.459Z",
  "users": [
   {
    "place": 1,
@@ -444,12 +444,12 @@
   },
   {
    "place": 50,
-   "oldPlace": 47,
-   "id": "13671",
-   "name": "Jerpaa",
-   "country": "Finland",
-   "points": 2918,
-   "basePoints": 2918
+   "oldPlace": 61,
+   "id": "17043",
+   "name": "whfyre",
+   "country": "Ukraine",
+   "points": 2927.56,
+   "basePoints": 2487.56
   }
  ]
 }
