@@ -1,35 +1,35 @@
 Рекорды 'waiting' со ссылкой на Google Drive / Яндекс Диск / MEGA
 
 1. id 3562 (id 3562) — 2
-     #251 Cognition — 100%  [OK] https://drive.google.com/drive/folders/1dsgok1HjKFE3lQ2WFfc0wtcLIorAti-h?usp=sharing
-     #283 Cobwebs — 100%  [OK] https://drive.google.com/drive/folders/1bo_7acGtSYSj5Y05lj6qXaQbG8TPT_7z?usp=sharing
+     #252 Cognition — 100%  [OK] https://drive.google.com/drive/folders/1dsgok1HjKFE3lQ2WFfc0wtcLIorAti-h?usp=sharing
+     #285 Cobwebs — 100%  [OK] https://drive.google.com/drive/folders/1bo_7acGtSYSj5Y05lj6qXaQbG8TPT_7z?usp=sharing
 
 2. id 30307 (id 30307) — 1
-     #1861 Leyak — 100%  [OK] https://drive.google.com/file/d/1gtF_TiCafJhkMynDpRReZqz9JmbsT3tz/view?usp=drivesdk
+     #1863 Leyak — 100%  [OK] https://drive.google.com/file/d/1gtF_TiCafJhkMynDpRReZqz9JmbsT3tz/view?usp=drivesdk
 
 3. id 33419 (id 33419) — 1
-     #1122 aftermath — 100%  [OK] https://drive.google.com/file/d/1Vuitj_sNUk1DiRd_D0rjqAvWYWjcquVG/view?usp=sharing
+     #1124 aftermath — 100%  [OK] https://drive.google.com/file/d/1Vuitj_sNUk1DiRd_D0rjqAvWYWjcquVG/view?usp=sharing
 
 4. id 33536 (id 33536) — 1
-     #1734 niwa — 100%  [OK] https://drive.google.com/file/d/1PuyLLPACTAADT-kKoXAAe7U6ZTCWwqE-/view?usp=drivesdk
+     #1736 niwa — 100%  [OK] https://drive.google.com/file/d/1PuyLLPACTAADT-kKoXAAe7U6ZTCWwqE-/view?usp=drivesdk
 
 5. id 52523 (id 52523) — 1
-     #1734 niwa — 100%  [OK] https://drive.google.com/file/d/1J3HZSL4ozWU8kbJD9-qoHzzBpr2t6oHw/view?usp=sharing
+     #1736 niwa — 100%  [OK] https://drive.google.com/file/d/1J3HZSL4ozWU8kbJD9-qoHzzBpr2t6oHw/view?usp=sharing
 
 6. id 5452 (id 5452) — 1
-     #723 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
+     #725 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
 
 7. id 66825 (id 66825) — 1
-     #1861 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
+     #1863 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
 
 8. id 67325 (id 67325) — 1
-     #1786 Prismatic — 100%  [OK] https://docs.google.com/videos/d/1KyVFV9_Oq0cVviFpIN5I5XW9d3HjYuqKk2kUS1mh_Vk/play?usp=sharing
+     #1788 Prismatic — 100%  [OK] https://docs.google.com/videos/d/1KyVFV9_Oq0cVviFpIN5I5XW9d3HjYuqKk2kUS1mh_Vk/play?usp=sharing
 
 9. id 67417 (id 67417) — 1
-     #1719 Cataclysm — 100%  [OK] https://drive.google.com/file/d/1D_kne6t-dgrBmn42YYJneYOCAbk7DAAF/view?usp=sharing
+     #1721 Cataclysm — 100%  [OK] https://drive.google.com/file/d/1D_kne6t-dgrBmn42YYJneYOCAbk7DAAF/view?usp=sharing
 
 10. id 67974 (id 67974) — 1
-     #1719 Cataclysm — 100%  [OK] https://drive.google.com/file/d/1Dvd1cghU9AEQm-r6dfqKCH5KOK2mHSzU/view?usp=drive_link
+     #1721 Cataclysm — 100%  [OK] https://drive.google.com/file/d/1Dvd1cghU9AEQm-r6dfqKCH5KOK2mHSzU/view?usp=drive_link
 
 11. id 68157 (id 68157) — 1
-     #1818 Acu — 100%  [OK] https://drive.google.com/file/d/183o9sJa-fSkxLNtayvOwDjnw0iNlcbti/view?usp=drive_link
+     #1820 Acu — 100%  [OK] https://drive.google.com/file/d/183o9sJa-fSkxLNtayvOwDjnw0iNlcbti/view?usp=drive_link
