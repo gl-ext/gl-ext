@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T08:38:09.277Z",
+  "generated": "2026-12-19T14:40:41.227Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -285,7 +285,8 @@
       [1732,69,"Sakupen Circles",100,"",81,null,null,"my_extras",128,46.55]
     ],
     "8848": [
-      [1748,47,"Slaughterhouse",90,"",null,null,null,"my_extras",129.98,0]
+      [1748,47,"Slaughterhouse",90,"",null,null,null,"my_extras",129.98,0],
+      [2577,140,"Sonic Wave Infinity",100,"",null,null,null,"my_extras",15,0]
     ],
     "8884": [
       [2222,160,"Verdant Landscape",100,"",null,null,null,"my_extras",4.6,0],
@@ -332,6 +333,11 @@
     ],
     "13759": [
       [1748,47,"Slaughterhouse",100,"",null,null,null,"my_extras",292,0]
+    ],
+    "13833": [
+      [2088,61,"Eyes in the Water",100,"",null,null,null,"my_extras",192,0],
+      [2050,77,"poocubed",100,"",null,null,null,"my_extras",78,0],
+      [3355,80,"Calibrate",100,"",null,null,null,"my_extras",75,0]
     ],
     "13962": [
       [3199,6,"Flamewall",93,"",81,null,null,"my_extras",378.57,335.71]
@@ -393,7 +399,7 @@
       [2687,31,"Spectre",85,"",null,null,null,"my_extras",143.39,0]
     ],
     "14517": [
-      [1724,41,"Kyouki",98,"",null,null,null,"my_extras",156.42,0]
+      [1724,41,"Kyouki",100,"",null,null,null,"my_extras",316,0]
     ],
     "14520": [
       [1750,53,"Deimos",87,"",null,null,null,"my_extras",110.14,0]
@@ -883,6 +889,12 @@
     "42893": [
       [1853,249,"qoUEO",100,"",null,null,null,"my_extras",1,0],
       [1704,285,"Cobwebs",100,"",null,null,null,"my_extras",0.97,0]
+    ],
+    "43164": [
+      [3461,40,"Fiberglass",72,"",null,null,null,"my_extras",112,0]
+    ],
+    "44752": [
+      [2485,68,"Firework",100,"",null,null,null,"my_extras",136,0]
     ],
     "45796": [
       [3320,23,"Penumbral",92,"",null,null,null,"my_extras",179.24,0]
