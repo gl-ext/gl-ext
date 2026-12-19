@@ -1,17 +1,11 @@
 {
   "users": {
-    "3120": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
+    "3129": {"nick": "goobs2", "country_code": null, "gdr_id": "67377", "records": [["Defeated Circles", 100, ""], ["Kyouki", 100, ""], ["BEING HOME", 100, ""], ["NOMAD", 100, ""], ["Calibrate", 100, ""], ["Sevvend Clubstep", 100, ""]]},
     "502": {"nick": "Kyy", "country_code": "RO", "gdr_id": "pc61711", "records": [["Silent clubstep", 100, ""], ["Slaughterhouse", 100, ""], ["poocubed", 100, ""], ["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""], ["paranoia", 100, ""]]},
-    "3121": {"nick": "Overflowingpool⁩", "country_code": "CA", "gdr_id": "pc71114", "records": [["Slaughterhouse", 100, ""], ["paranoia", 100, ""]]},
-    "3122": {"nick": "Skyluhh72", "country_code": null, "gdr_id": "pc73746", "records": [["Slaughterhouse", 81, ""], ["UNKNOWN", 100, ""], ["Crackhead Circles", 100, ""]]},
-    "3123": {"nick": "Bloff", "country_code": "CA", "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
-    "3124": {"nick": "FarBn", "country_code": "HR", "gdr_id": "pc65308", "records": [["Midnight", 100, ""], ["IRIS", 100, ""], ["Cold Sweat", 100, ""], ["Cognition", 100, ""]]},
-    "3125": {"nick": "샤인", "country_code": "KR", "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
-    "3126": {"nick": "maddy", "country_code": "US", "gdr_id": "18759", "records": [["UNKNOWN", 100, ""], ["Sanctity", 100, ""]]},
-    "3127": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
-    "3128": {"nick": "Qatar", "country_code": "RU", "gdr_id": "20922", "records": [["poocubed", 100, ""]]},
-    "3129": {"nick": "Evs5", "country_code": "US", "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]},
-    "3130": {"nick": "superduck", "country_code": null, "gdr_id": "pc72723", "records": [["The Wonder of You", 100, ""], ["Shukketsu", 100, ""]]},
-    "3131": {"nick": "Aslake", "country_code": "CA", "gdr_id": "pc71239", "records": [["The Golden", 100, ""], ["Oblivion", 100, ""]]}
+    "3130": {"nick": "Skyluhh72", "country_code": null, "gdr_id": "pc73746", "records": [["Slaughterhouse", 81, ""], ["UNKNOWN", 100, ""], ["Crackhead Circles", 100, ""]]},
+    "3131": {"nick": "Bloff", "country_code": "CA", "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
+    "3132": {"nick": "샤인", "country_code": "KR", "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
+    "3133": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
+    "3134": {"nick": "Evs5", "country_code": "US", "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]}
   }
 }
