@@ -4120,3 +4120,12 @@
     общие каналы: https://www.youtube.com/@chainazoid
     поглощено: pc73758 (chainazoid), аккаунты: {'pointercrate': [73758]}
 
+===== 2026-12-19 21:33:49 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 68894 (ethemeral)
+    общие каналы: https://www.youtube.com/@Ethermeral
+    поглощено: pc70415 (Ethermeral), аккаунты: {'pointercrate': [70415]}
+
+СКЛЕЕНО В 68895 (m3tis)
+    общие каналы: https://www.youtube.com/@metisgd
+    поглощено: pc54728 ([ARMED] metis86), аккаунты: {'pointercrate': [54728]}
+
