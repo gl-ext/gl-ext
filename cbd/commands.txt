@@ -27,8 +27,16 @@
 /try e-Bread, Deimos
 
 Видео: Pointercrate
+/fulladd funny boy, Firework, https://www.youtube.com/watch?v=yDzVvv5dBEc
+/try funny boy, Firework
+
+Видео: Pointercrate
 /fulladd Fluxz, KOCMOC 81%, https://www.youtube.com/watch?v=7JZe0Q5zz3U
 /try Fluxz, KOCMOC 81%
+
+Видео: Pointercrate
+/fulladd Deados35, Eyes in the Water, https://www.youtube.com/watch?v=xSYaJTP9xwA
+/try Deados35, Eyes in the Water
 
 Видео: Pointercrate
 /fulladd mella, UNKNOWN, https://www.youtube.com/watch?v=BB61H1EgM4k
@@ -43,6 +51,10 @@
 /try Clare, Oblivion
 
 Видео: Pointercrate
+/fulladd ArtsiBurn, Graceful, https://www.youtube.com/watch?v=YkLp5XlAhn8
+/try ArtsiBurn, Graceful
+
+Видео: Pointercrate
 /fulladd liono, poocubed 88%, https://www.youtube.com/watch?v=_t2IqfmBVvc
 /try liono, poocubed 88%
 
@@ -55,8 +67,16 @@
 /try sp0nplays, Tartarus
 
 Видео: Pointercrate
+/fulladd ShieldlessGD, UNKNOWN, https://www.youtube.com/watch?v=QE8pOwz-Qfg
+/try ShieldlessGD, UNKNOWN
+
+Видео: Pointercrate
 /fulladd Shaymins, Verdant Landscape, https://www.youtube.com/watch?v=mwFKMKCR_ZE
 /try Shaymins, Verdant Landscape
+
+Видео: Pointercrate
+/fulladd Christuhh, Sanctity, https://www.youtube.com/watch?v=KYrPYyuU4hw
+/try Christuhh, Sanctity
 
 Видео: Pointercrate
 /fulladd rens, Delta, https://www.youtube.com/watch?v=GBc3adczqmw
