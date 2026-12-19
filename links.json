@@ -154874,7 +154874,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@banangd55"
+        "https://www.youtube.com/@banangd55",
+        "https://www.youtube.com/@CSKapellka"
       ]
     }
   },
@@ -389138,6 +389139,81 @@
     "other_lists": {
       "pointercrate": [
         73920
+      ],
+      "wml": []
+    }
+  },
+  "35342": {
+    "_name": "3rclan",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@erclankaskym"
+      ]
+    }
+  },
+  "61443": {
+    "_name": "Randy",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Randy_ww"
+      ]
+    }
+  },
+  "65712": {
+    "_name": "serafim2500",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@serafim2500"
+      ]
+    }
+  },
+  "65896": {
+    "_name": "KirA",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@insomniamode819"
+      ]
+    }
+  },
+  "pc73922": {
+    "_name": "Hog_Grince",
+    "other_lists": {
+      "pointercrate": [
+        73922
+      ],
+      "wml": []
+    }
+  },
+  "pc73923": {
+    "_name": "TB Gamer TV",
+    "other_lists": {
+      "pointercrate": [
+        73923
+      ],
+      "wml": []
+    }
+  },
+  "pc73924": {
+    "_name": "exebenjy",
+    "other_lists": {
+      "pointercrate": [
+        73924
       ],
       "wml": []
     }
