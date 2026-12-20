@@ -13,3 +13,23 @@
 Видео: GlobalList
 /fulladd paqoe, Silent clubstep, https://www.youtube.com/watch?v=GR4OMkS3SN8
 /try paqoe, Silent clubstep
+
+Видео: Pointercrate
+/fulladd mcrawford001, Nullscapes 88%, https://www.youtube.com/watch?v=MA-OWFtLMFw
+/try mcrawford001, Nullscapes 88%
+
+Видео: Pointercrate
+/fulladd vonic, Snowbound, https://www.youtube.com/watch?v=yPAlLrX-AWA
+/try vonic, Snowbound
+
+Видео: Pointercrate
+/fulladd bob_vi, KOCMOC, https://www.youtube.com/watch?v=PyIgy6NTXL4
+/try bob_vi, KOCMOC
+
+Видео: Pointercrate
+/fulladd Fluxz, KOCMOC, https://www.youtube.com/watch?v=9oy7PxMRWjo
+/try Fluxz, KOCMOC
+
+Видео: Pointercrate
+/fulladd nicor77, Midnight, https://www.youtube.com/watch?v=hG2N-ZTki3I
+/try nicor77, Midnight
