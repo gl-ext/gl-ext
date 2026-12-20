@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T11:02:41.792Z",
+  "generated": "2026-12-20T16:07:56.662Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -21,6 +21,9 @@
     ],
     "2080": [
       [2656,35,"Acheron",76,"",null,null,null,"my_extras",129.27,0]
+    ],
+    "2383": [
+      [1733,148,"UNKNOWN",100,"",null,null,null,"my_extras",7,0]
     ],
     "3232": [
       [1732,69,"Sakupen Circles",100,"",null,null,null,"my_extras",128,0]
@@ -524,7 +527,7 @@
       [1704,286,"Cobwebs",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "18012": [
-      [2264,94,"Edge of Destiny",79,"",null,null,null,"my_extras",23.41,0],
+      [2264,94,"Edge of Destiny",95,"",null,null,null,"my_extras",29.08,0],
       [2563,118,"ORDINARY",100,"",null,null,null,"my_extras",37,0],
       [1733,148,"UNKNOWN",100,"",95,null,null,"my_extras",7,3.32],
       [2236,158,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
@@ -565,6 +568,9 @@
       [2653,22,"Silent clubstep",65,"",null,null,null,"my_extras",144.74,0],
       [3320,23,"Penumbral",96,"",null,null,null,"my_extras",187.67,0],
       [1706,33,"Abyss of Darkness",98,"",null,null,null,"my_extras",172.11,0]
+    ],
+    "19107": [
+      [2418,96,"Solar Flare",79,"",null,null,null,"my_extras",23.72,0]
     ],
     "19219": [
       [3353,197,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0]
@@ -879,6 +885,9 @@
     "41363": [
       [3226,4,"Thinking Space II",71,"",null,null,null,"my_extras",258.82,0]
     ],
+    "42168": [
+      [2418,96,"Solar Flare",100,"",null,null,null,"my_extras",59,0]
+    ],
     "42845": [
       [2050,77,"poocubed",50,"",null,null,null,"my_extras",19.89,0],
       [1754,144,"Tartarus",95,"",null,null,null,"my_extras",5.29,0],
@@ -911,6 +920,9 @@
     "48076": [
       [1754,144,"Tartarus",100,"",null,null,null,"my_extras",11,0],
       [2304,287,"Amalgam",100,"",null,null,null,"my_extras",0.97,0]
+    ],
+    "51087": [
+      [2841,45,"Subterminal Point",100,"",null,null,null,"my_extras",300,0]
     ],
     "51306": [
       [2660,8,"Tidal Wave",84,"",null,null,null,"my_extras",297.21,0]
