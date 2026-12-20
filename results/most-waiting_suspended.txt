@@ -286,5 +286,8 @@
 94. id 68916 (id 68916) — 1
      #109 The Plunge — 100%  [OK] https://youtu.be/PQq08nT-eUI
 
-95. id 8527 (id 8527) — 1
+95. id 68948 (id 68948) — 1
+     #8 Tidal Wave — 100%  [OK] https://www.youtube.com/watch?v=KGle2o_SwPg
+
+96. id 8527 (id 8527) — 1
      #26 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
