@@ -359730,6 +359730,11 @@
         72961
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@silverbugeye"
+      ]
     }
   },
   "pc72963": {
@@ -388220,6 +388225,11 @@
         73869
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@tempesta4418"
+      ]
     }
   },
   "pc73871": {
@@ -388247,6 +388257,11 @@
         73873
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@RedgreekGMD"
+      ]
     }
   },
   "pc73874": {
@@ -389662,6 +389677,117 @@
     "other_lists": {
       "pointercrate": [
         73934
+      ],
+      "wml": []
+    }
+  },
+  "2895": {
+    "_name": "GMDABOBA",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@DARK_GGD"
+      ]
+    }
+  },
+  "44535": {
+    "_name": "Pebrator52",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@OverlordGd"
+      ]
+    }
+  },
+  "57422": {
+    "_name": "Chelix",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Determination-wg491"
+      ]
+    }
+  },
+  "63511": {
+    "_name": "Raketenoscar",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Raketenoscar"
+      ]
+    }
+  },
+  "65992": {
+    "_name": "Pch3lka",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@gmd_pchelka"
+      ]
+    }
+  },
+  "66002": {
+    "_name": "Wistich",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Wistich"
+      ]
+    }
+  },
+  "66843": {
+    "_name": "icygmd",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Icy_gmd"
+      ]
+    }
+  },
+  "pc73935": {
+    "_name": "Rypo",
+    "other_lists": {
+      "pointercrate": [
+        73935
+      ],
+      "wml": []
+    }
+  },
+  "pc73937": {
+    "_name": "hfen",
+    "other_lists": {
+      "pointercrate": [
+        73937
+      ],
+      "wml": []
+    }
+  },
+  "pc73938": {
+    "_name": "PDTeams",
+    "other_lists": {
+      "pointercrate": [
+        73938
       ],
       "wml": []
     }
