@@ -1,7 +1,7 @@
 Рекорды 'waiting', добавляющие игроку YouTube-канал (сверка с links.json)
 
 ════════ ЧУЖОЙ КАНАЛ — видео на канале другого игрока ════════
-(игроков: 17)
+(игроков: 18)
 
 1. id 3428 (id 3428) — 7
    чужой канал https://www.youtube.com/@kartoshka-n6r — принадлежит: 1kartoshka123 (id 17802)
@@ -43,51 +43,55 @@
      #1093 Bloodbath — 100%  https://youtu.be/CYm4gyryReA
      #1827 Acu — 100%  https://youtu.be/JQJzCXXqUks
 
-6. id 22193 (id 22193) — 1
+6. id 17695 (id 17695) — 1
+   чужой канал https://www.youtube.com/@hackergogd5007 — принадлежит: hackergo (id 7016)
+     #484 Yatagarasu — 100%  https://www.youtube.com/watch?v=uph15mBR_w8
+
+7. id 22193 (id 22193) — 1
    чужой канал https://www.youtube.com/@dimonus2102 — принадлежит: dimonus2 (id 9592)
      #1607 Redemption — 100%  https://youtu.be/xybJjcf9E5s?si=-JgrU3m97-nBQBLh
 
-7. id 35494 (id 35494) — 1
+8. id 35494 (id 35494) — 1
    чужой канал https://www.youtube.com/@notcapslockgd — принадлежит: Ikapso (id 63602)
      #307 Bloodlust — 100%  https://youtu.be/y3r7EYDKlcM?si=vJv28hZxt1Vk49E-
 
-8. id 38070 (id 38070) — 1
+9. id 38070 (id 38070) — 1
    чужой канал https://www.youtube.com/@baqsik — принадлежит: broke (id 64737)
      #109 The Plunge — 67%  https://www.youtube.com/watch?v=owd16j4PBnQ
 
-9. id 50304 (id 50304) — 1
+10. id 50304 (id 50304) — 1
    чужой канал https://www.youtube.com/@atdawwn — принадлежит: atdawwngmd (id 62405)
      #348 Fog — 100%  https://www.youtube.com/watch?v=4hp1F-p6V2U
 
-10. id 57531 (id 57531) — 1
+11. id 57531 (id 57531) — 1
    чужой канал https://www.youtube.com/@nitrogdd — принадлежит: nitrogd (id 20904)
      #979 Carcano — 100%  https://youtu.be/Aic-0wPXaO8?si=EU5I3JqH7zVwQiEg
 
-11. id 62837 (id 62837) — 1
+12. id 62837 (id 62837) — 1
    чужой канал https://www.youtube.com/@abdieldevil — принадлежит: Abdieldevil (id 14447)
      #57 CHIL — 100%  https://youtu.be/7rARoi0xKD0?si=3y-HFReh45-dlNk_
 
-12. id 65918 (id 65918) — 1
+13. id 65918 (id 65918) — 1
    чужой канал https://www.youtube.com/@muffy450 — принадлежит: Muffy450 (id 14576)
      #22 Silent clubstep — 100%  https://www.youtube.com/watch?v=EpmAoA32DN0
 
-13. id 66146 (id 66146) — 1
+14. id 66146 (id 66146) — 1
    чужой канал https://www.youtube.com/@номда — принадлежит: nomda (id 58028)
      #519 Sound wave destroyer — 100%  https://youtu.be/7RQSfxk3yiA
 
-14. id 66214 (id 66214) — 1
+15. id 66214 (id 66214) — 1
    чужой канал https://www.youtube.com/@nercls — принадлежит: Nercls (id 24481)
      #1643 HyperSonic — 100%  https://youtu.be/BDkQ1pDzi3Q
 
-15. id 66475 (id 66475) — 1
+16. id 66475 (id 66475) — 1
    чужой канал https://www.youtube.com/@vadimka888-b9u — принадлежит: LIMBO41GD (id 20503)
      #1750 Anya III — 100%  https://youtu.be/C0pim5Wg_DY?si=F5hbmDDYyARlx4yP
 
-16. id 67847 (id 67847) — 1
+17. id 67847 (id 67847) — 1
    чужой канал https://www.youtube.com/@baqsik — принадлежит: broke (id 64737)
      #109 The Plunge — 67%  https://www.youtube.com/watch?v=owd16j4PBnQ
 
-17. id 68778 (id 68778) — 1
+18. id 68778 (id 68778) — 1
    чужой канал https://www.youtube.com/@lk_fire — принадлежит: LKfire (id 15239)
      #493 Sonic Wave — 100%  https://youtu.be/cvUzbOT69LY?si=zQ-bCi7wHpasebJZ
 
