@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T09:41:26.044Z",
+  "generated": "2026-12-21T19:28:04.323Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -40,7 +40,7 @@
       [2235,184,"Kenos",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "3640": [
-      [1724,41,"Kyouki",52,"",null,null,null,"my_extras",83.74,0],
+      [1724,41,"Kyouki",62,"",null,null,null,"my_extras",99.54,0],
       [1591,189,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "3648": [
@@ -466,9 +466,6 @@
       [1981,81,"Saul Goodman",88,"",null,null,null,"my_extras",32.48,0],
       [2535,83,"The Hallucination",81,"",null,null,null,"my_extras",30,0]
     ],
-    "17121": [
-      [2485,68,"Firework",100,"",null,null,null,"my_extras",136,0]
-    ],
     "17160": [
       [3353,197,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0]
     ],
@@ -603,6 +600,9 @@
     "19894": [
       [3461,40,"Fiberglass",100,"",null,null,null,"my_extras",320,0]
     ],
+    "19978": [
+      [1733,148,"UNKNOWN",100,"",null,null,null,"my_extras",7,0]
+    ],
     "20016": [
       [2656,35,"Acheron",100,"",null,null,null,"my_extras",340,0],
       [2563,118,"ORDINARY",100,"",null,null,null,"my_extras",37,0]
@@ -633,7 +633,7 @@
       [2050,77,"poocubed",88,"",null,null,null,"my_extras",34.71,0]
     ],
     "21129": [
-      [1750,53,"Deimos",72,"",66,null,null,"my_extras",87.81,78.88]
+      [1750,53,"Deimos",77,"",66,null,null,"my_extras",95.26,78.88]
     ],
     "21275": [
       [2050,77,"poocubed",83,"",null,null,null,"my_extras",32.76,0]
@@ -851,7 +851,6 @@
       [2655,49,"KOCMOC",100,"",76,null,null,"my_extras",284,95.34]
     ],
     "35542": [
-      [1748,47,"Slaughterhouse",100,"",null,null,null,"my_extras",292,0],
       [1704,286,"Cobwebs",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "35575": [
@@ -874,6 +873,9 @@
     ],
     "36698": [
       [2926,251,"ta1LSD0ll",100,"",null,null,null,"my_extras",0.99,0]
+    ],
+    "40149": [
+      [2692,145,"Waterfall",100,"",null,null,null,"my_extras",10,0]
     ],
     "40966": [
       [2418,96,"Solar Flare",100,"",null,null,null,"my_extras",59,0],
@@ -933,6 +935,9 @@
     ],
     "56287": [
       [2660,8,"Tidal Wave",87,"",null,null,null,"my_extras",309.77,0]
+    ],
+    "56434": [
+      [2653,22,"Silent clubstep",97,"",76,null,null,"my_extras",192.98,161.32]
     ],
     "56922": [
       [2018,282,"Shardscapes",100,"",null,null,null,"my_extras",0.98,0],
