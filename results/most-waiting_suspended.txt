@@ -281,10 +281,13 @@
      #14 Sakupen circles — 100%  [OK] https://youtu.be/szMJsa_DwUE
 
 93. id 68851 (id 68851) — 1
-     #35 Acheron — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=16jRMFqgEm4
+     #35 Acheron — 100%  [OK] https://www.youtube.com/watch?v=16jRMFqgEm4
 
 94. id 68916 (id 68916) — 1
      #109 The Plunge — 100%  [OK] https://youtu.be/PQq08nT-eUI
 
-95. id 8527 (id 8527) — 1
+95. id 69009 (id 69009) — 1
+     #34 Defeated Circles — 100%  [OK] https://youtu.be/R8BMscOkTrA?si=aAVDv5BaRVPyNAph
+
+96. id 8527 (id 8527) — 1
      #26 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
