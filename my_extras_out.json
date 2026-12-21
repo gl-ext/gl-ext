@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T02:33:21.658Z",
+  "generated": "2026-12-21T09:41:26.044Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -188,9 +188,6 @@
     "6455": [
       [2656,35,"Acheron",95,"",null,null,null,"my_extras",162.92,0]
     ],
-    "6542": [
-      [1740,162,"Oblivion",100,"",null,null,null,"my_extras",4.2,0]
-    ],
     "6565": [
       [2485,68,"Firework",74,"",null,null,null,"my_extras",48.68,0],
       [2843,109,"The Plunge",100,"",65,null,null,"my_extras",46,13.23]
@@ -362,9 +359,6 @@
     "14215": [
       [1724,41,"Kyouki",61,"",null,null,null,"my_extras",97.96,0]
     ],
-    "14223": [
-      [3430,54,"ace",100,"",null,null,null,"my_extras",248,0]
-    ],
     "14247": [
       [3275,24,"Subsuming Vortex",96,"",73,null,null,"my_extras",183.53,118.59]
     ],
@@ -424,8 +418,8 @@
     "15324": [
       [1748,47,"Slaughterhouse",80,"",null,null,null,"my_extras",112.17,0]
     ],
-    "15561": [
-      [2577,140,"Sonic Wave Infinity",100,"",null,null,null,"my_extras",15,0]
+    "15566": [
+      [3368,19,"Ashley Wave Trials",100,"",null,null,null,"my_extras",420,0]
     ],
     "15791": [
       [2809,28,"Anathema",83,"",null,null,null,"my_extras",144.22,0]
@@ -759,7 +753,6 @@
       [2485,68,"Firework",100,"",null,null,null,"my_extras",136,0]
     ],
     "26874": [
-      [2535,83,"The Hallucination",100,"",null,null,null,"my_extras",72,0],
       [1963,92,"Deadlier Clubstep",70,"",null,null,null,"my_extras",21.78,0],
       [3438,103,"Skystrike",100,"",null,null,null,"my_extras",52,0]
     ],
@@ -882,6 +875,10 @@
     "36698": [
       [2926,251,"ta1LSD0ll",100,"",null,null,null,"my_extras",0.99,0]
     ],
+    "40966": [
+      [2418,96,"Solar Flare",100,"",null,null,null,"my_extras",59,0],
+      [1746,187,"Aerial Gleam",100,"",null,null,null,"my_extras",3.4,0]
+    ],
     "41363": [
       [3226,4,"Thinking Space II",71,"",null,null,null,"my_extras",258.82,0]
     ],
@@ -921,9 +918,6 @@
       [1754,144,"Tartarus",100,"",null,null,null,"my_extras",11,0],
       [2304,287,"Amalgam",100,"",null,null,null,"my_extras",0.97,0]
     ],
-    "51087": [
-      [2841,45,"Subterminal Point",100,"",null,null,null,"my_extras",300,0]
-    ],
     "51306": [
       [2660,8,"Tidal Wave",84,"",null,null,null,"my_extras",297.21,0]
     ],
@@ -939,9 +933,6 @@
     ],
     "56287": [
       [2660,8,"Tidal Wave",87,"",null,null,null,"my_extras",309.77,0]
-    ],
-    "56652": [
-      [1740,162,"Oblivion",100,"",null,null,null,"my_extras",4.2,0]
     ],
     "56922": [
       [2018,282,"Shardscapes",100,"",null,null,null,"my_extras",0.98,0],
