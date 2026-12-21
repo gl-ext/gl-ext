@@ -56,50 +56,47 @@
 17. id 59237 (id 59237) — 1
      #187 Aerial Gleam — 100%  [УДАЛЕНО] https://youtu.be/OwqSOvFFP6w?si=k3noGeJ_37VvzYqz
 
-18. id 59278 (id 59278) — 1
-     #1694 IDOL19 — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=iyX7Psr6MgQ
-
-19. id 59329 (id 59329) — 1
+18. id 59329 (id 59329) — 1
      #1827 Acu — 100%  [ПРИВАТНОЕ] https://youtu.be/-eMeIGcSqGw?is=do_IDTKaYHJ4-TfL
 
-20. id 63219 (id 63219) — 1
+19. id 63219 (id 63219) — 1
      #113 The Yangire — 100%  [УДАЛЕНО] https://youtu.be/7Q8HbEOiha8?si=KZJjfdaCqIBzYnzA
 
-21. id 63433 (id 63433) — 1
+20. id 63433 (id 63433) — 1
      #158 The Golden — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=hWFYOpoiF6I&t=34s
 
-22. id 64284 (id 64284) — 1
+21. id 64284 (id 64284) — 1
      #1827 Acu — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=zx-dZfzvHtE
 
-23. id 66492 (id 66492) — 1
+22. id 66492 (id 66492) — 1
      #1727 Cataclysm — 100%  [404] https://medal.tv/games/geometry-dash/clips/nUvQXeGEggEz8Fl6Q
 
-24. id 66821 (id 66821) — 1
+23. id 66821 (id 66821) — 1
      #1827 Acu — 100%  [404] https://medal.tv/games/geometry-dash/clips/nZvd7G8gdShPaCKcO?invite=cr-MSxnYnQsMjU1MzgwNDg2
 
-25. id 66825 (id 66825) — 1
+24. id 66825 (id 66825) — 1
      #1870 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
 
-26. id 67272 (id 67272) — 1
+25. id 67272 (id 67272) — 1
      #698 GREFG — 100%  [ПРИВАТНОЕ] https://youtu.be/8_bk-MW8Rpw
 
-27. id 67434 (id 67434) — 1
+26. id 67434 (id 67434) — 1
      #1186 Cat Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=KZk6sI-p9zM
 
-28. id 67605 (id 67605) — 1
+27. id 67605 (id 67605) — 1
      #1298 VIRTUE — 100%  [ПРИВАТНОЕ] https://youtu.be/DooMICNEpqw
 
-29. id 67815 (id 67815) — 1
+28. id 67815 (id 67815) — 1
      #1676 Sweater Weather — 100%  [404] https://medal.tv/games/geometry-dash/clips/o497VeKAn9ueaFW7y?invite=cr-MSw5MDQsNDY1MDQxMTIx
 
-30. id 68626 (id 68626) — 1
+29. id 68626 (id 68626) — 1
      #484 Yatagarasu — 100%  [УДАЛЕНО] https://youtu.be/NC3TFb4KFPw?si=_Lf4xqvbuO496bAn
 
-31. id 68851 (id 68851) — 1
+30. id 68851 (id 68851) — 1
      #35 Acheron — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=16jRMFqgEm4
 
-32. id 68882 (id 68882) — 1
+31. id 68882 (id 68882) — 1
      #1873 TRIANGULAR — 100%  [ПРИВАТНОЕ] https://youtu.be/IGxMZoZvuO8
 
-33. id 6890 (id 6890) — 1
+32. id 6890 (id 6890) — 1
      #210 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
