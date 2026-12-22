@@ -1,18 +1,7 @@
 {
   "users": {
-    "20131": [
-      ["2657", 79, "https://www.youtube.com/watch?v=6bR_2RSswck"]
-    ],
-    "14935": [
-      ["1589", 100, "https://youtu.be/OYgJPP57IhM"]
-    ],
     "47651": [
       ["1733", 100, "https://youtu.be/iXUxsXUrOgM?si=8Szol1vEcVFDWerL"]
-    ],
-    "8224": [
-      ["1740", 100, "https://www.youtube.com/watch?v=KgjGG1-9aqo"],
-      ["2287", 100, "https://youtu.be/IaBPkJJJwxU?si=TpFU55cXzhLnQsAs"],
-      ["1563", 100, "https://www.youtube.com/watch?v=VxaKw1GYLrM"]
     ],
     "18764": [
       ["2304", 100, "https://youtu.be/uVGRgfjSpPs"],
@@ -21,9 +10,6 @@
     "45147": [
       ["1704", 100, "https://youtu.be/PNnweQOV_Q0?si=bcc4ZBCsXRWn9jYc"],
       ["1952", 100, "https://youtu.be/jRE584lg7T8"]
-    ],
-    "5814": [
-      ["1915", 100, "https://youtu.be/YQ7h515XFRw?si=Hb3V64F8vUfgjI8I"]
     ]
   }
 }
