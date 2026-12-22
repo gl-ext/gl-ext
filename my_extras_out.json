@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T19:28:04.323Z",
+  "generated": "2026-12-22T01:45:03.651Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -245,6 +245,7 @@
       [3405,121,"M I S F O R T U N E",100,"",null,null,null,"my_extras",34,0]
     ],
     "7043": [
+      [1706,33,"Abyss of Darkness",78,"",null,null,null,"my_extras",134.28,0],
       [2655,49,"KOCMOC",82,"",null,null,null,"my_extras",107.51,0]
     ],
     "7138": [
@@ -299,6 +300,9 @@
     "9804": [
       [2854,98,"Collapse",100,"",null,null,null,"my_extras",57,0],
       [2296,237,"Renevant",100,"",null,null,null,"my_extras",1.4,0]
+    ],
+    "10433": [
+      [2563,118,"ORDINARY",100,"",null,null,null,"my_extras",37,0]
     ],
     "10783": [
       [2485,68,"Firework",76,"",null,null,null,"my_extras",50.23,0],
@@ -763,9 +767,6 @@
     "27270": [
       [2659,30,"Avernus",49,"",null,null,null,"my_extras",91.76,0]
     ],
-    "27476": [
-      [1732,69,"Sakupen Circles",100,"",null,null,null,"my_extras",128,0]
-    ],
     "27585": [
       [3302,207,"chrome hearts",100,"",null,null,null,"my_extras",2.6,0]
     ],
@@ -843,6 +844,9 @@
     "34894": [
       [2692,145,"Waterfall",100,"",null,null,null,"my_extras",10,0],
       [1591,189,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
+    ],
+    "34984": [
+      [2700,146,"BPATA MPAKA",100,"",null,null,null,"my_extras",9,0]
     ],
     "35482": [
       [2222,160,"Verdant Landscape",100,"",null,null,null,"my_extras",4.6,0]
