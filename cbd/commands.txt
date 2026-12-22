@@ -10,42 +10,22 @@
 /fulladd Seturan, Silent clubstep, https://www.youtube.com/watch?v=z7OUaFod8Fo
 /try Seturan, Silent clubstep
 
-Видео: Pointercrate
-/fulladd muno, Deimos, https://www.youtube.com/watch?v=d3paIA0ZMNw
-/try muno, Deimos
-
-Видео: Pointercrate
-/fulladd FornaxGD, Tidal Wave 84%, https://www.youtube.com/watch?v=X3jwr19kUug
-/try FornaxGD, Tidal Wave 84%
-
 Видео: GlobalList
 /fulladd paqoe, Silent clubstep, https://www.youtube.com/watch?v=GR4OMkS3SN8
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd an4rch, Sanctity, https://www.youtube.com/watch?v=nGB1aYtAlVA
-/try an4rch, Sanctity
+/fulladd Normal Person, Voltage, https://www.youtube.com/watch?v=mMrvn20TYNo
+/try Normal Person, Voltage
 
 Видео: Pointercrate
-/fulladd ItzMira, Master of Puppets 94%, https://www.youtube.com/watch?v=NiF_540fgXQ
-/try ItzMira, Master of Puppets 94%
+/fulladd Bir, Trickshot, https://www.youtube.com/watch?v=QZTSB-sEVrY
+/try Bir, Trickshot
 
 Видео: Pointercrate
-/fulladd Zeekoid, Midnight, https://www.youtube.com/watch?v=LYxL6s-B3bA
-/try Zeekoid, Midnight
+/fulladd zenixgd, Subterminal Point, https://www.youtube.com/watch?v=AZpwnydQZ_s
+/try zenixgd, Subterminal Point
 
 Видео: Pointercrate
-/fulladd Rezac, Firework 84%, https://www.youtube.com/watch?v=ZwHIiBn4KO4
-/try Rezac, Firework 84%
-
-Видео: Pointercrate
-/fulladd Lonrana1278, ORDINARY, https://www.youtube.com/watch?v=78Jsm0OP6-s
-/try Lonrana1278, ORDINARY
-
-Видео: Pointercrate
-/fulladd ElectroLight7, Terminal Rampancy, https://www.youtube.com/watch?v=5TjdKZb-BQg
-/try ElectroLight7, Terminal Rampancy
-
-Видео: Pointercrate
-/fulladd c4elan, Slaughterhouse 93%, https://www.youtube.com/watch?v=pDBEzbpLCZs
-/try c4elan, Slaughterhouse 93%
+/fulladd nekrozma, Oblivion, https://www.youtube.com/watch?v=fkQ1UMkfET4
+/try nekrozma, Oblivion
