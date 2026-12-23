@@ -15,13 +15,62 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd Phantomm, NervHell, https://www.youtube.com/watch?v=UfB0D5ZT8Zw
-/try Phantomm, NervHell
+/fulladd AjayGD, Solar Flare, https://www.youtube.com/watch?v=IvFMjS-tA3E
+/try AjayGD, Solar Flare
 
 Видео: Pointercrate
-/fulladd j2w0xngss, Sonic Wave Infinity, https://www.youtube.com/watch?v=Fq-rWBPjvgI
-/try j2w0xngss, Sonic Wave Infinity
+/fulladd DravenPvP, UNKNOWN, https://www.youtube.com/watch?v=AOvTQIo7Xvs
+/try DravenPvP, UNKNOWN
 
 Видео: Pointercrate
-/fulladd ItzRomulad, Trickshot, https://www.youtube.com/watch?v=PRuRs-rekfk
-/try ItzRomulad, Trickshot
+/fulladd Merio, Snowbound, https://www.youtube.com/watch?v=PqFA2dxoqzs
+/try Merio, Snowbound
+
+Видео: Pointercrate
+/fulladd AbsoluteGMD, Calibrate, https://www.youtube.com/watch?v=iunWt53GtB4
+/try AbsoluteGMD, Calibrate
+
+Видео: Pointercrate
+/fulladd AbsoluteGMD, poocubed, https://www.youtube.com/watch?v=60je_ntrVq0
+/try AbsoluteGMD, poocubed
+
+Видео: Pointercrate
+/fulladd AbsoluteGMD, UNKNOWN, https://www.youtube.com/watch?v=YKW_EV8MsFg
+/try AbsoluteGMD, UNKNOWN
+
+Видео: Pointercrate
+/fulladd BooKnQuiL, MINUSdry, https://www.youtube.com/watch?v=B2r_PKZkxbM
+/try BooKnQuiL, MINUSdry
+
+Видео: Pointercrate
+/fulladd reeleh, Firework, https://www.youtube.com/watch?v=OsbdHsORaGY
+/try reeleh, Firework
+
+/fulladd cl1ck, Sakupen Circles,
+/try cl1ck, Sakupen Circles
+
+Видео: Pointercrate
+/fulladd Richyman, The Golden, https://www.youtube.com/watch?v=SgOAAg62hrw
+/try Richyman, The Golden
+
+/fulladd Korseee, Aerial Gleam,
+/try Korseee, Aerial Gleam
+
+/fulladd Korseee, Solar Flare,
+/try Korseee, Solar Flare
+
+Видео: Pointercrate
+/fulladd Viper Arctarus, BPATA MPAKA, https://www.youtube.com/watch?v=PByi2EieRs4
+/try Viper Arctarus, BPATA MPAKA
+
+Видео: Pointercrate
+/fulladd FatChiken, UNKNOWN, https://www.youtube.com/watch?v=1Eue0URMCgo
+/try FatChiken, UNKNOWN
+
+Видео: Pointercrate
+/fulladd JohnHorse, Snowbound 72%, https://www.youtube.com/watch?v=ALFR8NzvCvU
+/try JohnHorse, Snowbound 72%
+
+Видео: Pointercrate
+/fulladd Oatsee, frame reframe, https://www.youtube.com/watch?v=unAx8nqZsSg
+/try Oatsee, frame reframe
