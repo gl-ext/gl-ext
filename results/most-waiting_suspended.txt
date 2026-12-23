@@ -301,5 +301,8 @@
 99. id 69096 (id 69096) — 1
      #22 Silent clubstep — 67%  [OK] https://www.youtube.com/watch?v=zOviYkCO9rc
 
-100. id 8527 (id 8527) — 1
+100. id 69139 (id 69139) — 1
+     #68 Firework — 100%  [OK] https://youtu.be/Naz8C3gRoWw
+
+101. id 8527 (id 8527) — 1
      #26 andromeda — 72%  [OK] https://www.youtube.com/watch?v=AF3wYquJuNI
