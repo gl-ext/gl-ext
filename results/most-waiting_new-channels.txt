@@ -97,7 +97,7 @@
      #493 Sonic Wave — 100%  https://youtu.be/cvUzbOT69LY?si=zQ-bCi7wHpasebJZ
 
 ════════ НОВЫЙ КАНАЛ — у игрока уже есть другие каналы, а это видео на новом ════════
-(игроков: 97)
+(игроков: 96)
 
 1. id 36124 (id 36124) — 10; уже известные каналы: https://www.youtube.com/@gmdlishpion, https://www.youtube.com/@lishpy_makeer
    новый канал https://www.youtube.com/@lishpygd
@@ -112,7 +112,15 @@
      #1795 Prismatic — 100%  https://youtu.be/Btlch2Ajwdw?si=DHefZgJhcRpbppYM
      #1821 Red World — 100%  https://youtu.be/bnGRjzEftyU?si=F5LqR0ldNE02EaFz
 
-2. id 20035 (id 20035) — 5; уже известные каналы: https://www.youtube.com/@clawesuperior
+2. id 10172 (id 10172) — 5; уже известные каналы: https://www.youtube.com/@обычный_гдшер
+   новый канал https://www.youtube.com/@gmd-stelib
+     #364 Gustavo Fring — 100%  https://www.youtube.com/watch?v=E-cg5bdx-U0
+     #394 Hardry — 100%  https://youtu.be/ga5g2Hx6rGQ
+     #1377 Heartbeat — 100%  https://www.youtube.com/watch?v=sWLT6_fpCqA
+     #1691 AcropoliX — 100%  https://youtu.be/NtfFDbIEU6U
+     #1740 BRUTAL — 100%  https://www.youtube.com/watch?v=eO0bf2kCbqY
+
+3. id 20035 (id 20035) — 5; уже известные каналы: https://www.youtube.com/@clawesuperior
    новый канал https://www.youtube.com/@c-lawe
      #857 hot rod — 100%  https://youtu.be/Uo3Oi0o7z5Q?si=Eu5d0L3nt0Vt5gGO
      #1825 Twitch Denan — 100%  https://youtu.be/poEsjiA0voA?si=zQrzZNhRXcsMGZpv
@@ -120,239 +128,236 @@
      #1865 DoraNeDura — 100%  https://youtu.be/bi_apI97FeY?si=tY6Xcqw7kvDY59K_
      #1872 MY SONG — 100%  https://youtu.be/eeaET8FH0dI?si=HSQ0SOjYS51YX-cL
 
-3. id 17285 (id 17285) — 4; уже известные каналы: https://www.youtube.com/@cumcumcumcumpenis, https://www.youtube.com/@cumcumcumpeniz
+4. id 17285 (id 17285) — 4; уже известные каналы: https://www.youtube.com/@cumcumcumcumpenis, https://www.youtube.com/@cumcumcumpeniz
    новый канал https://www.youtube.com/@mamapticagd
      #892 ROMANCE — 100%  https://youtu.be/e8FTEGMDSAs
      #1330 LOVE — 100%  https://youtu.be/ybpDkD4EYDU
      #1752 Azurite — 100%  https://youtu.be/5Gaxmi_o1lQ
      #1868 Quest For Perfection — 100%  https://youtu.be/aPzdoF5h1ww
 
-4. id 19676 (id 19676) — 4; уже известные каналы: https://www.youtube.com/@aitrof, https://www.youtube.com/@aitrof2
+5. id 19676 (id 19676) — 4; уже известные каналы: https://www.youtube.com/@aitrof, https://www.youtube.com/@aitrof2
    новый канал https://www.youtube.com/@aitgmd
      #945 Tenth Circle — 100%  https://www.youtube.com/watch?v=WY2ldVX4pcY
      #988 WcropoliX — 100%  https://www.youtube.com/watch?v=xsOOc8lg9ZQ
      #1519 doradura — 100%  https://www.youtube.com/watch?v=zhLYf1-S660
      #1676 Sweater Weather — 100%  https://youtu.be/gogrZd7C1a0
 
-5. id 27522 (id 27522) — 4; уже известные каналы: https://www.youtube.com/@c3h8gd
+6. id 27522 (id 27522) — 4; уже известные каналы: https://www.youtube.com/@c3h8gd
    новый канал https://www.youtube.com/@lampo4ka5
      #930 Noxureta — 100%  https://youtu.be/IAzdtL25LAU?si=0oml6pW4WeR-qjJP
      #1021 moment — 100%  https://youtu.be/P1OE-KmknV8?si=2fI9mbIduS3_l1Jo
      #1093 Bloodbath — 100%  https://youtu.be/XnZ148U-v5Q?si=YZppBhG6z4Myisjy
      #1740 BRUTAL — 100%  https://youtu.be/w7NwriGkof8?si=njVfW9kqs-cdFlXP
 
-6. id 35521 (id 35521) — 4; уже известные каналы: https://www.youtube.com/@h1karagd
+7. id 35521 (id 35521) — 4; уже известные каналы: https://www.youtube.com/@h1karagd
    новый канал https://www.youtube.com/@хикарагмд
      #144 Tartarus — 100%  https://youtu.be/PgGA19M9LLc
      #158 The Golden — 100%  https://youtu.be/5q0-RtA_mGg
      #1093 Bloodbath — 100%  https://www.youtube.com/live/0oBUnj1oZW8?si=ts8foHQlnwhcbrgX&t=8172
      #1676 Sweater Weather — 100%  https://youtu.be/OidNaDg38bQ
 
-7. id 55318 (id 55318) — 4; уже известные каналы: https://www.youtube.com/@frofen1337
+8. id 55318 (id 55318) — 4; уже известные каналы: https://www.youtube.com/@frofen1337
    новый канал https://www.youtube.com/@frofen
      #1373 Red World Rebirth — 100%  https://www.youtube.com/watch?v=5013LS-D3QY
      #1519 doradura — 100%  https://www.youtube.com/watch?v=q5jET_gC8HE
      #1600 The Flawless — 100%  https://www.youtube.com/watch?v=Bl5itb7I1S0
      #1821 Red World — 100%  https://www.youtube.com/watch?v=CyWMLFzVPIQ
 
-8. id 55911 (id 55911) — 4; уже известные каналы: https://www.youtube.com/@s55rclllrus
+9. id 55911 (id 55911) — 4; уже известные каналы: https://www.youtube.com/@s55rclllrus
    новый канал https://www.youtube.com/@srclllgmd
      #760 Auditory Breaker — 100%  https://youtu.be/WgYQoOQobsA?si=IX_8eZNe5ThNQ5Cr
      #1727 Cataclysm — 100%  https://youtu.be/ba32BtGAHbU?si=T4G7g1CiVdMprpXz
      #1791 Shine For Me — 100%  https://youtu.be/ZVjMpvvwatY?si=9O1lAVQlVXYFWjwO
      #1821 Red World — 100%  https://youtu.be/ZABmVT19rmE?si=_QT7zm5bbeChJ8Yq
 
-9. id 8224 (id 8224) — 4; уже известные каналы: https://www.youtube.com/@nightmarri
+10. id 8224 (id 8224) — 4; уже известные каналы: https://www.youtube.com/@nightmarri
    новый канал https://www.youtube.com/@xgnaberxgnabes
      #162 Oblivion — 100%  https://www.youtube.com/watch?v=KgjGG1-9aqo
      #233 Promethean — 100%  https://youtu.be/IaBPkJJJwxU?si=TpFU55cXzhLnQsAs
      #247 shimmer — 100%  https://www.youtube.com/watch?v=VxaKw1GYLrM
      #319 Congregation — 100%  https://youtu.be/QJu0YKdQ4V8?si=YV6C16Cy6jyVUXPH
 
-10. id 13347 (id 13347) — 3; уже известные каналы: https://www.youtube.com/@mimchikyt
+11. id 13347 (id 13347) — 3; уже известные каналы: https://www.youtube.com/@mimchikyt
    новый канал https://www.youtube.com/@mimchikgmd
      #703 Quantum Processing — 100%  https://www.youtube.com/watch?v=PNBSsFeIeSM&t=15s
      #1610 Allegiance — 100%  https://www.youtube.com/watch?v=18avYK7FBwQ
      #1727 Cataclysm — 100%  https://www.youtube.com/watch?v=xRwpeDA30fk
 
-11. id 20889 (id 20889) — 3; уже известные каналы: https://www.youtube.com/@devgamesmodded
+12. id 20889 (id 20889) — 3; уже известные каналы: https://www.youtube.com/@devgamesmodded
    новый канал https://www.youtube.com/@s3vangd
      #1520 Tung Tung Sahurcles — 100%  https://youtu.be/Ql3iTpayaeA
      #1676 Sweater Weather — 100%  https://youtu.be/Ql3iTpayaeA
      #1821 Red World — 100%  https://youtu.be/-6IdPgLs8KQ
 
-12. id 21128 (id 21128) — 3; уже известные каналы: https://www.youtube.com/@dim1x-qwe
+13. id 21128 (id 21128) — 3; уже известные каналы: https://www.youtube.com/@dim1x-qwe
    новый канал https://www.youtube.com/@frickgmd
      #767 Astral Divinity — 100%  https://www.youtube.com/watch?v=QDdF5eTaYIg
      #1519 doradura — 100%  https://www.youtube.com/watch?v=7xNLi-4dANA
      #1676 Sweater Weather — 100%  https://www.youtube.com/watch?v=8kyAtXzF5oI
 
-13. id 23068 (id 23068) — 3; уже известные каналы: https://www.youtube.com/@crimzonovlive
+14. id 23068 (id 23068) — 3; уже известные каналы: https://www.youtube.com/@crimzonovlive
    новый канал https://www.youtube.com/@nuxisgmd
      #594 Catalyze — 100%  https://youtu.be/T0mq5HCAwIY?si=9m_I3AB5RbtboWnb
      #643 Delta Interface — 100%  https://youtu.be/cqwOgrP4y4g?si=K1YhEsH6zAQyBGie
      #698 GREFG — 100%  https://www.youtube.com/watch?v=kAPPsKsXkQc&lc=Ugxr_wKrWscX7s5EskZ4AaABAg
 
-14. id 30053 (id 30053) — 3; уже известные каналы: https://www.youtube.com/@sakturkeff
+15. id 30053 (id 30053) — 3; уже известные каналы: https://www.youtube.com/@sakturkeff
    новый канал https://www.youtube.com/@tkmoonn
      #1519 doradura — 100%  https://youtu.be/wYkMhRrtP1Q?si=-Hpnl9x9EFlOo4n4
      #1750 Anya III — 100%  https://youtu.be/efEpdFGB8DE?si=5TaXiU4PWOHVmlSg
      #1793 Femboy Fantasy — 100%  https://youtu.be/vJvSNXs4azc?si=Xrka20d_DN_AKNql
 
-15. id 30678 (id 30678) — 3; уже известные каналы: https://www.youtube.com/@bax0d_gdsleer
+16. id 30678 (id 30678) — 3; уже известные каналы: https://www.youtube.com/@bax0d_gdsleer
    новый канал https://www.youtube.com/@bax0d_gmd
      #286 Cobwebs — 100%  https://youtu.be/ZgQyWW1Yazg?si=cAYrlqaat9-tAhJ1
      #943 Silentium Gradas — 100%  https://youtu.be/jYYQyDqpvTU
      #1128 aftermath — 100%  https://youtu.be/jSJw_1StUPA?si=ZQVzTBUZkWa6z2GS
 
-16. id 31946 (id 31946) — 3; уже известные каналы: https://www.youtube.com/@gmdpchiva
+17. id 31946 (id 31946) — 3; уже известные каналы: https://www.youtube.com/@gmdpchiva
    новый канал https://www.youtube.com/@pchelkagmddd
      #364 Gustavo Fring — 100%  https://youtu.be/q9ZaEliR0v4
      #703 Quantum Processing — 100%  https://youtu.be/rV-5IMULyUE
      #1093 Bloodbath — 100%  https://youtu.be/CIiqVt310x8
 
-17. id 52134 (id 52134) — 3; уже известные каналы: https://www.youtube.com/@renddlyyy
+18. id 52134 (id 52134) — 3; уже известные каналы: https://www.youtube.com/@renddlyyy
    новый канал https://www.youtube.com/@renddlyy
      #703 Quantum Processing — 100%  https://youtu.be/NF4Z0eBIik4
      #769 DMG CTRL — 100%  https://youtu.be/8aIUK5aG5So?si=h09bzRT6wsiGE51G
      #944 Blade of Justice — 100%  https://youtu.be/WSFrGAk3RBA?si=_tB34GQhPA38i-AV
 
-18. id 22923 (id 22923) — 2; уже известные каналы: https://www.youtube.com/@anatrayzx
+19. id 54659 (id 54659) — 3; уже известные каналы: https://www.youtube.com/@ebonator1
+   новый канал https://www.youtube.com/@uwemueller67gooner
+     #1093 Bloodbath — 100%  https://youtu.be/PjKUVTDs-jo?is=jIFN-J0fhcgP-fx1
+     #1752 Azurite — 100%  https://youtu.be/cOHTbuWKA-0?is=UzD5ba0oxIAjY8cN
+     #1763 Through The Decay — 100%  https://youtu.be/TsyFGKy5Od0?is=83MKCHyzSbjySZ90
+
+20. id 21717 (id 21717) — 2; уже известные каналы: https://www.youtube.com/@olivieshkagd, https://www.youtube.com/@sin_xpiicy4747
+   новый канал https://www.youtube.com/@0l1v1eshka_bdzhilka
+     #1128 aftermath — 100%  https://youtu.be/UsqSIwb82oc
+     #1198 Sigma Interface — 100%  https://youtu.be/mNr1XUnW35M?si=favAtpATAYj-5kUw
+
+21. id 22923 (id 22923) — 2; уже известные каналы: https://www.youtube.com/@anatrayzx
    новый канал https://www.youtube.com/@mangoff3
      #1093 Bloodbath — 100%  https://www.youtube.com/watch?v=KcBmKaUFF6M
      #1742 niwa — 100%  https://www.youtube.com/watch?v=jAGBVJA2oZc
 
-19. id 26684 (id 26684) — 2; уже известные каналы: https://www.youtube.com/@lvnglyy
+22. id 26684 (id 26684) — 2; уже известные каналы: https://www.youtube.com/@lvnglyy
    новый канал https://www.youtube.com/@temnozor8
      #594 Catalyze — 100%  https://youtu.be/LCAzqCgspu8?si=Y5ZYkVrXtLRmlOoy
      #788 Behind — 100%  https://youtu.be/7-Xf2Dh-Pm4?si=EH-UPGl9he4PtCGw
 
-20. id 29888 (id 29888) — 2; уже известные каналы: https://www.youtube.com/@36oshgd
+23. id 29888 (id 29888) — 2; уже известные каналы: https://www.youtube.com/@36oshgd
    новый канал https://www.youtube.com/@36osh
      #307 Bloodlust — 100%  https://youtu.be/eqBePNDhHKw
      #917 CHROMA II — 100%  https://youtu.be/sG8VHBiynNY
 
-21. id 37410 (id 37410) — 2; уже известные каналы: https://www.youtube.com/@syclee1
+24. id 37410 (id 37410) — 2; уже известные каналы: https://www.youtube.com/@syclee1
    новый канал https://www.youtube.com/@sycleegd
      #1397 Thoughtless Space  — 100%  https://www.youtube.com/watch?v=ne_S3sWWjeE
      #1729 No Survivors — 100%  https://www.youtube.com/watch?v=xQU5a8wMysY
 
-22. id 38057 (id 38057) — 2; уже известные каналы: https://www.youtube.com/@dexynnn
+25. id 38057 (id 38057) — 2; уже известные каналы: https://www.youtube.com/@dexynnn
    новый канал https://www.youtube.com/@chryczakk
      #396 The Yandere — 100%  https://www.youtube.com/watch?v=8UZJPR0ZM4Q
      #493 Sonic Wave — 100%  https://youtu.be/hTgJb_Ru1uQ?si=uzqgtplFw9Of4gRA
 
-23. id 40893 (id 40893) — 2; уже известные каналы: https://www.youtube.com/@stavid33
+26. id 40893 (id 40893) — 2; уже известные каналы: https://www.youtube.com/@stavid33
    новый канал https://www.youtube.com/@stavid-y8i
      #1110 ETERNAL — 100%  https://youtu.be/U2osn2L9MnY?si=hWLesJrleNDgFO1M
      #1421 Ballistic Funk — 100%  https://youtu.be/jXx1KLcIXjQ?si=zB00HpFs8KJR3VSq
 
-24. id 42419 (id 42419) — 2; уже известные каналы: https://www.youtube.com/@timirtatanushko2570
+27. id 42419 (id 42419) — 2; уже известные каналы: https://www.youtube.com/@timirtatanushko2570
    новый канал https://www.youtube.com/@mainlame_gd
      #703 Quantum Processing — 100%  https://youtu.be/eakrJKVdwew
      #1727 Cataclysm — 100%  https://youtu.be/6OeYG6iWqDE
 
-25. id 47336 (id 47336) — 2; уже известные каналы: https://www.youtube.com/@ir1tamaycry
+28. id 47336 (id 47336) — 2; уже известные каналы: https://www.youtube.com/@ir1tamaycry
    новый канал https://www.youtube.com/@iritadmt
      #760 Auditory Breaker — 100%  https://youtu.be/Eefkb4xjpYQ
      #1827 Acu — 100%  https://youtu.be/EGV7J9opMhA
 
-26. id 47856 (id 47856) — 2; уже известные каналы: https://www.youtube.com/@kroki12-y8q
+29. id 47856 (id 47856) — 2; уже известные каналы: https://www.youtube.com/@kroki12-y8q
    новый канал https://www.youtube.com/@kopli-p9v
      #307 Bloodlust — 100%  https://www.youtube.com/watch?v=FdtglihbMfc
      #478 Hyper Paracosm — 100%  https://www.youtube.com/watch?v=YZw_FM2rpUo
 
-27. id 48076 (id 48076) — 2; уже известные каналы: https://www.youtube.com/@ytkonos18
+30. id 48076 (id 48076) — 2; уже известные каналы: https://www.youtube.com/@ytkonos18
    новый канал https://www.youtube.com/@утконос18
      #144 Tartarus — 100%  https://www.youtube.com/watch?v=NtIeUs3AaRc
      #287 Amalgam — 100%  https://youtu.be/CnKQMa4mgBA
 
-28. id 48091 (id 48091) — 2; уже известные каналы: https://www.youtube.com/@игорьчудо-г4д
-   новый канал https://www.youtube.com/@motatikk56446
-     #1727 Cataclysm — 100%  https://youtube.com/shorts/5TIv9vTuN4w?si=Xsipx9apal7WQbh-
-     #1742 niwa — 100%  https://youtube.com/shorts/9DgspYx_iFQ?si=8NMp_5DNLPjeHVNi
-
-29. id 49338 (id 49338) — 2; уже известные каналы: https://www.youtube.com/@goterhome2740
+31. id 49338 (id 49338) — 2; уже известные каналы: https://www.youtube.com/@goterhome2740
    новый канал https://www.youtube.com/@beantt_gmd
      #603 Autumn — 100%  https://youtu.be/dxj7PMm7efI?si=f_a-MavOdIIm15_Y
      #1093 Bloodbath — 100%  https://youtu.be/2JAga1l5Wbw?si=HEsxYvSG2vJ-8zpy
 
-30. id 50560 (id 50560) — 2; уже известные каналы: https://www.youtube.com/@chickenonfire77
+32. id 50560 (id 50560) — 2; уже известные каналы: https://www.youtube.com/@chickenonfire77
    новый канал https://www.youtube.com/@lucianchicken
      #1610 Allegiance — 100%  https://youtu.be/JpJDxc0uVMQ?si=pTu9TJxoHbvR6x1J
      #1697 CONVOLVER — 100%  https://www.youtube.com/watch?v=zGcs8EUahGI
 
-31. id 53498 (id 53498) — 2; уже известные каналы: https://www.youtube.com/@nexz-f3p
+33. id 53498 (id 53498) — 2; уже известные каналы: https://www.youtube.com/@nexz-f3p
    новый канал https://www.youtube.com/@itzznihilist
      #1093 Bloodbath — 100%  https://youtu.be/A5T9vN3CoUg
      #1795 Prismatic — 100%  https://youtu.be/pYAILBYRrj8?si=IKuAPs-86eCda_ZH
 
-32. id 54231 (id 54231) — 2; уже известные каналы: https://www.youtube.com/@qr2209
+34. id 54231 (id 54231) — 2; уже известные каналы: https://www.youtube.com/@qr2209
    новый канал https://www.youtube.com/@qr2gd
      #1510 MORPHINE — 100%  https://youtu.be/jA3SWi7Gupc
      #1716 Make it funky — 100%  https://youtu.be/eqkdaWM7mXI
 
-33. id 54659 (id 54659) — 2; уже известные каналы: https://www.youtube.com/@ebonator1
-   новый канал https://www.youtube.com/@uwemueller67gooner
-     #1752 Azurite — 100%  https://youtu.be/cOHTbuWKA-0?is=UzD5ba0oxIAjY8cN
-     #1763 Through The Decay — 100%  https://youtu.be/TsyFGKy5Od0?is=83MKCHyzSbjySZ90
-
-34. id 55803 (id 55803) — 2; уже известные каналы: https://www.youtube.com/@melkiy148
+35. id 55803 (id 55803) — 2; уже известные каналы: https://www.youtube.com/@melkiy148
    новый канал https://www.youtube.com/@peaceduke148
      #940 EXPLICIT — 100%  https://www.youtube.com/watch?v=0NQgwfCE_Z4
      #1128 aftermath — 100%  https://www.youtube.com/watch?v=YoKrkjzeskc
 
-35. id 57807 (id 57807) — 2; уже известные каналы: https://www.youtube.com/@maw_gd
+36. id 57807 (id 57807) — 2; уже известные каналы: https://www.youtube.com/@maw_gd
    новый канал https://www.youtube.com/@ayumigmd
      #397 Arctic Lights — 100%  https://youtu.be/8kWj8QBZa_Y
      #945 Tenth Circle — 100%  https://www.youtube.com/watch?v=E9Q8MB7c93w
 
-36. id 64991 (id 64991) — 2; уже известные каналы: https://www.youtube.com/@frax281
+37. id 64991 (id 64991) — 2; уже известные каналы: https://www.youtube.com/@frax281
    новый канал https://www.youtube.com/@evilvorten
      #493 Sonic Wave — 100%  https://youtu.be/i2uO4TM3XB4?is=lt7UDm5lFM2w-Vwf
      #540 Molten Core — 100%  https://youtu.be/lzghm5UCY1A?is=ySnYvo-lfrHVQsMU
 
-37. id 65493 (id 65493) — 2; уже известные каналы: https://www.youtube.com/@trainwaave
+38. id 65493 (id 65493) — 2; уже известные каналы: https://www.youtube.com/@trainwaave
    новый канал https://www.youtube.com/@trainwavegd
      #143 The Wonder of You — 100%  https://youtu.be/AE0i9CddUYc?si=giDyOK6BAyUy_HKJ
      #1697 CONVOLVER — 100%  https://youtu.be/uikanR1dPhM?si=lqJKeBCQrn-Jnji6
 
-38. id 9519 (id 9519) — 2; уже известные каналы: https://www.youtube.com/@evgeniythegod1
+39. id 9519 (id 9519) — 2; уже известные каналы: https://www.youtube.com/@evgeniythegod1
    новый канал https://www.youtube.com/@evgeniyhiradesu1
      #963 Sakupen Hell — 100%  https://youtu.be/HiPkxrJo8Rw?si=yL449tPLIeDbRr42
      #1334 NecropoliX — 100%  https://youtu.be/bCaD5dWEag8
 
-39. id 10443 (id 10443) — 1; уже известные каналы: https://www.youtube.com/@thafakecloud
+40. id 10443 (id 10443) — 1; уже известные каналы: https://www.youtube.com/@thafakecloud
    новый канал https://www.youtube.com/@firedestik
      #694 The Hell Zone — 100%  https://youtu.be/wzYLXTSTuWo?si=NIfuvgK6FPKEvkLr
 
-40. id 19024 (id 19024) — 1; уже известные каналы: https://www.youtube.com/@atomiccannonenjoyer, https://www.youtube.com/@azeroisdead
+41. id 19024 (id 19024) — 1; уже известные каналы: https://www.youtube.com/@atomiccannonenjoyer, https://www.youtube.com/@azeroisdead
    новый канал https://www.youtube.com/@kl4dzvrr2
      #1872 MY SONG — 100%  https://youtu.be/OGMJUNucKf8?si=IMm43mnJE0MSl2f8
 
-41. id 19146 (id 19146) — 1; уже известные каналы: https://www.youtube.com/@бладало
+42. id 19146 (id 19146) — 1; уже известные каналы: https://www.youtube.com/@бладало
    новый канал https://www.youtube.com/@zaxarcartooncat
      #603 Autumn — 100%  https://youtu.be/CI1BrlFqfZ8?si=kAqYPtZbXB1FfMUr
 
-42. id 19509 (id 19509) — 1; уже известные каналы: https://www.youtube.com/@whosthealbedo
+43. id 19509 (id 19509) — 1; уже известные каналы: https://www.youtube.com/@whosthealbedo
    новый канал https://www.youtube.com/@ssatke
      #1827 Acu — 100%  https://www.youtube.com/watch?v=dHtej9dShys
 
-43. id 20649 (id 20649) — 1; уже известные каналы: https://www.youtube.com/@spokkken
+44. id 20649 (id 20649) — 1; уже известные каналы: https://www.youtube.com/@spokkken
    новый канал https://www.youtube.com/@spoken04gd
      #35 Acheron — 94%  https://www.youtube.com/watch?v=0X1o-zuTEKs
 
-44. id 20984 (id 20984) — 1; уже известные каналы: https://www.youtube.com/@stusix203
+45. id 20984 (id 20984) — 1; уже известные каналы: https://www.youtube.com/@stusix203
    новый канал https://www.youtube.com/@stusix6
      #963 Sakupen Hell — 100%  https://youtu.be/p0qIzXHilJo?si=mBrmfZdErnVuuoSL
 
-45. id 21222 (id 21222) — 1; уже известные каналы: https://www.youtube.com/@redisgd435
+46. id 21222 (id 21222) — 1; уже известные каналы: https://www.youtube.com/@redisgd435
    новый канал https://www.youtube.com/@redyyy-w6i
      #542 Kuzureta — 100%  https://youtu.be/VGipw0n5e-s?si=-AgfaM85kdZfJ9sV
-
-46. id 21717 (id 21717) — 1; уже известные каналы: https://www.youtube.com/@olivieshkagd, https://www.youtube.com/@sin_xpiicy4747
-   новый канал https://www.youtube.com/@0l1v1eshka_bdzhilka
-     #1128 aftermath — 100%  https://youtu.be/UsqSIwb82oc
 
 47. id 22197 (id 22197) — 1; уже известные каналы: https://www.youtube.com/@блеймикк
    новый канал https://www.youtube.com/@blamikk
@@ -482,13 +487,13 @@
    новый канал https://www.youtube.com/@nonamegmd
      #592 Devotion — 100%  https://youtu.be/89cSiNzSayo?si=niNNCWBBok_H_8wY
 
-79. id 50940 (id 50940) — 1; уже известные каналы: https://www.youtube.com/@oreopapiii
-   новый канал https://www.youtube.com/@oreopapi0
-     #731 Black Blizzard — 100%  https://www.youtube.com/watch?v=buKPX3ZxGPs
-
-80. id 52055 (id 52055) — 1; уже известные каналы: https://www.youtube.com/@hverchik
+79. id 52055 (id 52055) — 1; уже известные каналы: https://www.youtube.com/@hverchik
    новый канал https://www.youtube.com/@hverchik-t5r
      #449 Wasureta — 100%  https://youtu.be/p8dvF8Uki3o?si=bAsmogT-RVA2_WO7
+
+80. id 53250 (id 53250) — 1; уже известные каналы: https://www.youtube.com/@limealkash
+   новый канал https://www.youtube.com/@limeeeme
+     #1641 The Lost Existence — 100%  https://youtu.be/M1BOUctn9Nc?si=aZsemJRZ915erD3y
 
 81. id 54566 (id 54566) — 1; уже известные каналы: https://www.youtube.com/@k1taz228
    новый канал https://www.youtube.com/@k1tazzz
@@ -546,14 +551,10 @@
    новый канал https://www.youtube.com/@vladqwinses-s4f
      #1676 Sweater Weather — 100%  https://youtu.be/7aVXKI3vv0c
 
-95. id 62722 (id 62722) — 1; уже известные каналы: https://www.youtube.com/@semiceptor
-   новый канал https://www.youtube.com/@yammster1
-     #792 kuiper belt  — 100%  https://www.youtube.com/watch?v=h0DoHH19X3E
-
-96. id 6317 (id 6317) — 1; уже известные каналы: https://www.youtube.com/@maxis9431
+95. id 6317 (id 6317) — 1; уже известные каналы: https://www.youtube.com/@maxis9431
    новый канал https://www.youtube.com/@max1sgd
      #307 Bloodlust — 100%  https://www.youtube.com/watch?v=VgJw_nfz9K8&t=7s
 
-97. id 65604 (id 65604) — 1; уже известные каналы: https://www.youtube.com/@makstopril99
+96. id 65604 (id 65604) — 1; уже известные каналы: https://www.youtube.com/@makstopril99
    новый канал https://www.youtube.com/@ni9htmax
      #1093 Bloodbath — 100%  https://youtu.be/N5P_owDrsRY?si=Jt9s638EVqzzVhd1
