@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:04:37.190Z",
+ "generated": "2026-12-23T01:23:18.838Z",
  "users": [
   {
    "place": 1,
@@ -120,21 +120,21 @@
   },
   {
    "place": 14,
+   "oldPlace": 15,
+   "id": "16551",
+   "name": "Rediio",
+   "country": "South-Korea",
+   "points": 5718.34,
+   "basePoints": 5322.34
+  },
+  {
+   "place": 15,
    "oldPlace": 14,
    "id": "26548",
    "name": "dovvin_",
    "country": "Poland",
    "points": 5582.67,
    "basePoints": 5582.67
-  },
-  {
-   "place": 15,
-   "oldPlace": 15,
-   "id": "16551",
-   "name": "Rediio",
-   "country": "South-Korea",
-   "points": 5322.34,
-   "basePoints": 5322.34
   },
   {
    "place": 16,
@@ -336,6 +336,15 @@
   },
   {
    "place": 38,
+   "oldPlace": 52,
+   "id": "14549",
+   "name": "Whizkid05",
+   "country": "United-Kingdom",
+   "points": 3430.11,
+   "basePoints": 2677.94
+  },
+  {
+   "place": 39,
    "oldPlace": 36,
    "id": "16529",
    "name": "Albert",
@@ -344,7 +353,7 @@
    "basePoints": 3320.99
   },
   {
-   "place": 39,
+   "place": 40,
    "oldPlace": 37,
    "id": "14431",
    "name": "Axinity",
@@ -353,7 +362,7 @@
    "basePoints": 3306.3
   },
   {
-   "place": 40,
+   "place": 41,
    "oldPlace": 38,
    "id": "14544",
    "name": "Hqmy",
@@ -362,7 +371,7 @@
    "basePoints": 3301.27
   },
   {
-   "place": 41,
+   "place": 42,
    "oldPlace": 39,
    "id": "14436",
    "name": "Laniakea",
@@ -371,7 +380,7 @@
    "basePoints": 3292.97
   },
   {
-   "place": 42,
+   "place": 43,
    "oldPlace": 44,
    "id": "14440",
    "name": "Kaza",
@@ -380,7 +389,7 @@
    "basePoints": 3067.44
   },
   {
-   "place": 43,
+   "place": 44,
    "oldPlace": 40,
    "id": "14447",
    "name": "Abdieldevil",
@@ -389,7 +398,7 @@
    "basePoints": 3210.47
   },
   {
-   "place": 44,
+   "place": 45,
    "oldPlace": 46,
    "id": "18046",
    "name": "ItzDexii",
@@ -398,7 +407,7 @@
    "basePoints": 2923
   },
   {
-   "place": 45,
+   "place": 46,
    "oldPlace": 48,
    "id": "14430",
    "name": "Cursed",
@@ -407,22 +416,13 @@
    "basePoints": 2901.83
   },
   {
-   "place": 46,
+   "place": 47,
    "oldPlace": 41,
    "id": "14445",
    "name": "Laysah",
    "country": "United-Kingdom",
    "points": 3159.83,
    "basePoints": 3159.83
-  },
-  {
-   "place": 47,
-   "oldPlace": 52,
-   "id": "14549",
-   "name": "Whizkid05",
-   "country": "United-Kingdom",
-   "points": 3090.11,
-   "basePoints": 2677.94
   },
   {
    "place": 48,
@@ -435,21 +435,21 @@
   },
   {
    "place": 49,
-   "oldPlace": 61,
-   "id": "17043",
-   "name": "whfyre",
-   "country": "Ukraine",
-   "points": 2927.55,
-   "basePoints": 2487.55
-  },
-  {
-   "place": 50,
    "oldPlace": 54,
    "id": "51306",
    "name": "karkito",
    "country": "South-Korea",
    "points": 2924.61,
    "basePoints": 2627.4
+  },
+  {
+   "place": 50,
+   "oldPlace": 47,
+   "id": "13671",
+   "name": "Jerpaa",
+   "country": "Finland",
+   "points": 2917.99,
+   "basePoints": 2917.99
   }
  ]
 }
