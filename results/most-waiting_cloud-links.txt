@@ -4,20 +4,21 @@
      #253 Cognition — 100%  [OK] https://drive.google.com/drive/folders/1dsgok1HjKFE3lQ2WFfc0wtcLIorAti-h?usp=sharing
      #286 Cobwebs — 100%  [OK] https://drive.google.com/drive/folders/1bo_7acGtSYSj5Y05lj6qXaQbG8TPT_7z?usp=sharing
 
-2. id 30307 (id 30307) — 1
+2. id 36061 (id 36061) — 2
+     #1763 Through The Decay — 100%  [401] https://drive.google.com/file/d/1OjDEqax6jjDIv9-WhQl6C-dXqnBdBr0v/view?usp=drivesdk
+     #1803 Yuka — 100%  [401] https://drive.google.com/file/d/1uHC52MBZBMjY1XQ25vLFs6MiKspM95Fp/view?usp=drivesdk
+
+3. id 30307 (id 30307) — 1
      #1870 Leyak — 100%  [OK] https://drive.google.com/file/d/1gtF_TiCafJhkMynDpRReZqz9JmbsT3tz/view?usp=drivesdk
 
-3. id 32422 (id 32422) — 1
+4. id 32422 (id 32422) — 1
      #1066 Idols — 100%  [OK] https://drive.google.com/file/d/1ETiuv-aJminNl8e3kyw88czl_DgymMRT/view?usp=sharing
 
-4. id 33419 (id 33419) — 1
+5. id 33419 (id 33419) — 1
      #1128 aftermath — 100%  [OK] https://drive.google.com/file/d/1Vuitj_sNUk1DiRd_D0rjqAvWYWjcquVG/view?usp=sharing
 
-5. id 33536 (id 33536) — 1
+6. id 33536 (id 33536) — 1
      #1742 niwa — 100%  [OK] https://drive.google.com/file/d/1PuyLLPACTAADT-kKoXAAe7U6ZTCWwqE-/view?usp=drivesdk
-
-6. id 36061 (id 36061) — 1
-     #1763 Through The Decay — 100%  [401] https://drive.google.com/file/d/1OjDEqax6jjDIv9-WhQl6C-dXqnBdBr0v/view?usp=drivesdk
 
 7. id 5452 (id 5452) — 1
      #727 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
@@ -31,11 +32,8 @@
 10. id 67417 (id 67417) — 1
      #1727 Cataclysm — 100%  [OK] https://drive.google.com/file/d/1D_kne6t-dgrBmn42YYJneYOCAbk7DAAF/view?usp=sharing
 
-11. id 67974 (id 67974) — 1
-     #1727 Cataclysm — 100%  [OK] https://drive.google.com/file/d/1Dvd1cghU9AEQm-r6dfqKCH5KOK2mHSzU/view?usp=drive_link
-
-12. id 68157 (id 68157) — 1
+11. id 68157 (id 68157) — 1
      #1827 Acu — 100%  [OK] https://drive.google.com/file/d/183o9sJa-fSkxLNtayvOwDjnw0iNlcbti/view?usp=drive_link
 
-13. id 69015 (id 69015) — 1
+12. id 69015 (id 69015) — 1
      #264 Cosmic Cyclone — 100%  [401] https://drive.google.com/file/d/1PzzTx4q4DWBI9z4lUt3_x4QFG45nq0SF/view?usp=drivesdk
