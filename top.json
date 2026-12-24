@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:59:34.969Z",
+ "generated": "2026-12-24T14:43:12.888Z",
  "users": [
   {
    "place": 1,
@@ -318,15 +318,6 @@
   },
   {
    "place": 36,
-   "oldPlace": 43,
-   "id": "14557",
-   "name": "CuatrocientosYT",
-   "country": "Spain",
-   "points": 3458.98,
-   "basePoints": 3138.98
-  },
-  {
-   "place": 37,
    "oldPlace": 35,
    "id": "51317",
    "name": "Cryostazz",
@@ -335,7 +326,7 @@
    "basePoints": 3440.25
   },
   {
-   "place": 38,
+   "place": 37,
    "oldPlace": 52,
    "id": "14549",
    "name": "Whizkid05",
@@ -344,7 +335,7 @@
    "basePoints": 2677.94
   },
   {
-   "place": 39,
+   "place": 38,
    "oldPlace": 36,
    "id": "16529",
    "name": "Albert",
@@ -353,7 +344,7 @@
    "basePoints": 3320.99
   },
   {
-   "place": 40,
+   "place": 39,
    "oldPlace": 37,
    "id": "14431",
    "name": "Axinity",
@@ -362,7 +353,7 @@
    "basePoints": 3306.3
   },
   {
-   "place": 41,
+   "place": 40,
    "oldPlace": 38,
    "id": "14544",
    "name": "Hqmy",
@@ -371,7 +362,7 @@
    "basePoints": 3301.27
   },
   {
-   "place": 42,
+   "place": 41,
    "oldPlace": 39,
    "id": "14436",
    "name": "Laniakea",
@@ -380,7 +371,7 @@
    "basePoints": 3292.97
   },
   {
-   "place": 43,
+   "place": 42,
    "oldPlace": 44,
    "id": "14440",
    "name": "Kaza",
@@ -389,7 +380,7 @@
    "basePoints": 3067.44
   },
   {
-   "place": 44,
+   "place": 43,
    "oldPlace": 40,
    "id": "14447",
    "name": "Abdieldevil",
@@ -398,7 +389,7 @@
    "basePoints": 3210.47
   },
   {
-   "place": 45,
+   "place": 44,
    "oldPlace": 46,
    "id": "18046",
    "name": "ItzDexii",
@@ -407,7 +398,7 @@
    "basePoints": 2923
   },
   {
-   "place": 46,
+   "place": 45,
    "oldPlace": 48,
    "id": "14430",
    "name": "Cursed",
@@ -416,13 +407,22 @@
    "basePoints": 2901.83
   },
   {
-   "place": 47,
+   "place": 46,
    "oldPlace": 41,
    "id": "14445",
    "name": "Laysah",
    "country": "United-Kingdom",
    "points": 3159.83,
    "basePoints": 3159.83
+  },
+  {
+   "place": 47,
+   "oldPlace": 43,
+   "id": "14557",
+   "name": "CuatrocientosYT",
+   "country": "Spain",
+   "points": 3138.98,
+   "basePoints": 3138.98
   },
   {
    "place": 48,
