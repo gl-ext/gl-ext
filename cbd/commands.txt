@@ -13,3 +13,33 @@
 Видео: GlobalList
 /fulladd paqoe, Silent clubstep, https://www.youtube.com/watch?v=GR4OMkS3SN8
 /try paqoe, Silent clubstep
+
+Видео: Pointercrate
+/fulladd Nexel, Dajski, https://www.youtube.com/watch?v=YQHU35XPJ34
+/try Nexel, Dajski
+
+Видео: Pointercrate
+/fulladd Raluca, Tartarus, https://www.youtube.com/watch?v=DjSs8xTCdCs
+/try Raluca, Tartarus
+
+Видео: Pointercrate
+/fulladd rchamber, Dajski, https://www.youtube.com/watch?v=jeNut6BsR-g
+/try rchamber, Dajski
+
+Видео: GlobalList
+/fulladd BrowarKedawar, Dajski, https://www.youtube.com/watch?v=xVud9hUilqc
+/try BrowarKedawar, Dajski
+
+/fulladd Citrus, The Hallucination,
+/try Citrus, The Hallucination
+
+Видео: Pointercrate
+/fulladd Dosos, Thinking Space II (Legacy), https://www.youtube.com/watch?v=tWlRJc7PYpc
+/try Dosos, Thinking Space II (Legacy)
+
+Видео: Pointercrate
+/fulladd Fallen1k, Acheron, https://www.youtube.com/watch?v=zH8mLzZQSfc
+/try Fallen1k, Acheron
+
+/fulladd CandyCloud22, UNKNOWN,
+/try CandyCloud22, UNKNOWN
