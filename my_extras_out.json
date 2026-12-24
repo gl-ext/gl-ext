@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:54:28.293Z",
+  "generated": "2026-12-24T06:59:34.969Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -62,9 +62,6 @@
     ],
     "3700": [
       [3096,34,"Defeated Circles",54,"",null,null,null,"my_extras",100.33,0]
-    ],
-    "3702": [
-      [3461,40,"Fiberglass",100,"",null,null,null,"my_extras",320,0]
     ],
     "3722": [
       [3410,70,"NervHell",100,"",null,null,null,"my_extras",120,0],
@@ -152,6 +149,9 @@
     "5883": [
       [2235,184,"Kenos",100,"",null,null,null,"my_extras",3.4,0]
     ],
+    "5917": [
+      [2843,109,"The Plunge",100,"",null,null,null,"my_extras",46,0]
+    ],
     "5963": [
       [1748,47,"Slaughterhouse",64,"",null,null,null,"my_extras",83.68,0]
     ],
@@ -222,9 +222,6 @@
     "6800": [
       [3061,89,"Sevvend Clubstep",89,"",null,null,null,"my_extras",29.07,0]
     ],
-    "6810": [
-      [1748,47,"Slaughterhouse",100,"",null,null,null,"my_extras",292,0]
-    ],
     "6839": [
       [2485,68,"Firework",88,"",75,null,null,"my_extras",59.5,49.45]
     ],
@@ -269,7 +266,6 @@
       [1750,53,"Deimos",60,"",null,null,null,"my_extras",69.95,0]
     ],
     "8224": [
-      [1740,162,"Oblivion",100,"",null,null,null,"my_extras",4.2,0],
       [2287,233,"Promethean",100,"",null,null,null,"my_extras",1.4,0],
       [1563,247,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
@@ -284,8 +280,7 @@
       [1732,69,"Sakupen Circles",100,"",81,null,null,"my_extras",128,46.55]
     ],
     "8848": [
-      [1748,47,"Slaughterhouse",90,"",null,null,null,"my_extras",129.98,0],
-      [2577,140,"Sonic Wave Infinity",100,"",null,null,null,"my_extras",15,0]
+      [1748,47,"Slaughterhouse",90,"",null,null,null,"my_extras",129.98,0]
     ],
     "8884": [
       [2222,160,"Verdant Landscape",100,"",null,null,null,"my_extras",4.6,0],
@@ -350,6 +345,9 @@
     ],
     "14137": [
       [1706,33,"Abyss of Darkness",77,"",null,null,null,"my_extras",132.39,0]
+    ],
+    "14183": [
+      [1754,144,"Tartarus",100,"",null,null,null,"my_extras",11,0]
     ],
     "14197": [
       [3429,10,"Antarctic Lights",81,"",null,null,null,"my_extras",235.71,0]
@@ -608,9 +606,6 @@
     ],
     "19796": [
       [3432,65,"Wild Roses",100,"",null,null,null,"my_extras",160,0]
-    ],
-    "19894": [
-      [3461,40,"Fiberglass",100,"",null,null,null,"my_extras",320,0]
     ],
     "19978": [
       [1733,148,"UNKNOWN",100,"",null,null,null,"my_extras",7,0]
