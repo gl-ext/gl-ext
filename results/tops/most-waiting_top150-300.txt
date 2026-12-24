@@ -123,95 +123,96 @@
      #253 Cognition — 100%  [OK] https://youtu.be/cfHLYE1GLmw
      #299 Jesse Pinkman — 100%  [OK] https://youtu.be/ZBG9LSOMucM
 
-19. id 48544 (id 48544) — 4
+19. id 25171 (id 25171) — 4
+     #237 Renevant — 100%  [OK] https://youtu.be/UXgUkRc5sHo
+     #248 Crimson Planet — 100%  [OK] https://youtu.be/5eGIBmj3YA0
+     #253 Cognition — 100%  [OK] https://youtu.be/2pLJUj9jaxQ
+     #286 Cobwebs — 100%  [OK] https://youtu.be/WKYvL7YYCn0
+
+20. id 48544 (id 48544) — 4
      #265 RUST — 100%  [OK] https://www.youtube.com/watch?v=I3AQHvCEnrU
      #293 Jupiter My Favourite — 100%  [OK] https://www.youtube.com/watch?v=VG-m1zLKOdM&t=34s
      #294 Omega Interface — 100%  [OK] https://www.youtube.com/watch?v=aKUPdDjqZwc&t=1s
      #299 Jesse Pinkman — 100%  [OK] https://www.youtube.com/watch?v=trceg42GQCM&t=25s
 
-20. id 56185 (id 56185) — 4
+21. id 56185 (id 56185) — 4
      #158 The Golden — 100%  [OK] https://www.youtube.com/watch?v=J983S9mvrUk
      #206 Axinie — 100%  [OK] https://www.youtube.com/watch?v=XxdzZKM-pbQ
      #237 Renevant — 100%  [OK] https://www.youtube.com/watch?v=f0D4D6luCOA
      #286 Cobwebs — 100%  [OK] https://www.youtube.com/watch?v=v0iVVkhGxMo
 
-21. id 6798 (id 6798) — 4
+22. id 6798 (id 6798) — 4
      #158 The Golden — 100%  [OK] https://youtu.be/3GhpVsGcfps
      #172 Shukketsu — 100%  [OK] https://youtu.be/-VFL_GKjpN0
      #240 Sky Shredder — 100%  [OK] https://www.youtube.com/watch?v=JYb1Pn6d2RU
      #262 ATOMIC CANNON Mk II — 100%  [OK] https://youtu.be/QwFAyfoGkpA
 
-22. id 69070 (id 69070) — 4
+23. id 69070 (id 69070) — 4
      #187 Aerial Gleam — 100%  [OK] https://youtu.be/VV42Bds_rkw?si=FWmpOuxzhL-Tr954
      #199 Hard Machine — 100%  [OK] https://youtu.be/hRcAuRhd7mo?si=ErMfZY6cQT90qDNL
      #242 Ringy Paracosm — 100%  [OK] https://youtu.be/tzPLU3RDFnU?si=BGMo_a26iyhp2Vj0
      #264 Cosmic Cyclone — 100%  [OK] https://youtu.be/o_-7-GEadmk?si=eBmFgvgH-TXIeOF4
 
-23. id 700 (id 700) — 4
+24. id 700 (id 700) — 4
      #158 The Golden — 100%  [OK] https://youtu.be/BmH9AQ0qnKo
      #189 Trueffet — 100%  [OK] https://youtu.be/xXv0nyPtpzI
      #231 Thinking Space — 100%  [OK] https://www.youtube.com/watch?v=1WcWYvDrjV0
      #299 Jesse Pinkman — 100%  [OK] https://youtu.be/aFEwrFaH1ew
 
-24. id 14052 (id 14052) — 3
+25. id 14052 (id 14052) — 3
      #231 Thinking Space — 100%  [OK] https://youtu.be/tYvssc96yjA?si=OvefA8JZjazXTeG_
      #265 RUST — 100%  [OK] https://youtu.be/yFlVvHAKQbo?si=BeKv0_t0Q63Y0SVg
      #298 BarbarosFinaleFinale — 100%  [OK] https://youtu.be/yhg-VbQFDHM?si=vpKozuLaRI58eN5e
 
-25. id 17785 (id 17785) — 3
+26. id 17785 (id 17785) — 3
      #233 Promethean — 100%  [OK] https://youtu.be/cwbuZjrYP4U?si=3cB7aOYqB_yKACEM
      #247 shimmer — 100%  [OK] https://youtu.be/66Sos8IPpcs?si=YicI1rVOcjaDzrHz
      #248 Crimson Planet — 100%  [OK] https://youtu.be/66Sos8IPpcs?si=YicI1rVOcjaDzrHz
 
-26. id 17926 (id 17926) — 3
+27. id 17926 (id 17926) — 3
      #247 shimmer — 100%  [OK] https://www.youtube.com/watch?v=eF83l9SYENA
      #253 Cognition — 100%  [OK] https://www.youtube.com/watch?v=M5BEmrd5wq0
      #286 Cobwebs — 100%  [OK] https://www.youtube.com/watch?v=KuFWS8BT_sI
 
-27. id 18058 (id 18058) — 3
+28. id 18058 (id 18058) — 3
      #162 Oblivion — 100%  [OK] https://www.youtube.com/watch?v=93p2LNtUw-Y
      #262 ATOMIC CANNON Mk II — 100%  [OK] https://www.youtube.com/watch?v=v_A03y4L-sk
      #299 Jesse Pinkman — 100%  [OK] https://youtu.be/ZWIOI7T5v4U
 
-28. id 19024 (id 19024) — 3
+29. id 19024 (id 19024) — 3
      #247 shimmer — 100%  [OK] https://youtu.be/7Pb3YAfGEbc?si=zTs6Owbitr7R5GAp
      #253 Cognition — 100%  [OK] https://youtu.be/rhAuzaplUMU?si=5hL-T5EdRPzmzyry
      #262 ATOMIC CANNON Mk II — 100%  [OK] https://youtu.be/cHDQuudd2FU?si=NEDHs5_H5h9oyWXg
 
-29. id 19875 (id 19875) — 3
+30. id 19875 (id 19875) — 3
      #151 Jigsaw — 100%  [OK] https://youtu.be/pActbeNQj8c?si=-FAwisKti6lre35e
      #202 NEUTRA — 100%  [OK] https://youtu.be/g95Ow1IFpYU?si=Fbnh92gIlkCQf999
      #251 ta1LSD0ll — 100%  [OK] https://youtu.be/_lCndEwcRaQ?si=2KShAtRchIZqDBmA
 
-30. id 20033 (id 20033) — 3
+31. id 20033 (id 20033) — 3
      #237 Renevant — 100%  [OK] https://www.youtube.com/watch?v=QM4GM5j5gCw
      #247 shimmer — 100%  [OK] https://www.youtube.com/watch?v=auk0o-ZQkj4
      #291 NYUTOPIA — 100%  [OK] https://www.youtube.com/watch?v=SjdgbeSOjNI
 
-31. id 21772 (id 21772) — 3
+32. id 21772 (id 21772) — 3
      #210 Zodiac — 100%  [OK] https://www.youtube.com/watch?v=oPhRT8eH2_g
      #237 Renevant — 100%  [OK] https://www.youtube.com/watch?v=jqCRznBvGA4
      #286 Cobwebs — 100%  [OK] https://www.youtube.com/watch?v=oDdTnL7gdsY
 
-32. id 22705 (id 22705) — 3
+33. id 22705 (id 22705) — 3
      #250 qoUEO — 100%  [OK] https://www.youtube.com/watch?v=gWjUzuWZDvE
      #253 Cognition — 100%  [OK] https://www.youtube.com/watch?v=mv0vsY_FGOE
      #286 Cobwebs — 100%  [OK] https://www.youtube.com/watch?v=WrUbeCQ_xh8
 
-33. id 23458 (id 23458) — 3
+34. id 23458 (id 23458) — 3
      #238 Trotil — 100%  [OK] https://youtu.be/pnSRA1tndho?si=_9xv5cJUB1C0Idxp&t=365
      #247 shimmer — 100%  [OK] https://youtu.be/gHwee2mqVpo?si=0f2F17lyj3BtBgZn
      #253 Cognition — 100%  [OK] https://youtu.be/pnSRA1tndho?si=9nfm7xqFp7goDVUK&t=291
 
-34. id 23812 (id 23812) — 3
+35. id 23812 (id 23812) — 3
      #248 Crimson Planet — 100%  [OK] https://youtu.be/ZpIIFcivIxM
      #253 Cognition — 100%  [OK] https://youtu.be/-x_TjA_LnsY
      #282 Shardscapes — 100%  [OK] https://youtu.be/FWBa55UKVgs
-
-35. id 25171 (id 25171) — 3
-     #237 Renevant — 100%  [OK] https://youtu.be/UXgUkRc5sHo
-     #248 Crimson Planet — 100%  [OK] https://youtu.be/5eGIBmj3YA0
-     #286 Cobwebs — 100%  [OK] https://youtu.be/WKYvL7YYCn0
 
 36. id 26762 (id 26762) — 3
      #158 The Golden — 100%  [OK] https://youtu.be/v0a1TJZH5cs
@@ -786,7 +787,7 @@
 
 173. id 8673 (id 8673) — 2
      #248 Crimson Planet — 100%  [OK] https://youtu.be/EC0JvZBB9sc?si=OhSTDkTwFlchQYMr
-     #253 Cognition — 100%  [OK] https://youtu.be/Zss1hxBPb9c?si=ghjLAvAwuBcr9l-0
+     #253 Cognition — 100%  [УДАЛЕНО] https://youtu.be/Zss1hxBPb9c?si=ghjLAvAwuBcr9l-0
 
 174. id 9812 (id 9812) — 2
      #158 The Golden — 100%  [OK] https://youtu.be/wXpX5vIStDI?si=XxB3aEjfuvVEt5CD
@@ -2043,212 +2044,218 @@
 591. id 65363 (id 65363) — 1
      #158 The Golden — 100%  [OK] https://youtu.be/pjhkHvVoo5Q
 
-592. id 65387 (id 65387) — 1
+592. id 65381 (id 65381) — 1
+     #282 Shardscapes — 100%  [OK] https://youtu.be/iuJBebIzHmM
+
+593. id 65387 (id 65387) — 1
      #210 Zodiac — 100%  [OK] https://youtu.be/REp8Qp6i-I4
 
-593. id 6542 (id 6542) — 1
+594. id 6542 (id 6542) — 1
      #162 Oblivion — 100%  [OK] https://youtu.be/7XiO79yIy4U
 
-594. id 65528 (id 65528) — 1
+595. id 65528 (id 65528) — 1
      #247 shimmer — 100%  [OK] https://youtu.be/ltxPf6whNu0?si=zPBYo1cn8kJlsvZa
 
-595. id 65550 (id 65550) — 1
+596. id 65550 (id 65550) — 1
      #257 SUPERHATEMEWORLD — 100%  [OK] https://www.youtube.com/watch?v=Sz6y2DzTpTA
 
-596. id 6556 (id 6556) — 1
+597. id 6556 (id 6556) — 1
      #158 The Golden — 100%  [OK] https://www.youtube.com/watch?v=EiFKmPkrHBY
 
-597. id 65563 (id 65563) — 1
+598. id 65563 (id 65563) — 1
      #162 Oblivion — 100%  [OK] https://youtu.be/7loUGz7ly2E
 
-598. id 65717 (id 65717) — 1
+599. id 65717 (id 65717) — 1
      #294 Omega Interface — 100%  [OK] https://www.youtube.com/watch?v=Oum7FRjv4A8
 
-599. id 66002 (id 66002) — 1
+600. id 66002 (id 66002) — 1
      #237 Renevant — 100%  [OK] https://youtu.be/KvcnwIu3j6c?si=wBz9bRzyEYjIj4Ll
 
-600. id 6614 (id 6614) — 1
+601. id 6614 (id 6614) — 1
      #286 Cobwebs — 100%  [OK] https://youtu.be/8dSfHe4e5HE?si=IGBar-yvGaHfMLTb
 
-601. id 6615 (id 6615) — 1
+602. id 6615 (id 6615) — 1
      #189 Trueffet — 100%  [OK] https://youtu.be/D1CAnJ0tUco?si=VX7e_ccsa9yOhEzH
 
-602. id 6619 (id 6619) — 1
+603. id 6619 (id 6619) — 1
      #247 shimmer — 100%  [OK] https://youtu.be/_iU9JQRDI5Y?si=cdip5U1TIvKhg1Qz
 
-603. id 6620 (id 6620) — 1
+604. id 6620 (id 6620) — 1
      #187 Aerial Gleam — 100%  [OK] https://youtu.be/3__kauHgpVU
 
-604. id 6634 (id 6634) — 1
+605. id 6634 (id 6634) — 1
      #170 Levigo — 100%  [OK] https://youtu.be/m_hE52uy9vs?si=k-MtHyeKAAZTP4bP
 
-605. id 66399 (id 66399) — 1
+606. id 66399 (id 66399) — 1
      #158 The Golden — 100%  [OK] https://www.youtube.com/watch?v=8MvnfjLlCOg
 
-606. id 66680 (id 66680) — 1
+607. id 66680 (id 66680) — 1
      #257 SUPERHATEMEWORLD — 100%  [OK] https://www.youtube.com/watch?v=jTPTvWCaujw
 
-607. id 66693 (id 66693) — 1
+608. id 66693 (id 66693) — 1
      #274 Coral Cave — 100%  [OK] https://youtu.be/Vav21MI1VGw?is=tZIWTc84GLkFfidA
 
-608. id 66859 (id 66859) — 1
+609. id 66859 (id 66859) — 1
      #158 The Golden — 100%  [OK] https://youtu.be/GV0U9y8V8Zw?si=Ur80laHJtR8pRQDe
 
-609. id 66900 (id 66900) — 1
+610. id 66900 (id 66900) — 1
      #299 Jesse Pinkman — 100%  [OK] https://youtu.be/E6hPqFrCi6A?si=VvTrmGZ_5pCpGprp
 
-610. id 66925 (id 66925) — 1
+611. id 66925 (id 66925) — 1
      #226 Galeforce — 100%  [OK] https://youtu.be/pCJTirXaNiU
 
-611. id 66974 (id 66974) — 1
+612. id 66974 (id 66974) — 1
      #162 Oblivion — 100%  [OK] https://www.youtube.com/watch?v=f2b4vTeamV4
 
-612. id 66992 (id 66992) — 1
+613. id 66992 (id 66992) — 1
      #158 The Golden — 100%  [OK] https://youtu.be/Q74MsqXNPaM?si=gFeRMpuAbqhPSmrC
 
-613. id 6704 (id 6704) — 1
+614. id 6704 (id 6704) — 1
      #232 Cold Sweat — 100%  [OK] https://www.youtube.com/watch?v=Z8lv5r_7Ixs
 
-614. id 6732 (id 6732) — 1
+615. id 6732 (id 6732) — 1
      #257 SUPERHATEMEWORLD — 100%  [OK] https://www.youtube.com/watch?v=5XQO95Knux8
 
-615. id 67377 (id 67377) — 1
+616. id 67377 (id 67377) — 1
      #265 RUST — 100%  [OK] https://www.youtube.com/watch?v=jlVy5GoLRAc
 
-616. id 6738 (id 6738) — 1
+617. id 6738 (id 6738) — 1
      #253 Cognition — 100%  [OK] https://youtu.be/wdB5MhbsXCA?si=nxpDZ4ILJ_jF-xIh
 
-617. id 67426 (id 67426) — 1
+618. id 67426 (id 67426) — 1
      #252 Gloxinia — 100%  [OK] https://youtu.be/xWy0g8AFMAw?is=ZqQ4a0BQ6a_fv4hH
 
-618. id 67559 (id 67559) — 1
+619. id 67559 (id 67559) — 1
      #210 Zodiac — 100%  [OK] https://www.youtube.com/watch?v=tR6dNG0D2c8
 
-619. id 67562 (id 67562) — 1
+620. id 67562 (id 67562) — 1
      #233 Promethean — 100%  [OK] https://www.youtube.com/watch?v=y9uceRTL0ro
 
-620. id 6758 (id 6758) — 1
+621. id 6758 (id 6758) — 1
      #189 Trueffet — 100%  [OK] https://youtu.be/hO-CYkV4kJY
 
-621. id 6761 (id 6761) — 1
+622. id 6761 (id 6761) — 1
      #162 Oblivion — 100%  [OK] https://youtu.be/YuuZfiWZurQ?si=_TP9dcMs95Q5zlxx
 
-622. id 6766 (id 6766) — 1
+623. id 6766 (id 6766) — 1
      #253 Cognition — 100%  [OK] https://youtu.be/A44Q9wL1rjc?t=157
 
-623. id 67707 (id 67707) — 1
+624. id 67707 (id 67707) — 1
      #214 Goober Rage Stage — 100%  [OK] https://www.youtube.com/watch?v=og1wtxUqHdw
 
-624. id 67732 (id 67732) — 1
+625. id 67732 (id 67732) — 1
      #204 Crackhead Circles — 100%  [OK] https://youtu.be/veI7DBZR_H4?si=aY2OPvigv49xERUG
 
-625. id 6779 (id 6779) — 1
+626. id 6779 (id 6779) — 1
      #282 Shardscapes — 100%  [OK] https://youtu.be/dC2a2LeZTpQ?si=_VLhFWc9wK3apFq9
 
-626. id 6788 (id 6788) — 1
+627. id 6788 (id 6788) — 1
      #189 Trueffet — 100%  [OK] https://youtu.be/2yqjsBW0QkY?si=cGfqIfBpgSii5uk8
 
-627. id 67906 (id 67906) — 1
+628. id 67906 (id 67906) — 1
      #232 Cold Sweat — 100%  [OK] https://youtu.be/8muMfgzXMBQ
 
-628. id 68031 (id 68031) — 1
+629. id 68031 (id 68031) — 1
      #158 The Golden — 100%  [OK] https://www.youtube.com/watch?v=3AAMrbcj35E
 
-629. id 68437 (id 68437) — 1
+630. id 68437 (id 68437) — 1
      #282 Shardscapes — 100%  [OK] https://youtu.be/-vyzXHza_AE
 
-630. id 68613 (id 68613) — 1
+631. id 68547 (id 68547) — 1
+     #187 Aerial Gleam — 100%  [OK] https://www.youtube.com/watch?v=AyRZKd2tdsc
+
+632. id 68613 (id 68613) — 1
      #232 Cold Sweat — 100%  [OK] https://www.youtube.com/watch?v=WMKDZ95jBKg
 
-631. id 6865 (id 6865) — 1
+633. id 6865 (id 6865) — 1
      #251 ta1LSD0ll — 100%  [OK] https://www.youtube.com/watch?v=0qyWrc0Whsg
 
-632. id 68853 (id 68853) — 1
+634. id 68853 (id 68853) — 1
      #290 Cycles X — 100%  [OK] https://youtu.be/zZxfNNdGzVA?si=9MpCJXx4BY8rmF18
 
-633. id 6890 (id 6890) — 1
+635. id 6890 (id 6890) — 1
      #210 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
 
-634. id 6892 (id 6892) — 1
+636. id 6892 (id 6892) — 1
      #265 RUST — 100%  [OK] https://youtu.be/FkALSQnbtfA?si=Uz0LOvfafsY2Q4Dp
 
-635. id 68957 (id 68957) — 1
+637. id 68957 (id 68957) — 1
      #248 Crimson Planet — 100%  [OK] https://youtu.be/31I2vNNt3sE
 
-636. id 69015 (id 69015) — 1
+638. id 69015 (id 69015) — 1
      #264 Cosmic Cyclone — 100%  [401] https://drive.google.com/file/d/1PzzTx4q4DWBI9z4lUt3_x4QFG45nq0SF/view?usp=drivesdk
 
-637. id 69029 (id 69029) — 1
+639. id 69029 (id 69029) — 1
      #282 Shardscapes — 100%  [OK] https://www.youtube.com/watch?v=Q95a3LWxLIk
 
-638. id 6942 (id 6942) — 1
+640. id 6942 (id 6942) — 1
      #248 Crimson Planet — 100%  [OK] https://youtu.be/fPX4RkC-OPY?si=PWqqqtvgduYEdpFa
 
-639. id 6953 (id 6953) — 1
+641. id 6953 (id 6953) — 1
      #282 Shardscapes — 100%  [OK] https://www.youtube.com/watch?v=ZxyHTUGNC6w
 
-640. id 6962 (id 6962) — 1
+642. id 6962 (id 6962) — 1
      #189 Trueffet — 100%  [OK] https://youtu.be/CAKxJCWf9qY?si=ggTyiH5Ir71-nK7R
 
-641. id 7043 (id 7043) — 1
+643. id 7043 (id 7043) — 1
      #189 Trueffet — 100%  [OK] https://youtu.be/FVOY9c6Lrcs?si=l69KE972tC4PMDbV
 
-642. id 7121 (id 7121) — 1
+644. id 7121 (id 7121) — 1
      #262 ATOMIC CANNON Mk II — 100%  [OK] https://youtu.be/yq8FslUYd0E
 
-643. id 7130 (id 7130) — 1
+645. id 7130 (id 7130) — 1
      #182 Fall In Line — 100%  [OK] https://www.youtube.com/watch?v=gv_dj39-0fo
 
-644. id 7138 (id 7138) — 1
+646. id 7138 (id 7138) — 1
      #184 Kenos — 100%  [OK] https://youtu.be/qNrU0GAL2U8
 
-645. id 7235 (id 7235) — 1
+647. id 7235 (id 7235) — 1
      #257 SUPERHATEMEWORLD — 100%  [OK] https://youtu.be/NeYJbBvgask?si=NOrbruOiE020H2JX
 
-646. id 7535 (id 7535) — 1
+648. id 7535 (id 7535) — 1
      #299 Jesse Pinkman — 100%  [OK] https://www.youtube.com/watch?v=xFroQGYV5ZI
 
-647. id 7560 (id 7560) — 1
+649. id 7560 (id 7560) — 1
      #206 Axinie — 100%  [OK] https://youtu.be/Ntg4cr_nFGo?si=IfXns1xQkdXDjH24
 
-648. id 7572 (id 7572) — 1
+650. id 7572 (id 7572) — 1
      #204 Crackhead Circles — 100%  [OK] https://youtu.be/T73vhCh115M
 
-649. id 7624 (id 7624) — 1
+651. id 7624 (id 7624) — 1
      #229 Ascent — 100%  [OK] https://youtu.be/gmEl8rEbQ7g
 
-650. id 7666 (id 7666) — 1
+652. id 7666 (id 7666) — 1
      #238 Trotil — 100%  [OK] https://www.youtube.com/watch?v=JebphBeoi8o
 
-651. id 7891 (id 7891) — 1
+653. id 7891 (id 7891) — 1
      #280 Twilight — 100%  [OK] https://youtu.be/qgFT5uAvL9Q?si=KB-sr4lReW5muIyp
 
-652. id 8065 (id 8065) — 1
+654. id 8065 (id 8065) — 1
      #257 SUPERHATEMEWORLD — 100%  [OK] https://www.youtube.com/watch?v=4xNnFNblEh0
 
-653. id 8165 (id 8165) — 1
+655. id 8165 (id 8165) — 1
      #238 Trotil — 100%  [OK] https://www.youtube.com/watch?v=pRm0uJkR96c
 
-654. id 8408 (id 8408) — 1
+656. id 8408 (id 8408) — 1
      #240 Sky Shredder — 100%  [OK] https://www.youtube.com/watch?v=X93jkh4wMSg&t=5s
 
-655. id 936 (id 936) — 1
+657. id 936 (id 936) — 1
      #238 Trotil — 100%  [OK] https://youtu.be/UCo6skJXdSs?si=sap2v0owRYchC2WH
 
-656. id 951 (id 951) — 1
+658. id 951 (id 951) — 1
      #158 The Golden — 100%  [OK] https://youtu.be/U3bOxwf5xlo?si=EvcjDtu7YNJrlUy-
 
-657. id 9590 (id 9590) — 1
+659. id 9590 (id 9590) — 1
      #203 Judgement Knights — 100%  [OK] https://youtu.be/IA28MzWrEX4?si=Ec7JKyISyRshMYg_
 
-658. id 9751 (id 9751) — 1
+660. id 9751 (id 9751) — 1
      #282 Shardscapes — 100%  [OK] https://youtu.be/8NyJcTh2zPY?si=uCNwIWPmhFsQ25Za
 
-659. id 9789 (id 9789) — 1
+661. id 9789 (id 9789) — 1
      #158 The Golden — 100%  [OK] https://youtu.be/FG0RimQvOSs?si=UoyybI8mf8sTZLb0
 
-660. id 9804 (id 9804) — 1
+662. id 9804 (id 9804) — 1
      #237 Renevant — 100%  [OK] https://youtu.be/sKKUVrrCEh0
 
-661. id 9944 (id 9944) — 1
+663. id 9944 (id 9944) — 1
      #210 Zodiac — 100%  [OK] https://youtu.be/PaBjGXykufs?si=BuW5D3CN74XtxgqI
