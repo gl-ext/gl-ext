@@ -4,13 +4,15 @@
     "3164": {"nick": "Skyluhh72", "country_code": null, "gdr_id": "pc73746", "records": [["Slaughterhouse", 81, ""], ["UNKNOWN", 100, ""], ["Crackhead Circles", 100, ""]]},
     "3165": {"nick": "Bloff", "country_code": "CA", "gdr_id": "pc72802", "records": [["The Wonder of You", 100, ""], ["The Golden", 100, ""], ["Heavenly Sakupen", 100, ""]]},
     "3166": {"nick": "knioZtY", "country_code": "RU", "gdr_id": "47651", "records": [["Slaughterhouse", 100, ""]]},
-    "3167": {"nick": "zKnotty_", "country_code": "AU", "gdr_id": "pc72315", "records": [["Solar Flare", 100, ""], ["The Golden", 100, ""]]},
-    "3168": {"nick": "ZephyrZX", "country_code": "FR", "gdr_id": "17386", "records": [["TrakineS", 100, ""], ["UNKNOWN", 100, ""], ["Renevant", 100, ""]]},
-    "3169": {"nick": "샤인", "country_code": "KR", "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
-    "3170": {"nick": "DreamzyGMD", "country_code": null, "gdr_id": "pc73258", "records": [["Sakupen Circles", 100, ""]]},
-    "3171": {"nick": "Sinitiainen", "country_code": null, "gdr_id": "pc73819", "records": [["Tartarus", 100, ""], ["The Golden", 100, ""]]},
-    "3172": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
-    "3173": {"nick": "Evs5", "country_code": "US", "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]},
-    "3174": {"nick": ".Violet", "country_code": "US", "gdr_id": "pc62105", "records": [["Oblivion", 100, ""], ["Renevant", 100, ""], ["Cognition", 100, ""], ["RUST", 100, ""]]}
+    "3167": {"nick": "Remklix", "country_code": "US", "gdr_id": "pc68460", "records": [["LIMBO", 100, ""], ["Sonic Wave Infinity", 100, ""]]},
+    "3168": {"nick": "zKnotty_", "country_code": "AU", "gdr_id": "pc72315", "records": [["Solar Flare", 100, ""], ["The Golden", 100, ""]]},
+    "3169": {"nick": "ZephyrZX", "country_code": "FR", "gdr_id": "17386", "records": [["TrakineS", 100, ""], ["UNKNOWN", 100, ""], ["Renevant", 100, ""]]},
+    "3170": {"nick": "샤인", "country_code": "KR", "gdr_id": "pc72826", "records": [["Climax", 100, ""], ["Verdant Landscape", 100, ""]]},
+    "3171": {"nick": "DreamzyGMD", "country_code": null, "gdr_id": "pc73258", "records": [["Sakupen Circles", 100, ""]]},
+    "3172": {"nick": "Sinitiainen", "country_code": null, "gdr_id": "pc73819", "records": [["Tartarus", 100, ""], ["The Golden", 100, ""]]},
+    "3173": {"nick": "Artemiy69⁩", "country_code": null, "gdr_id": "pc73599", "records": [["poocubed", 100, ""]]},
+    "3174": {"nick": "Evs5", "country_code": "US", "gdr_id": "20139", "records": [["UNKNOWN", 100, ""], ["Heavenly Sakupen", 100, ""]]},
+    "3175": {"nick": ".Violet", "country_code": "US", "gdr_id": "pc62105", "records": [["Oblivion", 100, ""], ["Renevant", 100, ""], ["Cognition", 100, ""], ["RUST", 100, ""]]},
+    "3176": {"nick": "Z_Franklin", "country_code": null, "gdr_id": "pc64226", "records": [["Make Paul Dance", 100, ""], ["Cobwebs", 100, ""]]}
   }
 }
