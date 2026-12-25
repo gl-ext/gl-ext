@@ -15,23 +15,24 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd Nexel, Dajski, https://www.youtube.com/watch?v=YQHU35XPJ34
-/try Nexel, Dajski
-
-Видео: Pointercrate
 /fulladd Raluca, Tartarus, https://www.youtube.com/watch?v=DjSs8xTCdCs
 /try Raluca, Tartarus
 
 Видео: Pointercrate
-/fulladd rchamber, Dajski, https://www.youtube.com/watch?v=jeNut6BsR-g
-/try rchamber, Dajski
+/fulladd TrueInverse, The Plunge, https://www.youtube.com/watch?v=k5U-oK8yraU
+/try TrueInverse, The Plunge
 
-Видео: GlobalList
-/fulladd BrowarKedawar, Dajski, https://www.youtube.com/watch?v=xVud9hUilqc
-/try BrowarKedawar, Dajski
+Видео: Pointercrate
+/fulladd Cclixgd, Tartarus, https://www.youtube.com/watch?v=sFVO8QXlh8A
+/try Cclixgd, Tartarus
 
-/fulladd Citrus, The Hallucination,
-/try Citrus, The Hallucination
+Видео: Pointercrate
+/fulladd lameben, Sonic Wave Infinity, https://www.youtube.com/watch?v=Sl-SwIpXFi0
+/try lameben, Sonic Wave Infinity
+
+Видео: Pointercrate
+/fulladd kas ia, Critical Heat, https://www.youtube.com/watch?v=eFK0rCoveIY
+/try kas ia, Critical Heat
 
 Видео: Pointercrate
 /fulladd Dosos, Thinking Space II (Legacy), https://www.youtube.com/watch?v=tWlRJc7PYpc
@@ -40,6 +41,3 @@
 Видео: Pointercrate
 /fulladd Fallen1k, Acheron, https://www.youtube.com/watch?v=zH8mLzZQSfc
 /try Fallen1k, Acheron
-
-/fulladd CandyCloud22, UNKNOWN,
-/try CandyCloud22, UNKNOWN
