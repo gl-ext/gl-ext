@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:03:08.248Z",
+  "generated": "2026-12-25T23:58:47.055Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -288,7 +288,7 @@
       [2458,205,"Crackhead Circles",100,"",null,null,null,"my_extras",2.6,0]
     ],
     "8973": [
-      [3226,4,"Thinking Space II",82,"",65,null,null,"my_extras",330,220]
+      [3226,4,"Thinking Space II",86,"",65,null,null,"my_extras",355.88,220]
     ],
     "9590": [
       [2707,204,"Judgement Knights",100,"",null,null,null,"my_extras",2.6,0]
@@ -435,9 +435,6 @@
     "15477": [
       [1690,300,"Jesse Pinkman",100,"",null,null,null,"my_extras",0.97,0]
     ],
-    "15566": [
-      [3368,19,"Ashley Wave Trials",100,"",null,null,null,"my_extras",420,0]
-    ],
     "15590": [
       [1690,300,"Jesse Pinkman",100,"",null,null,null,"my_extras",0.97,0]
     ],
@@ -555,8 +552,7 @@
       [3275,24,"Subsuming Vortex",80,"",null,null,null,"my_extras",138.35,0]
     ],
     "18275": [
-      [1724,41,"Kyouki",61,"",null,null,null,"my_extras",97.96,0],
-      [3422,91,"Kintetsu",100,"",null,null,null,"my_extras",64,0]
+      [1724,41,"Kyouki",61,"",null,null,null,"my_extras",97.96,0]
     ],
     "18311": [
       [1706,33,"Abyss of Darkness",77,"",null,null,null,"my_extras",132.39,0],
@@ -821,10 +817,10 @@
     ],
     "33187": [
       [2050,78,"poocubed",100,"",null,null,null,"my_extras",77,0],
+      [3061,90,"Sevvend Clubstep",100,"",null,null,null,"my_extras",65,0],
       [2264,95,"Edge of Destiny",100,"",null,null,null,"my_extras",60,0],
       [1754,145,"Tartarus",100,"",null,null,null,"my_extras",10,0],
-      [1591,190,"Trueffet",100,"",null,null,null,"my_extras",3.4,0],
-      [1563,248,"shimmer",100,"",null,null,null,"my_extras",1,0]
+      [1591,190,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "33261": [
       [2843,110,"The Plunge",100,"",68,null,null,"my_extras",45,13.78],
@@ -876,8 +872,7 @@
     ],
     "35575": [
       [2050,78,"poocubed",50,"",null,null,null,"my_extras",19.64,0],
-      [3061,90,"Sevvend Clubstep",72,"",null,null,null,"my_extras",22.05,0],
-      [2692,146,"Waterfall",100,"",null,null,null,"my_extras",9,0]
+      [3061,90,"Sevvend Clubstep",72,"",null,null,null,"my_extras",22.05,0]
     ],
     "35950": [
       [2513,83,"MINUSdry",100,"",null,null,null,"my_extras",72,0],
@@ -940,7 +935,7 @@
       [2304,288,"Amalgam",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "51306": [
-      [2660,8,"Tidal Wave",84,"",null,null,null,"my_extras",297.21,0]
+      [2660,8,"Tidal Wave",84,"",81,null,null,"my_extras",297.21,284.65]
     ],
     "53440": [
       [3402,52,"BEING HOME",100,"",null,null,null,"my_extras",264,0]
