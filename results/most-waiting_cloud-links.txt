@@ -18,7 +18,7 @@
      #1744 niwa — 100%  [OK] https://drive.google.com/file/d/1PuyLLPACTAADT-kKoXAAe7U6ZTCWwqE-/view?usp=drivesdk
 
 6. id 5452 (id 5452) — 1
-     #728 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
+     #729 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
 
 7. id 66825 (id 66825) — 1
      #1872 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
@@ -34,3 +34,6 @@
 
 11. id 69015 (id 69015) — 1
      #265 Cosmic Cyclone — 100%  [401] https://drive.google.com/file/d/1PzzTx4q4DWBI9z4lUt3_x4QFG45nq0SF/view?usp=drivesdk
+
+12. id 7147 (id 7147) — 1
+     #114 The Yangire — 97%  [OK] https://drive.google.com/file/d/1V-LrK3npK3K903KcfwgQ7Gr4_y6BwxKR/view?usp=drive_link
