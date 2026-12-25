@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T00:31:41.501Z",
+  "generated": "2026-12-25T06:52:39.793Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -183,9 +183,6 @@
     "6384": [
       [2202,281,"Twilight",100,"",null,null,null,"my_extras",0.98,0],
       [2018,283,"Shardscapes",100,"",null,null,null,"my_extras",0.98,0]
-    ],
-    "6386": [
-      [2493,180,"The Paroxysm of Rage",100,"",null,null,null,"my_extras",3.8,0]
     ],
     "6455": [
       [2656,35,"Acheron",95,"",null,null,null,"my_extras",162.92,0]
@@ -446,11 +443,20 @@
     "15791": [
       [2809,28,"Anathema",83,"",null,null,null,"my_extras",144.22,0]
     ],
+    "16001": [
+      [2236,159,"The Golden",100,"",null,null,null,"my_extras",4.6,0]
+    ],
     "16500": [
       [2684,11,"Nullscapes",82,"",78,null,null,"my_extras",240.7,229.1]
     ],
     "16551": [
       [3389,21,"KILLSTEALER",100,"",null,null,null,"my_extras",396,0]
+    ],
+    "16556": [
+      [2689,148,"Checked Steam",100,"",null,null,null,"my_extras",7,0],
+      [1733,149,"UNKNOWN",100,"",null,null,null,"my_extras",6,0],
+      [2458,205,"Crackhead Circles",100,"",null,null,null,"my_extras",2.6,0],
+      [1578,232,"Thinking Space",100,"",null,null,null,"my_extras",1.4,0]
     ],
     "16574": [
       [3199,6,"Flamewall",47,"",null,null,null,"my_extras",214.29,0]
@@ -554,9 +560,6 @@
     "18311": [
       [1706,33,"Abyss of Darkness",77,"",null,null,null,"my_extras",132.39,0],
       [1748,47,"Slaughterhouse",79,"",null,null,null,"my_extras",110.39,0]
-    ],
-    "18454": [
-      [3368,19,"Ashley Wave Trials",100,"",null,null,null,"my_extras",420,0]
     ],
     "18649": [
       [3226,4,"Thinking Space II",77,"",null,null,null,"my_extras",297.65,0],

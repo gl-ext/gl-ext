@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:31:41.501Z",
+ "generated": "2026-12-25T06:52:39.793Z",
  "users": [
   {
    "place": 1,
@@ -7,8 +7,8 @@
    "id": "16498",
    "name": "Zoink",
    "country": "United-States",
-   "points": 20740.73,
-   "basePoints": 20740.73
+   "points": 21140.73,
+   "basePoints": 21140.73
   },
   {
    "place": 2,
@@ -31,20 +31,20 @@
   {
    "place": 4,
    "oldPlace": 4,
+   "id": "18454",
+   "name": "zLevii",
+   "country": "New-Zealand",
+   "points": 9389.3,
+   "basePoints": 9389.3
+  },
+  {
+   "place": 5,
+   "oldPlace": 5,
    "id": "13501",
    "name": "Trick",
    "country": "United-States",
    "points": 9174.82,
    "basePoints": 9174.82
-  },
-  {
-   "place": 5,
-   "oldPlace": 5,
-   "id": "18454",
-   "name": "zLevii",
-   "country": "New-Zealand",
-   "points": 8853.3,
-   "basePoints": 8433.3
   },
   {
    "place": 6,
@@ -57,7 +57,7 @@
   },
   {
    "place": 7,
-   "oldPlace": 8,
+   "oldPlace": 9,
    "id": "13506",
    "name": "SerVax",
    "country": "Ukraine",
@@ -84,12 +84,12 @@
   },
   {
    "place": 10,
-   "oldPlace": 9,
+   "oldPlace": 8,
    "id": "13661",
    "name": "kloone",
    "country": "Finland",
-   "points": 6211.65,
-   "basePoints": 6211.65
+   "points": 6403.65,
+   "basePoints": 6403.65
   },
   {
    "place": 11,
