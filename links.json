@@ -60050,7 +60050,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@%D0%91%D0%BB%D0%B5%D0%B9%D0%B4%D0%91%D0%BB%D0%B5%D0%B9%D0%B4%D0%91%D0%BB%D0%B5%D0%B9%D0%B4"
+        "https://www.youtube.com/@%D0%91%D0%BB%D0%B5%D0%B9%D0%B4%D0%91%D0%BB%D0%B5%D0%B9%D0%B4%D0%91%D0%BB%D0%B5%D0%B9%D0%B4",
+        "https://www.youtube.com/@qql_qql_qql"
       ]
     }
   },
@@ -81271,7 +81272,8 @@
     "channels": {
       "youtube": [
         "https://www.youtube.com/@Sawa_WQ",
-        "https://www.youtube.com/@SawaWQTS"
+        "https://www.youtube.com/@SawaWQTS",
+        "https://www.youtube.com/@Rumi_PHM"
       ]
     }
   },
@@ -93698,7 +93700,8 @@
     "channels": {
       "youtube": [
         "https://www.youtube.com/@sin_xpiicy4747",
-        "https://www.youtube.com/@olivieshkaGD"
+        "https://www.youtube.com/@olivieshkaGD",
+        "https://www.youtube.com/@0l1v1eshka_bdzhilka"
       ]
     }
   },
@@ -118986,7 +118989,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@BAX0D_GDSLEER"
+        "https://www.youtube.com/@BAX0D_GDSLEER",
+        "https://www.youtube.com/@BAX0D_GMD"
       ]
     }
   },
@@ -164268,7 +164272,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@NeXz-f3p"
+        "https://www.youtube.com/@NeXz-f3p",
+        "https://www.youtube.com/@ItzzNihilist"
       ]
     }
   },
@@ -170553,6 +170558,9 @@
     "channels": {
       "youtube": [
         "https://www.youtube.com/@pron1kyo"
+      ],
+      "tiktok": [
+        "https://www.tiktok.com/@pron1kyo"
       ]
     }
   },
@@ -244910,20 +244918,6 @@
       ]
     }
   },
-  "pc41724": {
-    "_name": "[FNTN] Knicide",
-    "other_lists": {
-      "pointercrate": [
-        41724
-      ],
-      "wml": []
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@Knicide"
-      ]
-    }
-  },
   "pc41725": {
     "_name": "BraydonSlayz",
     "other_lists": {
@@ -304646,7 +304640,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@sk1mint"
+        "https://www.youtube.com/@sk1mint",
+        "https://www.youtube.com/@m1ntgmd"
       ]
     }
   },
@@ -380796,7 +380791,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@TrainWaave"
+        "https://www.youtube.com/@TrainWaave",
+        "https://www.youtube.com/@TrainWaveGD"
       ]
     }
   },
@@ -391708,6 +391704,96 @@
     "other_lists": {
       "pointercrate": [
         74048
+      ],
+      "wml": []
+    }
+  },
+  "36213": {
+    "_name": "Divine Eugene",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    }
+  },
+  "38472": {
+    "_name": "IdustShine",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@IdustShine"
+      ]
+    }
+  },
+  "60535": {
+    "_name": "polilop906",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@marrkizzz67"
+      ]
+    }
+  },
+  "65901": {
+    "_name": "Altezza",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@altezzo099"
+      ]
+    }
+  },
+  "66322": {
+    "_name": "theramboy",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@ramboooi"
+      ]
+    }
+  },
+  "66371": {
+    "_name": "dirty",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Dirty123"
+      ]
+    }
+  },
+  "69286": {
+    "_name": "Knicide",
+    "other_lists": {
+      "pointercrate": [
+        41724
+      ],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Knicide"
+      ]
+    }
+  },
+  "pc74049": {
+    "_name": "Skytsuki",
+    "other_lists": {
+      "pointercrate": [
+        74049
       ],
       "wml": []
     }
