@@ -15,17 +15,5 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd LOL123, andromeda 70%, https://www.youtube.com/watch?v=qS7LMQ0u0ic
-/try LOL123, andromeda 70%
-
-Видео: Pointercrate
-/fulladd Milos, Trickshot, https://www.youtube.com/watch?v=2ysJlmwUxH0
-/try Milos, Trickshot
-
-Видео: Pointercrate
-/fulladd pallas, Aerial Gleam, https://www.youtube.com/watch?v=9vAEN5ERHdI
-/try pallas, Aerial Gleam
-
-Видео: Pointercrate
-/fulladd RedMurder, Delta, https://www.youtube.com/watch?v=1Zo3uXrHRnE
-/try RedMurder, Delta
+/fulladd Jtarin, Delta, https://www.youtube.com/watch?v=k9RDHU1aiOU
+/try Jtarin, Delta
