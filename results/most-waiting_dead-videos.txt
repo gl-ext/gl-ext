@@ -1,10 +1,10 @@
 Рекорды 'waiting' с удалённым или недоступным видео
 
 1. id 58627 (id 58627) — 4
-     #399 Arctic Lights — 100%  [ПРИВАТНОЕ] https://youtu.be/jiHgsg3y8e8?si=WZvXno7bhLZ46KvY
-     #495 Sonic Wave — 100%  [ПРИВАТНОЕ] https://youtu.be/03Dq87YfVE0?si=MGs4ALLu1i82WAGy
-     #807 Dolos — 100%  [ПРИВАТНОЕ] https://youtu.be/2hMR-N0_mcE?si=jZ-OTs9fuoEHLAfD
-     #965 Sakupen Hell — 100%  [ПРИВАТНОЕ] https://youtu.be/WKUczwlYd28?si=B0isyjHzZqHm-xGd
+     #401 Arctic Lights — 100%  [ПРИВАТНОЕ] https://youtu.be/jiHgsg3y8e8?si=WZvXno7bhLZ46KvY
+     #497 Sonic Wave — 100%  [ПРИВАТНОЕ] https://youtu.be/03Dq87YfVE0?si=MGs4ALLu1i82WAGy
+     #809 Dolos — 100%  [ПРИВАТНОЕ] https://youtu.be/2hMR-N0_mcE?si=jZ-OTs9fuoEHLAfD
+     #967 Sakupen Hell — 100%  [ПРИВАТНОЕ] https://youtu.be/WKUczwlYd28?si=B0isyjHzZqHm-xGd
 
 2. id 65802 (id 65802) — 3
      #145 Tartarus — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6XMqiGS8GoY
@@ -47,10 +47,10 @@
      #149 UNKNOWN — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=oIPH0CJqHj4
 
 14. id 48661 (id 48661) — 1
-     #258 SUPERHATEMEWORLD — 100%  [404] https://medal.tv/games/geometry-dash/clips/nQ9fOAGnNvljUD9h1?invite=cr-MSwySTksNjA4NzIzNzQ1
+     #259 SUPERHATEMEWORLD — 100%  [404] https://medal.tv/games/geometry-dash/clips/nQ9fOAGnNvljUD9h1?invite=cr-MSwySTksNjA4NzIzNzQ1
 
 15. id 51772 (id 51772) — 1
-     #1081 Down Bass — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=PJ8qu5mQBTs
+     #1082 Down Bass — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=PJ8qu5mQBTs
 
 16. id 5452 (id 5452) — 1
      #729 Void Wave — 100%  [401] https://drive.google.com/file/d/1YIvlvQ5G2INjQFKqm016UC_14L3mtnzm/view?usp=drive_link
@@ -59,28 +59,28 @@
      #70 Sakupen Circles — 68%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=gof_38BVwOs
 
 18. id 56315 (id 56315) — 1
-     #1829 Acu — 100%  [404] https://medal.tv/games/geometry-dash/clips/o3S7YL4IRp7Ts4rsJ?invite=cr-MSxVZjgsMTA2OTMwMzcx
+     #1831 Acu — 100%  [404] https://medal.tv/games/geometry-dash/clips/o3S7YL4IRp7Ts4rsJ?invite=cr-MSxVZjgsMTA2OTMwMzcx
 
 19. id 57914 (id 57914) — 1
      #145 Tartarus — 100%  [ПРИВАТНОЕ] https://youtu.be/J-4Dc4BkEK8
 
 20. id 58451 (id 58451) — 1
-     #1754 Azurite — 100%  [404] https://medal.tv/clips/o1XHfOKHZ5sFcPJYi
+     #1756 Azurite — 100%  [404] https://medal.tv/clips/o1XHfOKHZ5sFcPJYi
 
 21. id 59237 (id 59237) — 1
      #188 Aerial Gleam — 100%  [УДАЛЕНО] https://youtu.be/OwqSOvFFP6w?si=k3noGeJ_37VvzYqz
 
 22. id 59329 (id 59329) — 1
-     #1829 Acu — 100%  [ПРИВАТНОЕ] https://youtu.be/-eMeIGcSqGw?is=do_IDTKaYHJ4-TfL
+     #1831 Acu — 100%  [ПРИВАТНОЕ] https://youtu.be/-eMeIGcSqGw?is=do_IDTKaYHJ4-TfL
 
 23. id 62826 (id 62826) — 1
-     #1729 Cataclysm — 100%  [ПРИВАТНОЕ] https://youtu.be/t_tLoQbAfxk?si=7i746MKm2IFVazSX
+     #1731 Cataclysm — 100%  [ПРИВАТНОЕ] https://youtu.be/t_tLoQbAfxk?si=7i746MKm2IFVazSX
 
 24. id 63219 (id 63219) — 1
      #114 The Yangire — 100%  [УДАЛЕНО] https://youtu.be/7Q8HbEOiha8?si=KZJjfdaCqIBzYnzA
 
 25. id 63422 (id 63422) — 1
-     #1829 Acu — 100%  [УДАЛЕНО] https://www.youtube.com/@Beetrootdash
+     #1831 Acu — 100%  [УДАЛЕНО] https://www.youtube.com/@Beetrootdash
 
 26. id 63433 (id 63433) — 1
      #159 The Golden — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=hWFYOpoiF6I&t=34s
@@ -89,52 +89,52 @@
      #70 Sakupen Circles — 100%  [УДАЛЕНО] https://youtu.be/HIjxjpJDISs?si=8kRwyKOZR93YUzZZ
 
 28. id 63958 (id 63958) — 1
-     #1729 Cataclysm — 100%  [УДАЛЕНО] https://youtu.be/WSy5BIZ45AI?si=NTT-SfKiYKrtpgMO
+     #1731 Cataclysm — 100%  [УДАЛЕНО] https://youtu.be/WSy5BIZ45AI?si=NTT-SfKiYKrtpgMO
 
 29. id 64284 (id 64284) — 1
-     #1829 Acu — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=zx-dZfzvHtE
+     #1831 Acu — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=zx-dZfzvHtE
 
 30. id 64603 (id 64603) — 1
-     #1729 Cataclysm — 100%  [404] https://medal.tv/games/geometry-dash/clips/o5UjEc2nf4E4axFjE?invite=cr-MSx1QTMsMzA1ODA5Mzg5
+     #1731 Cataclysm — 100%  [404] https://medal.tv/games/geometry-dash/clips/o5UjEc2nf4E4axFjE?invite=cr-MSx1QTMsMzA1ODA5Mzg5
 
 31. id 66492 (id 66492) — 1
-     #1729 Cataclysm — 100%  [404] https://medal.tv/games/geometry-dash/clips/nUvQXeGEggEz8Fl6Q
+     #1731 Cataclysm — 100%  [404] https://medal.tv/games/geometry-dash/clips/nUvQXeGEggEz8Fl6Q
 
 32. id 66821 (id 66821) — 1
-     #1829 Acu — 100%  [404] https://medal.tv/games/geometry-dash/clips/nZvd7G8gdShPaCKcO?invite=cr-MSxnYnQsMjU1MzgwNDg2
+     #1831 Acu — 100%  [404] https://medal.tv/games/geometry-dash/clips/nZvd7G8gdShPaCKcO?invite=cr-MSxnYnQsMjU1MzgwNDg2
 
 33. id 66825 (id 66825) — 1
-     #1872 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
+     #1874 Leyak — 100%  [401] https://drive.google.com/file/d/172bN6-VApg6X02GMv-c9-yRilDAFM2Xy/view?usp=sharing
 
 34. id 67272 (id 67272) — 1
-     #700 GREFG — 100%  [ПРИВАТНОЕ] https://youtu.be/8_bk-MW8Rpw
+     #702 GREFG — 100%  [ПРИВАТНОЕ] https://youtu.be/8_bk-MW8Rpw
 
 35. id 67434 (id 67434) — 1
-     #1188 Cat Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=KZk6sI-p9zM
+     #1190 Cat Planet — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=KZk6sI-p9zM
 
 36. id 67605 (id 67605) — 1
-     #1300 VIRTUE — 100%  [ПРИВАТНОЕ] https://youtu.be/DooMICNEpqw
+     #1302 VIRTUE — 100%  [ПРИВАТНОЕ] https://youtu.be/DooMICNEpqw
 
 37. id 67815 (id 67815) — 1
-     #1678 Sweater Weather — 100%  [404] https://medal.tv/games/geometry-dash/clips/o497VeKAn9ueaFW7y?invite=cr-MSw5MDQsNDY1MDQxMTIx
+     #1680 Sweater Weather — 100%  [404] https://medal.tv/games/geometry-dash/clips/o497VeKAn9ueaFW7y?invite=cr-MSw5MDQsNDY1MDQxMTIx
 
 38. id 68626 (id 68626) — 1
-     #486 Yatagarasu — 100%  [УДАЛЕНО] https://youtu.be/NC3TFb4KFPw?si=_Lf4xqvbuO496bAn
+     #488 Yatagarasu — 100%  [УДАЛЕНО] https://youtu.be/NC3TFb4KFPw?si=_Lf4xqvbuO496bAn
 
 39. id 6890 (id 6890) — 1
      #211 Zodiac — 100%  [ПРИВАТНОЕ] https://youtu.be/3tWi5jtB99M
 
 40. id 69015 (id 69015) — 1
-     #265 Cosmic Cyclone — 100%  [401] https://drive.google.com/file/d/1PzzTx4q4DWBI9z4lUt3_x4QFG45nq0SF/view?usp=drivesdk
+     #267 Cosmic Cyclone — 100%  [401] https://drive.google.com/file/d/1PzzTx4q4DWBI9z4lUt3_x4QFG45nq0SF/view?usp=drivesdk
 
 41. id 69026 (id 69026) — 1
-     #1729 Cataclysm — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=f8F5y8Hdodc
+     #1731 Cataclysm — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=f8F5y8Hdodc
 
 42. id 69050 (id 69050) — 1
      #47 Slaughterhouse — 100%  [УДАЛЕНО] https://youtu.be/myHhgXWX6iw
 
 43. id 69089 (id 69089) — 1
-     #1872 Leyak — 100%  [УДАЛЕНО] https://youtu.be/d6K7nLsgKBI
+     #1874 Leyak — 100%  [УДАЛЕНО] https://youtu.be/d6K7nLsgKBI
 
 44. id 8673 (id 8673) — 1
      #254 Cognition — 100%  [УДАЛЕНО] https://youtu.be/Zss1hxBPb9c?si=ghjLAvAwuBcr9l-0
