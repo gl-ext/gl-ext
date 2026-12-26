@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:25:29.688Z",
+ "generated": "2026-12-26T16:57:16.934Z",
  "users": [
   {
    "place": 1,
@@ -228,15 +228,6 @@
   },
   {
    "place": 26,
-   "oldPlace": 44,
-   "id": "11811",
-   "name": "XaLVaL",
-   "country": "Russia",
-   "points": 4023.72,
-   "basePoints": 3143.72
-  },
-  {
-   "place": 27,
    "oldPlace": 26,
    "id": "13503",
    "name": "Taiago",
@@ -245,7 +236,7 @@
    "basePoints": 3994.91
   },
   {
-   "place": 28,
+   "place": 27,
    "oldPlace": 27,
    "id": "18719",
    "name": "ChopBlox",
@@ -254,7 +245,7 @@
    "basePoints": 3900.42
   },
   {
-   "place": 29,
+   "place": 28,
    "oldPlace": 28,
    "id": "13505",
    "name": "loliklee",
@@ -263,7 +254,7 @@
    "basePoints": 3883.61
   },
   {
-   "place": 30,
+   "place": 29,
    "oldPlace": 29,
    "id": "16578",
    "name": "Mizukii",
@@ -272,7 +263,7 @@
    "basePoints": 3858.16
   },
   {
-   "place": 31,
+   "place": 30,
    "oldPlace": 30,
    "id": "6103",
    "name": "Slaughter",
@@ -281,7 +272,7 @@
    "basePoints": 3769.45
   },
   {
-   "place": 32,
+   "place": 31,
    "oldPlace": 31,
    "id": "5577",
    "name": "Serpentical",
@@ -290,7 +281,7 @@
    "basePoints": 3705.41
   },
   {
-   "place": 33,
+   "place": 32,
    "oldPlace": 32,
    "id": "14431",
    "name": "Axinity",
@@ -299,7 +290,7 @@
    "basePoints": 3636.87
   },
   {
-   "place": 34,
+   "place": 33,
    "oldPlace": 33,
    "id": "51306",
    "name": "karkito",
@@ -308,7 +299,7 @@
    "basePoints": 3555.25
   },
   {
-   "place": 35,
+   "place": 34,
    "oldPlace": 34,
    "id": "14485",
    "name": "PoCle",
@@ -317,7 +308,7 @@
    "basePoints": 3498.2
   },
   {
-   "place": 36,
+   "place": 35,
    "oldPlace": 35,
    "id": "14473",
    "name": "LAMINGTON",
@@ -326,7 +317,7 @@
    "basePoints": 3478.81
   },
   {
-   "place": 37,
+   "place": 36,
    "oldPlace": 36,
    "id": "4825",
    "name": "Tunax",
@@ -335,7 +326,7 @@
    "basePoints": 3454.55
   },
   {
-   "place": 38,
+   "place": 37,
    "oldPlace": 41,
    "id": "14440",
    "name": "Kaza",
@@ -344,7 +335,7 @@
    "basePoints": 3258.44
   },
   {
-   "place": 39,
+   "place": 38,
    "oldPlace": 37,
    "id": "14466",
    "name": "ProudGiraffe311",
@@ -353,7 +344,7 @@
    "basePoints": 3421.12
   },
   {
-   "place": 40,
+   "place": 39,
    "oldPlace": 38,
    "id": "14557",
    "name": "CuatrocientosYT",
@@ -362,8 +353,8 @@
    "basePoints": 3411.29
   },
   {
-   "place": 41,
-   "oldPlace": 54,
+   "place": 40,
+   "oldPlace": 52,
    "id": "14549",
    "name": "Whizkid05",
    "country": "United-Kingdom",
@@ -371,7 +362,7 @@
    "basePoints": 2612.3
   },
   {
-   "place": 42,
+   "place": 41,
    "oldPlace": 39,
    "id": "16529",
    "name": "Albert",
@@ -380,7 +371,7 @@
    "basePoints": 3292.15
   },
   {
-   "place": 43,
+   "place": 42,
    "oldPlace": 40,
    "id": "14544",
    "name": "Hqmy",
@@ -389,7 +380,7 @@
    "basePoints": 3272.5
   },
   {
-   "place": 44,
+   "place": 43,
    "oldPlace": 42,
    "id": "14436",
    "name": "Laniakea",
@@ -398,7 +389,7 @@
    "basePoints": 3254.02
   },
   {
-   "place": 45,
+   "place": 44,
    "oldPlace": 43,
    "id": "14447",
    "name": "Abdieldevil",
@@ -407,17 +398,8 @@
    "basePoints": 3172.65
   },
   {
-   "place": 46,
+   "place": 45,
    "oldPlace": 47,
-   "id": "18046",
-   "name": "ItzDexii",
-   "country": "Ukraine",
-   "points": 3165.16,
-   "basePoints": 2914
-  },
-  {
-   "place": 47,
-   "oldPlace": 49,
    "id": "14430",
    "name": "Cursed",
    "country": "United-Kingdom",
@@ -425,8 +407,8 @@
    "basePoints": 2868.38
   },
   {
-   "place": 48,
-   "oldPlace": 45,
+   "place": 46,
+   "oldPlace": 44,
    "id": "14445",
    "name": "Laysah",
    "country": "United-Kingdom",
@@ -434,8 +416,8 @@
    "basePoints": 3116.98
   },
   {
-   "place": 49,
-   "oldPlace": 46,
+   "place": 47,
+   "oldPlace": 45,
    "id": "14192",
    "name": "donley",
    "country": "Canada",
@@ -443,13 +425,31 @@
    "basePoints": 2947.14
   },
   {
-   "place": 50,
-   "oldPlace": 48,
+   "place": 48,
+   "oldPlace": 46,
    "id": "13671",
    "name": "Jerpaa",
    "country": "Finland",
    "points": 2885.97,
    "basePoints": 2885.97
+  },
+  {
+   "place": 49,
+   "oldPlace": 48,
+   "id": "15864",
+   "name": "MeQ8cNv43s6A",
+   "country": "Japan",
+   "points": 2836.59,
+   "basePoints": 2836.59
+  },
+  {
+   "place": 50,
+   "oldPlace": 53,
+   "id": "45796",
+   "name": "Komet01",
+   "country": "Poland",
+   "points": 2765.04,
+   "basePoints": 2585.8
   }
  ]
 }
