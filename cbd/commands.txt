@@ -15,5 +15,13 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd Jtarin, Delta, https://www.youtube.com/watch?v=k9RDHU1aiOU
-/try Jtarin, Delta
+/fulladd Icey, Slaughterhouse, https://www.youtube.com/watch?v=PAHMrP8oyfI
+/try Icey, Slaughterhouse
+
+Видео: Pointercrate
+/fulladd JV409, Slaughterhouse, https://www.youtube.com/watch?v=JFX5-LCv3Do
+/try JV409, Slaughterhouse
+
+Видео: Pointercrate
+/fulladd Enfur, Levigo, https://www.youtube.com/watch?v=4fpkV7Qs3Xs
+/try Enfur, Levigo
