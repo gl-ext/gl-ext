@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T20:38:56.607Z",
+  "generated": "2026-12-27T00:05:09.120Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -337,13 +337,11 @@
       [1748,47,"Slaughterhouse",100,"",null,null,null,"my_extras",292,0]
     ],
     "13833": [
-      [2088,62,"Eyes in the Water",100,"",null,null,null,"my_extras",184,0],
       [2050,78,"poocubed",100,"",null,null,null,"my_extras",77,0]
     ],
     "14052": [
       [1578,233,"Thinking Space",100,"",null,null,null,"my_extras",1.4,0],
-      [2006,269,"RUST",100,"",null,null,null,"my_extras",0.98,0],
-      [1551,304,"BarbarosFinaleFinale",100,"",null,null,null,"my_extras",0.96,0]
+      [2006,269,"RUST",100,"",null,null,null,"my_extras",0.98,0]
     ],
     "14137": [
       [1706,33,"Abyss of Darkness",77,"",null,null,null,"my_extras",132.39,0]
@@ -413,12 +411,21 @@
     "14643": [
       [2688,72,"KOSETSU",83,"",null,null,null,"my_extras",42.33,0]
     ],
+    "14652": [
+      [2240,303,"Kappa",100,"",null,null,null,"my_extras",0.96,0]
+    ],
     "14715": [
       [2873,26,"andromeda",72,"",null,null,null,"my_extras",132.83,0],
       [2656,35,"Acheron",98,"",null,null,null,"my_extras",168.23,0]
     ],
+    "14750": [
+      [2240,303,"Kappa",100,"",null,null,null,"my_extras",0.96,0]
+    ],
     "14935": [
       [1589,173,"Shukketsu",100,"",null,null,null,"my_extras",3.8,0]
+    ],
+    "14943": [
+      [1551,304,"BarbarosFinaleFinale",100,"",null,null,null,"my_extras",0.96,0]
     ],
     "14976": [
       [1690,305,"Jesse Pinkman",100,"",null,null,null,"my_extras",0.96,0]
@@ -453,6 +460,9 @@
       [1733,149,"UNKNOWN",100,"",null,null,null,"my_extras",6,0],
       [2458,205,"Crackhead Circles",100,"",null,null,null,"my_extras",2.6,0],
       [1578,233,"Thinking Space",100,"",null,null,null,"my_extras",1.4,0]
+    ],
+    "16557": [
+      [2240,303,"Kappa",100,"",null,null,null,"my_extras",0.96,0]
     ],
     "16559": [
       [2701,43,"Based After Based",100,"",null,null,null,"my_extras",308,0]
@@ -508,7 +518,7 @@
     ],
     "17465": [
       [2656,35,"Acheron",83,"",58,null,null,"my_extras",141.67,97.4],
-      [1748,47,"Slaughterhouse",75,"",null,null,null,"my_extras",103.27,0]
+      [1748,47,"Slaughterhouse",83,"",null,null,null,"my_extras",117.51,0]
     ],
     "17620": [
       [2657,38,"Tunnel of Despair",92,"",81,null,null,"my_extras",148.06,123]
@@ -545,9 +555,6 @@
       [1733,149,"UNKNOWN",100,"",95,null,null,"my_extras",6,2.84],
       [2236,159,"The Golden",100,"",null,null,null,"my_extras",4.6,0],
       [1563,249,"shimmer",100,"",null,null,null,"my_extras",1,0]
-    ],
-    "18046": [
-      [2660,8,"Tidal Wave",73,"",null,null,null,"my_extras",251.16,0]
     ],
     "18245": [
       [3275,24,"Subsuming Vortex",80,"",null,null,null,"my_extras",138.35,0]
@@ -642,7 +649,7 @@
       [2050,78,"poocubed",88,"",null,null,null,"my_extras",34.27,0]
     ],
     "21129": [
-      [1750,53,"Deimos",77,"",66,null,null,"my_extras",95.26,78.88]
+      [1750,53,"Deimos",79,"",66,null,null,"my_extras",98.23,78.88]
     ],
     "21275": [
       [2050,78,"poocubed",83,"",null,null,null,"my_extras",32.34,0]
@@ -720,6 +727,7 @@
     ],
     "24861": [
       [1732,70,"Sakupen Circles",100,"",null,null,null,"my_extras",120,0],
+      [2050,78,"poocubed",55,"",null,null,null,"my_extras",21.56,0],
       [3286,191,"IMPERIAL",100,"",null,null,null,"my_extras",3,0],
       [1707,261,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
     ],
@@ -844,7 +852,6 @@
       [1591,190,"Trueffet",100,"",null,null,null,"my_extras",3.4,0]
     ],
     "34984": [
-      [2700,147,"BPATA MPAKA",100,"",null,null,null,"my_extras",8,0],
       [1707,261,"SUPERHATEMEWORLD",100,"",null,null,null,"my_extras",0.99,0]
     ],
     "35285": [
@@ -862,6 +869,9 @@
     "35575": [
       [2050,78,"poocubed",50,"",null,null,null,"my_extras",19.64,0],
       [3061,90,"Sevvend Clubstep",72,"",null,null,null,"my_extras",22.05,0]
+    ],
+    "35799": [
+      [3430,54,"ace",100,"",null,null,null,"my_extras",248,0]
     ],
     "35950": [
       [2513,83,"MINUSdry",100,"",null,null,null,"my_extras",72,0],
@@ -937,7 +947,7 @@
       [1563,249,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
     "56024": [
-      [2570,129,"Sinister Silence",91,"",null,null,null,"my_extras",11.87,0]
+      [2570,129,"Sinister Silence",100,"",null,null,null,"my_extras",26,0]
     ],
     "56287": [
       [2660,8,"Tidal Wave",87,"",null,null,null,"my_extras",309.77,0]
