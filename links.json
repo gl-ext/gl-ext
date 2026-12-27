@@ -150701,7 +150701,9 @@
   "43858": {
     "_name": "ZachPST",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73969
+      ],
       "wml": []
     },
     "channels": {
@@ -380751,7 +380753,9 @@
   "65493": {
     "_name": "TrainWave",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73968
+      ],
       "wml": []
     },
     "channels": {
@@ -390285,6 +390289,11 @@
         73959
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@rthomp05"
+      ]
     }
   },
   "pc73960": {
@@ -390515,24 +390524,6 @@
       "youtube": [
         "https://www.youtube.com/@Rush12616"
       ]
-    }
-  },
-  "pc73968": {
-    "_name": "TrainWave",
-    "other_lists": {
-      "pointercrate": [
-        73968
-      ],
-      "wml": []
-    }
-  },
-  "pc73969": {
-    "_name": "zakugmd",
-    "other_lists": {
-      "pointercrate": [
-        73969
-      ],
-      "wml": []
     }
   },
   "pc73970": {
@@ -392305,6 +392296,94 @@
       "youtube": [
         "https://www.youtube.com/@Reivolt143"
       ]
+    }
+  },
+  "31321": {
+    "_name": "Voidd",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Voidd249"
+      ]
+    }
+  },
+  "61003": {
+    "_name": "Wettex",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Wettex1101",
+        "https://www.youtube.com/@WettEXTRAOfficial"
+      ]
+    }
+  },
+  "pc74074": {
+    "_name": "Eggsploit",
+    "other_lists": {
+      "pointercrate": [
+        74074
+      ],
+      "wml": []
+    }
+  },
+  "pc74075": {
+    "_name": "Toffitek",
+    "other_lists": {
+      "pointercrate": [
+        74075
+      ],
+      "wml": []
+    }
+  },
+  "pc74077": {
+    "_name": "mytroix",
+    "other_lists": {
+      "pointercrate": [
+        74077
+      ],
+      "wml": []
+    }
+  },
+  "pc74078": {
+    "_name": "lilalex12",
+    "other_lists": {
+      "pointercrate": [
+        74078
+      ],
+      "wml": []
+    }
+  },
+  "pc74079": {
+    "_name": "kissgd",
+    "other_lists": {
+      "pointercrate": [
+        74079
+      ],
+      "wml": []
+    }
+  },
+  "pc74080": {
+    "_name": "Skingphi",
+    "other_lists": {
+      "pointercrate": [
+        74080
+      ],
+      "wml": []
+    }
+  },
+  "pc74081": {
+    "_name": "KingRandomized",
+    "other_lists": {
+      "pointercrate": [
+        74081
+      ],
+      "wml": []
     }
   }
 }
