@@ -15,29 +15,33 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd Wooshify, Climax, https://www.youtube.com/watch?v=A4_WCpWvtms
-/try Wooshify, Climax
+/fulladd stoepit123, KOCMOC, https://www.youtube.com/watch?v=Qnk6_QxG4so
+/try stoepit123, KOCMOC
 
 Видео: Pointercrate
-/fulladd King, Sevvend Clubstep, https://www.youtube.com/watch?v=xDkmPzlKNt0
-/try King, Sevvend Clubstep
+/fulladd AvainPortti, MINUSdry, https://www.youtube.com/watch?v=r6SjxY1FL1A
+/try AvainPortti, MINUSdry
 
 Видео: Pointercrate
-/fulladd TheJaco9, LIMBO, https://www.youtube.com/watch?v=liurmNdPINs
-/try TheJaco9, LIMBO
+/fulladd Spiderwavee, Tartarus, https://www.youtube.com/watch?v=A1pXLbKfrzM
+/try Spiderwavee, Tartarus
 
 Видео: Pointercrate
-/fulladd Schlomp, Slaughterhouse, https://www.youtube.com/watch?v=DUZggOJb80Y
-/try Schlomp, Slaughterhouse
+/fulladd Kafpu, Critical Heat, https://www.youtube.com/watch?v=BrVC3WScCzk
+/try Kafpu, Critical Heat
 
 Видео: Pointercrate
-/fulladd bugubag, Saul Goodman, https://www.youtube.com/watch?v=hCRjYZbKN8M
-/try bugubag, Saul Goodman
+/fulladd Epic, Tartarus, https://www.youtube.com/watch?v=k451IJUjjZI
+/try Epic, Tartarus
 
 Видео: Pointercrate
-/fulladd ninshu18, The Golden, https://www.youtube.com/watch?v=L7MAs04dYEg
-/try ninshu18, The Golden
+/fulladd SebHerVil, Edge of Destiny, https://www.youtube.com/watch?v=ayw7tnW8Xdo
+/try SebHerVil, Edge of Destiny
 
 Видео: Pointercrate
-/fulladd Poros, Trickshot, https://www.youtube.com/watch?v=9js0_vnOoQA
-/try Poros, Trickshot
+/fulladd Zunexi, Delta, https://www.youtube.com/watch?v=Uj6_fS-0OAA
+/try Zunexi, Delta
+
+Видео: GlobalList
+/fulladd Nondari, Slaughterhouse 63%, https://www.youtube.com/watch?v=QqGHnFq9BdQ
+/try Nondari, Slaughterhouse 63%
