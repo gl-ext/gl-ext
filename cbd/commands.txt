@@ -15,33 +15,53 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd stoepit123, KOCMOC, https://www.youtube.com/watch?v=Qnk6_QxG4so
-/try stoepit123, KOCMOC
+/fulladd funfire34, Eyes in the Water, https://www.youtube.com/watch?v=nFdAHr62AwA
+/try funfire34, Eyes in the Water
 
 Видео: Pointercrate
-/fulladd AvainPortti, MINUSdry, https://www.youtube.com/watch?v=r6SjxY1FL1A
-/try AvainPortti, MINUSdry
+/fulladd ChromeGD, Snowbound, https://www.youtube.com/watch?v=76kzhjk5Mp8
+/try ChromeGD, Snowbound
 
 Видео: Pointercrate
-/fulladd Spiderwavee, Tartarus, https://www.youtube.com/watch?v=A1pXLbKfrzM
-/try Spiderwavee, Tartarus
+/fulladd Magmeta, Maniacal Chains, https://www.youtube.com/watch?v=c_miyd5OU5c
+/try Magmeta, Maniacal Chains
 
 Видео: Pointercrate
-/fulladd Kafpu, Critical Heat, https://www.youtube.com/watch?v=BrVC3WScCzk
-/try Kafpu, Critical Heat
+/fulladd Magmeta, The Golden, https://www.youtube.com/watch?v=SvPyEkezQkU
+/try Magmeta, The Golden
 
 Видео: Pointercrate
-/fulladd Epic, Tartarus, https://www.youtube.com/watch?v=k451IJUjjZI
-/try Epic, Tartarus
+/fulladd Maciejeczka, Gaggatrondra, https://www.youtube.com/watch?v=gj2t7Qbf4yg
+/try Maciejeczka, Gaggatrondra
 
 Видео: Pointercrate
-/fulladd SebHerVil, Edge of Destiny, https://www.youtube.com/watch?v=ayw7tnW8Xdo
-/try SebHerVil, Edge of Destiny
+/fulladd rubiks, Shukketsu, https://www.youtube.com/watch?v=_eBRo6Zb2Is
+/try rubiks, Shukketsu
 
 Видео: Pointercrate
-/fulladd Zunexi, Delta, https://www.youtube.com/watch?v=Uj6_fS-0OAA
-/try Zunexi, Delta
+/fulladd Doubley123, Tartarus, https://www.youtube.com/watch?v=OgXE5b5XQ18
+/try Doubley123, Tartarus
 
-Видео: GlobalList
-/fulladd Nondari, Slaughterhouse 63%, https://www.youtube.com/watch?v=QqGHnFq9BdQ
-/try Nondari, Slaughterhouse 63%
+Видео: Pointercrate
+/fulladd Explono, The Golden, https://www.youtube.com/watch?v=hVKPgFR74SA
+/try Explono, The Golden
+
+Видео: Pointercrate
+/fulladd Willysilly, Critical Heat, https://www.youtube.com/watch?v=GYh2oVQM-J0
+/try Willysilly, Critical Heat
+
+Видео: Pointercrate
+/fulladd purrzzival, Shukketsu, https://www.youtube.com/watch?v=1Y6cx_utOAc
+/try purrzzival, Shukketsu
+
+Видео: Pointercrate
+/fulladd SunlightsWorld, Slaughterhouse, https://www.youtube.com/watch?v=8RByleGWZ7Y
+/try SunlightsWorld, Slaughterhouse
+
+Видео: Pointercrate
+/fulladd Vikzz, Climax, https://www.youtube.com/watch?v=6Ju0U8f5qtw
+/try Vikzz, Climax
+
+Видео: Pointercrate
+/fulladd MasterBub, Oblivion, https://www.youtube.com/watch?v=Xa1dLwPM3UY
+/try MasterBub, Oblivion
