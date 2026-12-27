@@ -314,3 +314,9 @@
 
 103. id 69361 (id 69361) — 1
      #45 Subterminal Point — 88%  [OK] https://youtu.be/b1XOJWFOz2E?si=ez1eQfQcIKpXvSwE
+
+104. id 69463 (id 69463) — 1
+     #145 Tartarus — 100%  [OK] https://youtu.be/SXKPaG-zz20?si=R-WD0qpQ90AafdqL
+
+105. id 69464 (id 69464) — 1
+     #1 GRIEF — 100%  [OK] https://youtu.be/mo3OjhYIork?si=P93g6QjFTnt7NzBr
