@@ -324,7 +324,7 @@ def is_cloud_link(url):
 
 def fetch_username(uid):
     try:
-        resp = http_get(USER_ENDPOINT, {"user_id": uid})
+        resp = http_get(USER_ENDPOINT, {"id": uid})
         d = resp.get("data") or {}
         if isinstance(d.get("user"), dict):
             d = d["user"]
