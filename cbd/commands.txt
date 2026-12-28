@@ -10,110 +10,45 @@
 /fulladd Seturan, Silent clubstep, https://www.youtube.com/watch?v=z7OUaFod8Fo
 /try Seturan, Silent clubstep
 
+/fulladd madrezulas, Fiberglass,
+/try madrezulas, Fiberglass
+
 Видео: GlobalList
 /fulladd paqoe, Silent clubstep, https://www.youtube.com/watch?v=GR4OMkS3SN8
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd Meyrist, Stellar Night, https://www.youtube.com/watch?v=sI3BsXEjqCU
-/try Meyrist, Stellar Night
+/fulladd ekleraaa, Sevvend Clubstep, https://www.youtube.com/watch?v=cOqgXyWtgOs
+/try ekleraaa, Sevvend Clubstep
 
 Видео: Pointercrate
-/fulladd BlueGMD, Anathema 81%, https://www.youtube.com/watch?v=PsMrGmqNLJw
-/try BlueGMD, Anathema 81%
+/fulladd horsee, Silent clubstep 65%, https://www.youtube.com/watch?v=uZtBmt8VQpE
+/try horsee, Silent clubstep 65%
 
 Видео: Pointercrate
-/fulladd Gamingbyte, MINUSdry, https://www.youtube.com/watch?v=8MCMWnyBcfk
-/try Gamingbyte, MINUSdry
+/fulladd WH1TEChapel, Acheron 71%, https://www.youtube.com/watch?v=oUPmvvbLhGE
+/try WH1TEChapel, Acheron 71%
 
 Видео: Pointercrate
-/fulladd RubenChuGD, Eyes in the Water, https://www.youtube.com/watch?v=5U6Jy5g_Ix0
-/try RubenChuGD, Eyes in the Water
+/fulladd Leidro, The Golden, https://www.youtube.com/watch?v=IESeYhfB_zU
+/try Leidro, The Golden
 
 Видео: Pointercrate
-/fulladd Eplesmak, Sanctity, https://www.youtube.com/watch?v=ZwHfSSuBpAU
-/try Eplesmak, Sanctity
+/fulladd bobcob, CHIL, https://www.youtube.com/watch?v=vc8SnDY68vA
+/try bobcob, CHIL
 
 Видео: Pointercrate
-/fulladd Cclixgd, Slaughterhouse 93%, https://www.youtube.com/watch?v=XBXyrUd3i9w
-/try Cclixgd, Slaughterhouse 93%
+/fulladd Li Mao, Trickshot, https://www.youtube.com/watch?v=7PaUhevjlY4
+/try Li Mao, Trickshot
 
 Видео: Pointercrate
-/fulladd manuelmeep, Slaughterhouse, https://www.youtube.com/watch?v=M3DC9Lcoquk
-/try manuelmeep, Slaughterhouse
+/fulladd GamerAJG, poocubed, https://www.youtube.com/watch?v=_zXR8JV5v5c
+/try GamerAJG, poocubed
 
 Видео: Pointercrate
-/fulladd Fluxz, UNKNOWN, https://www.youtube.com/watch?v=c7RdxBWsW7k
-/try Fluxz, UNKNOWN
+/fulladd Buba148, Slaughterhouse, https://www.youtube.com/watch?v=YPnZYv2vxV8
+/try Buba148, Slaughterhouse
 
 Видео: Pointercrate
-/fulladd Marcouhs, idontknowwhatthisis, https://www.youtube.com/watch?v=012n6nzSimU
-/try Marcouhs, idontknowwhatthisis
-
-Видео: Pointercrate
-/fulladd HotSauceFear, Sonic Wave Infinity, https://www.youtube.com/watch?v=_Q8o7RUdw-Q
-/try HotSauceFear, Sonic Wave Infinity
-
-Видео: Pointercrate
-/fulladd ZsolZEE, Mayhem, https://www.youtube.com/watch?v=IRlNISr6inA
-/try ZsolZEE, Mayhem
-
-Видео: Pointercrate
-/fulladd maxyop3, Calibrate, https://www.youtube.com/watch?v=Lefb0hfpQLc
-/try maxyop3, Calibrate
-
-Видео: Pointercrate
-/fulladd notmrsooty, Edge of Destiny, https://www.youtube.com/watch?v=x3jAHBKotKk
-/try notmrsooty, Edge of Destiny
-
-Видео: Pointercrate
-/fulladd liono, poocubed, https://www.youtube.com/watch?v=fCFMRQ-lYeo
-/try liono, poocubed
-
-Видео: Pointercrate
-/fulladd nkontion, Acheron 76%, https://www.youtube.com/watch?v=o2zt9l64uJY
-/try nkontion, Acheron 76%
-
-Видео: Pointercrate
-/fulladd verified, Saul Goodman 80%, https://www.youtube.com/watch?v=yVH2MbF3Jvo
-/try verified, Saul Goodman 80%
-
-Видео: Pointercrate
-/fulladd Marko, Sanctity, https://www.youtube.com/watch?v=c9Z78u7wk08
-/try Marko, Sanctity
-
-Видео: Pointercrate
-/fulladd Glad_735, Snowbound, https://www.youtube.com/watch?v=7bYfSGvAH98
-/try Glad_735, Snowbound
-
-Видео: Pointercrate
-/fulladd Cristian_Sub, paranoia, https://www.youtube.com/watch?v=ivJ3L2uoqXY
-/try Cristian_Sub, paranoia
-
-Видео: Pointercrate
-/fulladd blar, CHROMACAVE, https://www.youtube.com/watch?v=xcTbljdsTmw
-/try blar, CHROMACAVE
-
-Видео: Pointercrate
-/fulladd cosmiciscool, Slaughterhouse 94%, https://www.youtube.com/watch?v=DV77mg1hwO8
-/try cosmiciscool, Slaughterhouse 94%
-
-Видео: Pointercrate
-/fulladd ShengGMD, Solar Flare, https://www.youtube.com/watch?v=PkSq92XilCk
-/try ShengGMD, Solar Flare
-
-Видео: Pointercrate
-/fulladd TurtleMaster, paranoia, https://www.youtube.com/watch?v=Ub_mI8am4zg
-/try TurtleMaster, paranoia
-
-Видео: Pointercrate
-/fulladd zbgr, Saul Goodman 91%, https://www.youtube.com/watch?v=2vNTIqIqLmI
-/try zbgr, Saul Goodman 91%
-
-Видео: Pointercrate
-/fulladd slimycog72, Oblivion, https://www.youtube.com/watch?v=2qaNpm11tX8
-/try slimycog72, Oblivion
-
-Видео: Pointercrate
-/fulladd Mixy, poocubed 69%, https://www.youtube.com/watch?v=glEWJg2Ktvo
-/try Mixy, poocubed 69%
+/fulladd S4zerix, poocubed, https://www.youtube.com/watch?v=Q3VSyl4lYJ4
+/try S4zerix, poocubed
