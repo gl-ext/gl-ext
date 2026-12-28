@@ -21,6 +21,10 @@ most_waiting.py — игроки Global Demonlist по убыванию числ
 для каждого вызывается user/record/list. Перебор заканчивается, когда подряд
 встретилось --stop-after (100) id без игрока/рекордов, но не раньше --min-scan (50000).
 
+Всегда пишутся ещё два файла:
+    <out>_yt-accounts<suffix>.txt — игроки с 3 и более YouTube-каналами по links.json;
+    <out>_same-video<suffix>.txt — разные рекорды (любой статус) с одним и тем же видео.
+
 С --check-videos у каждой ссылки в итоговых файлах проверяется, доступно ли видео:
     [OK] доступно, [УДАЛЕНО] не найдено, [ПРИВАТНОЕ] закрыто/встраивание отключено,
     [?] проверить не удалось. Надёжно работает для YouTube (через oEmbed, без ключа);
@@ -67,6 +71,9 @@ RANGES = [
 ONLY_TOP_LIMIT = 150     # для отдельного файла «нет accepted, waiting только в топ-150»
 ONLY_TOP_LABEL = "suspended"
 CLOUD_LABEL = "cloud-links"  # рекорды со ссылкой на Google Drive / Яндекс Диск / MEGA
+ACCOUNTS_LABEL = "yt-accounts"  # игроки с несколькими YouTube-каналами (по links.json)
+MIN_CHANNELS = 3              # с какого числа каналов выводить
+SAME_LABEL = "same-video"     # разные рекорды с одним и тем же видео
 NEWCH_LABEL = "new-channels"  # новые/чужие YouTube-каналы (нужен --check-channels)
 TOPS_DIR = "tops"            # подпапка для файлов top* внутри папки результатов
 LINKS_URL = "https://raw.githubusercontent.com/ksojeweu/gd-rating/refs/heads/main/links.json"
@@ -134,17 +141,23 @@ def scan_user(uid):
     """
     waiting = []
     accepted = 0
+    videos = []                                        # все рекорды с видео, любой статус
     offset = 0
     total = 0
     while True:
         try:
             resp = http_get(RECORDS_ENDPOINT, {"user_id": uid, "limit": PAGE_LIMIT, "offset": offset})
         except NoSuchUser:
-            return False, [], 0
+            return False, [], 0, []
         data = resp.get("data") or {}
         records = data.get("records") or []
         total = data.get("total_count", total) or 0
         for rec in records:
+            if rec.get("video_url"):
+                lv = rec.get("level") or {}
+                videos.append({"user_id": uid, "record_id": rec.get("id"), "level": lv.get("name"),
+                               "placement": lv.get("placement"), "percent": rec.get("percent"),
+                               "status": rec.get("status"), "video_url": rec["video_url"]})
             if rec.get("status") == "accepted":
                 accepted += 1
                 continue
@@ -163,7 +176,7 @@ def scan_user(uid):
         if not records or offset >= total:
             break
     waiting.sort(key=lambda r: r["placement"])
-    return total > 0, waiting, accepted
+    return total > 0, waiting, accepted, videos
 
 
 YT_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com",
@@ -322,6 +335,45 @@ def is_cloud_link(url):
     return bool(CLOUD_HOST_RE.search(host))
 
 
+def video_key(url):
+    """Один и тот же ролик по разным ссылкам (youtu.be, watch?v=, ?si=...) -> один ключ."""
+    url = url.strip()
+    try:
+        p = urllib.parse.urlparse(url if "://" in url else "https://" + url)
+    except ValueError:
+        return url
+    host = (p.hostname or "").lower()
+    parts = p.path.strip("/").split("/")
+    query = urllib.parse.parse_qs(p.query)
+    if host in YT_HOSTS:
+        if host.endswith("youtu.be") and parts[0]:
+            return "yt:" + parts[0]
+        if "v" in query:
+            return "yt:" + query["v"][0]
+        if len(parts) > 1 and parts[0] in ("shorts", "live", "embed", "v"):
+            return "yt:" + parts[1]
+    if host == "drive.google.com":
+        if "d" in parts[:-1]:
+            return "drive:" + parts[parts.index("d") + 1]
+        if "id" in query:
+            return "drive:" + query["id"][0]
+    return host + p.path.rstrip("/") + ("?" + p.query if p.query else "")
+
+
+def place_order(rec):
+    """Сначала самое сложное (#1); уровни без места в топе — в конце."""
+    return (rec["placement"] is None, rec["placement"] or 0, rec["record_id"] or 0)
+
+
+def same_video_groups(videos):
+    groups = {}
+    for rec in videos:
+        groups.setdefault(video_key(rec["video_url"]), {})[rec["record_id"]] = rec
+    result = [sorted(g.values(), key=place_order) for g in groups.values() if len(g) > 1]
+    result.sort(key=lambda g: place_order(g[0]))
+    return result
+
+
 def fetch_username(uid):
     try:
         resp = http_get(USER_ENDPOINT, {"id": uid})
@@ -367,6 +419,7 @@ def main():
     chunk = max(args.workers * 8, 64)
     results = []                                       # {"user_id", "records": [все waiting]}
     empty_streak = 0
+    all_videos = []
     scanned = 0
     errors_in_row = 0
     failed = []                                        # id, которые не удалось проверить
@@ -384,7 +437,7 @@ def main():
             futs = [(uid, pool.submit(scan_user, uid)) for uid in ids]
             for uid, fut in futs:                      # разбираем строго по порядку id
                 try:
-                    exists, recs, acc = fut.result()
+                    exists, recs, acc, vids = fut.result()
                     errors_in_row = 0
                 except Exception as e:
                     failed.append(uid)                 # запомним, проверим ещё раз в конце
@@ -395,6 +448,7 @@ def main():
                             sys.exit("20 ошибок подряд — проверь --base-url / доступ к API")
                     continue                           # ошибка не считается «пустым» id
                 scanned += 1
+                all_videos += vids
                 if exists:
                     empty_streak = 0
                 else:
@@ -423,10 +477,11 @@ def main():
             futs = [(uid, pool.submit(scan_user, uid)) for uid in failed]
             for uid, fut in futs:
                 try:
-                    exists, recs, acc = fut.result()
+                    exists, recs, acc, vids = fut.result()
                 except Exception:
                     still_failed.append(uid)
                     continue
+                all_videos += vids
                 if recs:
                     results.append({"user_id": uid, "records": recs, "accepted": acc})
             failed = still_failed
@@ -454,7 +509,15 @@ def main():
         # ники — один раз для всех, кто попал хотя бы в один диапазон
         need = sorted({row["user_id"] for rows in list(per_range.values()) + [only_rows]
                        for row in rows})
+        same = same_video_groups(all_videos)
+        all_links = load_links(args.links_url)
+        many = {uid: ch for uid, ch in all_links[0].items() if len(ch) >= MIN_CHANNELS} if all_links else {}
+        need = sorted(set(need) | set(many) | {rec["user_id"] for g in same for rec in g})
         names = dict(zip(need, pool.map(fetch_username, need)))
+        if all_links:                                  # если API не отдал ник — берём из links.json
+            for uid in need:
+                if names[uid] == f"id {uid}":
+                    names[uid] = all_links[2].get(uid, names[uid])
 
     def prepare(rows):
         for row in rows:
@@ -473,7 +536,7 @@ def main():
     # проверка видео: каждая уникальная ссылка проверяется один раз
     video_info = {}                                    # url -> (статус, канал)
     video_state = {}                                   # url -> статус
-    links = load_links(args.links_url) if args.check_channels else None
+    links = all_links if args.check_channels else None
     if args.check_videos or links:
         urls = {rec["video_url"] for _, _, rows in outputs for r in rows
                 for rec in r["records"] if rec["video_url"]}
@@ -553,6 +616,35 @@ def main():
         with open(path, "w", encoding="utf-8") as f:
             f.write("\n".join(lines))
         print(f"{label}: {len(rows)} игроков → {path}", file=sys.stderr)
+
+    def save(label, lines):
+        path = out_path(label)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("\n".join(lines))
+        print(f"{label} → {path}", file=sys.stderr)
+
+    # игроки с большим числом YouTube-каналов
+    if all_links:
+        lines = [f"Игроки с {MIN_CHANNELS}+ YouTube-каналами (по links.json)", ""]
+        order = sorted(many, key=lambda u: (-len(many[u]), names[u].lower()))
+        for i, uid in enumerate(order, 1):
+            lines.append(f"{i}. {names[uid]} (id {uid}) — {len(many[uid])}")
+            lines += [f"     https://www.youtube.com/{c}" for c in sorted(many[uid])]
+            lines.append("")
+        save(ACCOUNTS_LABEL, lines)
+
+    # разные рекорды с одним и тем же видео
+    lines = ["Разные рекорды с одним и тем же видео (сначала самые сложные уровни)", ""]
+    if failed:
+        lines += [f"НЕ проверены (ошибки API): {failed}", ""]
+    for i, group in enumerate(same, 1):
+        lines.append(f"{i}. {group[0]['video_url']} — рекордов: {len(group)}")
+        for rec in group:
+            place = f"#{rec['placement']}" if rec["placement"] is not None else "без места"
+            lines.append(f"     {place} {rec['level']} — {rec['percent']}%  {names[rec['user_id']]} "
+                         f"(id {rec['user_id']}) [{rec['status']}]  {rec['video_url']}")
+        lines.append("")
+    save(SAME_LABEL, lines)
 
     # новые / чужие YouTube-каналы (по links.json)
     if links:
