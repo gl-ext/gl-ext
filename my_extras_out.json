@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T22:14:00.912Z",
+  "generated": "2026-12-28T02:11:11.906Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -286,6 +286,9 @@
     "9590": [
       [2707,204,"Judgement Knights",100,"",null,null,null,"my_extras",2.6,0]
     ],
+    "9804": [
+      [2672,164,"Viprin UFO",100,"",null,null,null,"my_extras",4.2,0]
+    ],
     "10433": [
       [2843,110,"The Plunge",100,"",null,null,null,"my_extras",45,0],
       [2563,119,"ORDINARY",100,"",null,null,null,"my_extras",36,0]
@@ -381,9 +384,6 @@
     ],
     "14520": [
       [1750,53,"Deimos",87,"",null,null,null,"my_extras",110.14,0]
-    ],
-    "14521": [
-      [3412,25,"Ultra Paracosm",100,"",null,null,null,"my_extras",380,0]
     ],
     "14549": [
       [2684,11,"Nullscapes",83,"",null,null,null,"my_extras",243.6,0],
@@ -500,6 +500,9 @@
     ],
     "17354": [
       [2655,49,"KOCMOC",100,"",null,null,null,"my_extras",284,0]
+    ],
+    "17362": [
+      [3441,32,"FOREST OF SPIKES",79,"",null,null,null,"my_extras",135.07,0]
     ],
     "17375": [
       [2684,11,"Nullscapes",100,"",79,null,null,"my_extras",580,232]
@@ -746,6 +749,9 @@
     ],
     "27585": [
       [3302,208,"chrome hearts",100,"",null,null,null,"my_extras",2.6,0]
+    ],
+    "27721": [
+      [2656,35,"Acheron",62,"",null,null,null,"my_extras",104.48,0]
     ],
     "28952": [
       [1732,70,"Sakupen Circles",100,"",null,null,null,"my_extras",120,0]
