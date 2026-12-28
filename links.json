@@ -110285,6 +110285,9 @@
     "channels": {
       "youtube": [
         "https://www.youtube.com/@Strike_GMD"
+      ],
+      "tiktok": [
+        "https://www.tiktok.com/@strike_d0s"
       ]
     }
   },
@@ -131595,7 +131598,9 @@
   "34311": {
     "_name": "1globed",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73943
+      ],
       "wml": []
     },
     "channels": {
@@ -256490,7 +256495,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@plexxarbiitch"
+        "https://www.youtube.com/@plexxarbiitch",
+        "https://www.youtube.com/@plexxarbitch"
       ]
     }
   },
@@ -360570,6 +360576,11 @@
         73134
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@chmureq2210"
+      ]
     }
   },
   "pc73138": {
@@ -388802,6 +388813,11 @@
         73909
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Fasty-0p"
+      ]
     }
   },
   "pc73910": {
@@ -390033,15 +390049,6 @@
       ]
     }
   },
-  "pc73943": {
-    "_name": "EromeWarrior678",
-    "other_lists": {
-      "pointercrate": [
-        73943
-      ],
-      "wml": []
-    }
-  },
   "pc73945": {
     "_name": "Panoskou6",
     "other_lists": {
@@ -390242,6 +390249,11 @@
         73956
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@inertiagd"
+      ]
     }
   },
   "pc73957": {
@@ -390544,6 +390556,11 @@
         73971
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@blanketman_42"
+      ]
     }
   },
   "pc73973": {
@@ -390706,6 +390723,11 @@
         73989
       ],
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@MoreMazelcat"
+      ]
     }
   },
   "pc73990": {
@@ -393007,6 +393029,148 @@
       "youtube": [
         "https://www.youtube.com/@Ounch_"
       ]
+    }
+  },
+  "22143": {
+    "_name": "kiddmit",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@video-games-kiddmit"
+      ]
+    }
+  },
+  "62854": {
+    "_name": "LYFYGD",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@LYFYGD"
+      ]
+    }
+  },
+  "65982": {
+    "_name": "mambaweak",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Mamba-weak"
+      ]
+    }
+  },
+  "66548": {
+    "_name": "savvagoldhand",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@savva3950"
+      ]
+    }
+  },
+  "66555": {
+    "_name": "zber07",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    }
+  },
+  "66556": {
+    "_name": "Vortrox92",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Vortrox92GD"
+      ]
+    }
+  },
+  "69486": {
+    "_name": "Cocodino6",
+    "other_lists": {
+      "pointercrate": [],
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Cocodino6"
+      ]
+    }
+  },
+  "pc74099": {
+    "_name": "Calorecech",
+    "other_lists": {
+      "pointercrate": [
+        74099
+      ],
+      "wml": []
+    }
+  },
+  "pc74100": {
+    "_name": "cactusB00G",
+    "other_lists": {
+      "pointercrate": [
+        74100
+      ],
+      "wml": []
+    }
+  },
+  "pc74101": {
+    "_name": "czZoink",
+    "other_lists": {
+      "pointercrate": [
+        74101
+      ],
+      "wml": []
+    }
+  },
+  "pc74102": {
+    "_name": "Status",
+    "other_lists": {
+      "pointercrate": [
+        74102
+      ],
+      "wml": []
+    }
+  },
+  "pc74103": {
+    "_name": "Riamu",
+    "other_lists": {
+      "pointercrate": [
+        74103
+      ],
+      "wml": []
+    }
+  },
+  "pc74104": {
+    "_name": "Mork",
+    "other_lists": {
+      "pointercrate": [
+        74104
+      ],
+      "wml": []
+    }
+  },
+  "pc74105": {
+    "_name": "BobbyPow",
+    "other_lists": {
+      "pointercrate": [
+        74105
+      ],
+      "wml": []
     }
   }
 }
