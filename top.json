@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T03:14:18.767Z",
+ "generated": "2026-12-29T11:01:25.182Z",
  "users": [
   {
    "place": 1,
@@ -120,21 +120,21 @@
   },
   {
    "place": 14,
-   "oldPlace": 15,
-   "id": "16551",
-   "name": "Rediio",
-   "country": "South-Korea",
-   "points": 5656.92,
-   "basePoints": 5260.92
-  },
-  {
-   "place": 15,
    "oldPlace": 14,
    "id": "26548",
    "name": "dovvin_",
    "country": "Poland",
    "points": 5557.9,
    "basePoints": 5557.9
+  },
+  {
+   "place": 15,
+   "oldPlace": 15,
+   "id": "16551",
+   "name": "Rediio",
+   "country": "South-Korea",
+   "points": 5260.92,
+   "basePoints": 5260.92
   },
   {
    "place": 16,
@@ -174,21 +174,21 @@
   },
   {
    "place": 20,
+   "oldPlace": 20,
+   "id": "16572",
+   "name": "Doggie",
+   "country": "United-States",
+   "points": 4726.27,
+   "basePoints": 4687.45
+  },
+  {
+   "place": 21,
    "oldPlace": 19,
    "id": "22114",
    "name": "Bacon",
    "country": "Kazakhstan",
    "points": 4724.48,
    "basePoints": 4724.48
-  },
-  {
-   "place": 21,
-   "oldPlace": 20,
-   "id": "16572",
-   "name": "Doggie",
-   "country": "United-States",
-   "points": 4687.45,
-   "basePoints": 4687.45
   },
   {
    "place": 22,
