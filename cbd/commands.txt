@@ -10,45 +10,34 @@
 /fulladd Seturan, Silent clubstep, https://www.youtube.com/watch?v=z7OUaFod8Fo
 /try Seturan, Silent clubstep
 
-/fulladd madrezulas, Fiberglass,
-/try madrezulas, Fiberglass
-
 Видео: GlobalList
 /fulladd paqoe, Silent clubstep, https://www.youtube.com/watch?v=GR4OMkS3SN8
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd ekleraaa, Sevvend Clubstep, https://www.youtube.com/watch?v=cOqgXyWtgOs
-/try ekleraaa, Sevvend Clubstep
+/fulladd Meyrist, Acheron 95%, https://www.youtube.com/watch?v=efv2--8N6Rw
+/try Meyrist, Acheron 95%
 
 Видео: Pointercrate
-/fulladd horsee, Silent clubstep 65%, https://www.youtube.com/watch?v=uZtBmt8VQpE
-/try horsee, Silent clubstep 65%
+/fulladd Unlucky2, Kyouki, https://www.youtube.com/watch?v=x7edcN81zZs
+/try Unlucky2, Kyouki
 
 Видео: Pointercrate
-/fulladd WH1TEChapel, Acheron 71%, https://www.youtube.com/watch?v=oUPmvvbLhGE
-/try WH1TEChapel, Acheron 71%
+/fulladd Unlucky2, Sakupen Circles, https://www.youtube.com/watch?v=2aF_DTuO5go
+/try Unlucky2, Sakupen Circles
 
 Видео: Pointercrate
-/fulladd Leidro, The Golden, https://www.youtube.com/watch?v=IESeYhfB_zU
-/try Leidro, The Golden
+/fulladd zizo, CHIL, https://www.youtube.com/watch?v=zs8AoWIOyh0
+/try zizo, CHIL
 
 Видео: Pointercrate
-/fulladd bobcob, CHIL, https://www.youtube.com/watch?v=vc8SnDY68vA
-/try bobcob, CHIL
+/fulladd DLAppleGamez, Calibrate, https://www.youtube.com/watch?v=FLrZs4YHJRE
+/try DLAppleGamez, Calibrate
 
 Видео: Pointercrate
-/fulladd Li Mao, Trickshot, https://www.youtube.com/watch?v=7PaUhevjlY4
-/try Li Mao, Trickshot
+/fulladd TheRealCave, Midnight, https://www.youtube.com/watch?v=VBt929pSqag
+/try TheRealCave, Midnight
 
 Видео: Pointercrate
-/fulladd GamerAJG, poocubed, https://www.youtube.com/watch?v=_zXR8JV5v5c
-/try GamerAJG, poocubed
-
-Видео: Pointercrate
-/fulladd Buba148, Slaughterhouse, https://www.youtube.com/watch?v=YPnZYv2vxV8
-/try Buba148, Slaughterhouse
-
-Видео: Pointercrate
-/fulladd S4zerix, poocubed, https://www.youtube.com/watch?v=Q3VSyl4lYJ4
-/try S4zerix, poocubed
+/fulladd MortallyChallenged, NervHell, https://www.youtube.com/watch?v=hDP_ac6CerA
+/try MortallyChallenged, NervHell
