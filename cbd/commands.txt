@@ -14,30 +14,5 @@
 /fulladd paqoe, Silent clubstep, https://www.youtube.com/watch?v=GR4OMkS3SN8
 /try paqoe, Silent clubstep
 
-Видео: Pointercrate
-/fulladd Meyrist, Acheron 95%, https://www.youtube.com/watch?v=efv2--8N6Rw
-/try Meyrist, Acheron 95%
-
-Видео: Pointercrate
-/fulladd Unlucky2, Kyouki, https://www.youtube.com/watch?v=x7edcN81zZs
-/try Unlucky2, Kyouki
-
-Видео: Pointercrate
-/fulladd Unlucky2, Sakupen Circles, https://www.youtube.com/watch?v=2aF_DTuO5go
-/try Unlucky2, Sakupen Circles
-
-Видео: Pointercrate
-/fulladd zizo, CHIL, https://www.youtube.com/watch?v=zs8AoWIOyh0
-/try zizo, CHIL
-
-Видео: Pointercrate
-/fulladd DLAppleGamez, Calibrate, https://www.youtube.com/watch?v=FLrZs4YHJRE
-/try DLAppleGamez, Calibrate
-
-Видео: Pointercrate
-/fulladd TheRealCave, Midnight, https://www.youtube.com/watch?v=VBt929pSqag
-/try TheRealCave, Midnight
-
-Видео: Pointercrate
-/fulladd MortallyChallenged, NervHell, https://www.youtube.com/watch?v=hDP_ac6CerA
-/try MortallyChallenged, NervHell
+/fulladd woi, Quanteuse processing,
+/try woi, Quanteuse processing
