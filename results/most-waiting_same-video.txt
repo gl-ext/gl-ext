@@ -310,7 +310,7 @@
      #267 SARY NEVER CLEAR — 100%  waturn (id 13798) [accepted]  https://www.youtube.com/watch?v=rTw1BoGL0gk
 
 60. https://www.youtube.com/watch?v=SZIfo0vwwDI — рекордов: 2
-     #269 RUST — 100%  GD Tombstone (id 13743) [accepted]  https://www.youtube.com/watch?v=SZIfo0vwwDI
+     #269 RUST — 100%  id 13743 (id 13743) [accepted]  https://www.youtube.com/watch?v=SZIfo0vwwDI
      #269 RUST — 100%  Tombstone (id 3701) [accepted]  https://www.youtube.com/watch?v=SZIfo0vwwDI&ab_channel=GDTombstone
 
 61. https://youtu.be/HRbBub341W4?si=-7-VVyNa2AQ5piwD — рекордов: 2
@@ -529,7 +529,7 @@
      #465 Gamma — 100%  Hover (id 16577) [accepted]  https://www.youtube.com/watch?v=2fkxBK6_M2U
 
 104. https://www.youtube.com/watch?v=2cF8Q6NE2HI — рекордов: 2
-     #369 Pagoda — 100%  GD Tombstone (id 13743) [accepted]  https://www.youtube.com/watch?v=2cF8Q6NE2HI
+     #369 Pagoda — 100%  id 13743 (id 13743) [accepted]  https://www.youtube.com/watch?v=2cF8Q6NE2HI
      #369 Pagoda — 100%  Tombstone (id 3701) [accepted]  https://www.youtube.com/watch?v=2cF8Q6NE2HI
 
 105. https://www.youtube.com/watch?v=zld2uGneH_g — рекордов: 2
@@ -1133,22 +1133,28 @@
      #538 Chromatic Haze — 100%  quivie (id 4221) [accepted]  https://www.youtube.com/watch?v=0rREDjh3aYs
      #1135 aftermath — 100%  quivie (id 4221) [accepted]  https://youtu.be/0rREDjh3aYs?t=202
 
-223. https://www.youtube.com/watch?v=jSTpdPxW9AE — рекордов: 2
+223. https://youtu.be/bGiHKc_64U4 — рекордов: 4
+     #538 Chromatic Haze — 100%  d1ness (id 33809) [waiting]  https://youtu.be/bGiHKc_64U4
+     #538 Chromatic Haze — 100%  d1ness (id 33809) [waiting]  https://youtu.be/bGiHKc_64U4
+     #538 Chromatic Haze — 100%  d1ness (id 33809) [waiting]  https://youtu.be/bGiHKc_64U4
+     #538 Chromatic Haze — 100%  d1ness (id 33809) [waiting]  https://youtu.be/bGiHKc_64U4
+
+224. https://www.youtube.com/watch?v=jSTpdPxW9AE — рекордов: 2
      #547 Molten Core — 100%  Axinity (id 14431) [accepted]  https://www.youtube.com/watch?v=jSTpdPxW9AE
      #601 Catalyze — 100%  Axinity (id 14431) [accepted]  https://www.youtube.com/watch?v=jSTpdPxW9AE
 
-224. https://youtu.be/8rJcc2_a41A?si=BQAwsFKZYVjWM4p_ — рекордов: 5
+225. https://youtu.be/8rJcc2_a41A?si=BQAwsFKZYVjWM4p_ — рекордов: 5
      #547 Molten Core — 100%  LinRay (id 7396) [accepted]  https://youtu.be/8rJcc2_a41A?si=BQAwsFKZYVjWM4p_
      #1492 The Ultimate Phase — 100%  LinRay (id 7396) [accepted]  https://youtu.be/8rJcc2_a41A?si=OJL6dELn5jXXiIZE&t=96
      #1534 Awakening Horus — 100%  LinRay (id 7396) [accepted]  https://youtu.be/8rJcc2_a41A?si=L2a8IutiFJbybwWy&t=202
      #1698 AcropoliX — 100%  LinRay (id 7396) [accepted]  https://youtu.be/8rJcc2_a41A?si=-GQrjpcqVcAW5osG&t=395
      #1796 Raindance — 100%  LinRay (id 7396) [accepted]  https://youtu.be/8rJcc2_a41A?si=QZNK9EO5Nx9FpoNx&t=294
 
-225. https://youtu.be/2j9zSkMeMEs?si=XpZKfFjAhdqKvVNT — рекордов: 2
+226. https://youtu.be/2j9zSkMeMEs?si=XpZKfFjAhdqKvVNT — рекордов: 2
      #549 Kuzureta — 100%  DiHeReh (id 20474) [accepted]  https://youtu.be/2j9zSkMeMEs?si=XpZKfFjAhdqKvVNT
      #1759 Azurite — 100%  DiHeReh (id 20474) [accepted]  https://youtu.be/2j9zSkMeMEs?si=XpZKfFjAhdqKvVNT
 
-226. https://youtu.be/IL4628t244g?si=w1bmvbbIWifwVkvd — рекордов: 16
+227. https://youtu.be/IL4628t244g?si=w1bmvbbIWifwVkvd — рекордов: 16
      #551 Loochiverse — 100%  ninezz (id 7118) [accepted]  https://youtu.be/IL4628t244g?si=w1bmvbbIWifwVkvd
      #573 Timor — 100%  ninezz (id 7118) [accepted]  https://youtu.be/IL4628t244g?si=w1bmvbbIWifwVkvd
      #592 Belloq — 100%  ninezz (id 7118) [accepted]  https://youtu.be/IL4628t244g?si=w1bmvbbIWifwVkvd
@@ -1166,46 +1172,46 @@
      #1614 Redemption — 100%  ninezz (id 7118) [accepted]  https://youtu.be/IL4628t244g?si=w1bmvbbIWifwVkvd
      #1625 Fun Friday — 100%  ninezz (id 7118) [accepted]  https://youtu.be/IL4628t244g?si=w1bmvbbIWifwVkvd
 
-227. https://www.youtube.com/watch?v=UwBiyMm8TVU — рекордов: 2
+228. https://www.youtube.com/watch?v=UwBiyMm8TVU — рекордов: 2
      #559 Erebus — 100%  Brownie (id 6637) [accepted]  https://www.youtube.com/watch?v=UwBiyMm8TVU
      #870 ErebuS — 100%  Brownie (id 6637) [accepted]  https://youtu.be/UwBiyMm8TVU?si=u5yomoX1yGCzTFU_
 
-228. https://www.youtube.com/watch?v=SQdsiF2RD9A — рекордов: 2
+229. https://www.youtube.com/watch?v=SQdsiF2RD9A — рекордов: 2
      #559 Erebus — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=SQdsiF2RD9A
      #870 ErebuS — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=SQdsiF2RD9A
 
-229. https://www.youtube.com/watch?v=f3ifmyRuigI — рекордов: 2
+230. https://www.youtube.com/watch?v=f3ifmyRuigI — рекордов: 2
      #559 Erebus — 100%  luminovsky (id 3685) [accepted]  https://www.youtube.com/watch?v=f3ifmyRuigI
      #559 Erebus — 100%  Yikes (id 15110) [accepted]  https://www.youtube.com/watch?v=f3ifmyRuigI
 
-230. https://www.youtube.com/watch?v=Dx5vTufG784 — рекордов: 2
+231. https://www.youtube.com/watch?v=Dx5vTufG784 — рекордов: 2
      #559 Erebus — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=Dx5vTufG784
      #870 ErebuS — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=Dx5vTufG784
 
-231. https://www.youtube.com/watch?v=1Qi1Dtt0ykY — рекордов: 2
+232. https://www.youtube.com/watch?v=1Qi1Dtt0ykY — рекордов: 2
      #559 Erebus — 100%  samtaylor (id 13797) [accepted]  https://www.youtube.com/watch?v=1Qi1Dtt0ykY
      #870 ErebuS — 100%  samtaylor (id 13797) [accepted]  https://www.youtube.com/watch?v=1Qi1Dtt0ykY
 
-232. https://www.youtube.com/watch?v=Hyvgcygtcrc — рекордов: 5
+233. https://www.youtube.com/watch?v=Hyvgcygtcrc — рекордов: 5
      #559 Erebus — 100%  Zoinkshaggy (id 7125) [accepted]  https://www.youtube.com/watch?v=Hyvgcygtcrc
      #712 Artificial Ascent — 100%  Zoinkshaggy (id 7125) [accepted]  https://www.youtube.com/watch?v=Hyvgcygtcrc
      #1143 INNARDS — 100%  Zoinkshaggy (id 7125) [accepted]  https://www.youtube.com/watch?v=Hyvgcygtcrc
      #1156 Conical Depression — 100%  Zoinkshaggy (id 7125) [accepted]  https://www.youtube.com/watch?v=Hyvgcygtcrc
      #1237 PanaSonic — 100%  Zoinkshaggy (id 7125) [accepted]  https://www.youtube.com/watch?v=Hyvgcygtcrc
 
-233. https://youtu.be/QT-HZmGqkx4?si=d5d4QLx9x3d_lbd9 — рекордов: 2
+234. https://youtu.be/QT-HZmGqkx4?si=d5d4QLx9x3d_lbd9 — рекордов: 2
      #559 Erebus — 100%  voidmvp (id 22301) [accepted]  https://youtu.be/QT-HZmGqkx4?si=d5d4QLx9x3d_lbd9
      #748 distraught — 100%  voidmvp (id 22301) [accepted]  https://youtu.be/QT-HZmGqkx4?si=d5d4QLx9x3d_lbd9
 
-234. https://www.youtube.com/watch?v=1v_T-jg7KFo — рекордов: 2
+235. https://www.youtube.com/watch?v=1v_T-jg7KFo — рекордов: 2
      #559 Erebus — 100%  lKapso (id 35494) [accepted]  https://www.youtube.com/watch?v=1v_T-jg7KFo
      #559 Erebus — 100%  Ikapso (id 63602) [accepted]  https://youtu.be/1v_T-jg7KFo?si=NiOSv67QP27ezVXB
 
-235. https://youtu.be/gxOPGSojyDs?si=LLH-mxZ8rs4sLX2x — рекордов: 2
+236. https://youtu.be/gxOPGSojyDs?si=LLH-mxZ8rs4sLX2x — рекордов: 2
      #559 Erebus — 100%  Medlie (id 60334) [accepted]  https://youtu.be/gxOPGSojyDs?si=LLH-mxZ8rs4sLX2x
      #870 ErebuS — 100%  Medlie (id 60334) [accepted]  https://youtu.be/gxOPGSojyDs?si=LLH-mxZ8rs4sLX2x
 
-236. https://www.youtube.com/watch?v=eZixQYMQg1I — рекордов: 18
+237. https://www.youtube.com/watch?v=eZixQYMQg1I — рекордов: 18
      #562 OVERKILL — 100%  ScorishaGD (id 6661) [accepted]  https://www.youtube.com/watch?v=eZixQYMQg1I
      #874 Athanatos — 100%  ScorishaGD (id 6661) [accepted]  https://www.youtube.com/watch?v=eZixQYMQg1I
      #892 find the answer — 100%  ScorishaGD (id 6661) [accepted]  https://www.youtube.com/watch?v=eZixQYMQg1I
@@ -1225,17 +1231,17 @@
      #1683 Sweater Weather — 100%  ScorishaGD (id 6661) [accepted]  https://www.youtube.com/watch?v=eZixQYMQg1I
      #1725 Dark Odyssey — 100%  ScorishaGD (id 6661) [accepted]  https://www.youtube.com/watch?v=eZixQYMQg1I
 
-237. https://youtu.be/fpTvmZznpys?si=VoxAbX4l9VvvWwUM — рекордов: 4
+238. https://youtu.be/fpTvmZznpys?si=VoxAbX4l9VvvWwUM — рекордов: 4
      #573 Timor — 100%  voidmvp (id 22301) [accepted]  https://youtu.be/fpTvmZznpys?si=VoxAbX4l9VvvWwUM
      #1647 Lights Out — 100%  voidmvp (id 22301) [accepted]  https://youtu.be/fpTvmZznpys?si=VoxAbX4l9VvvWwUM
      #1692 niflhel — 100%  voidmvp (id 22301) [accepted]  https://youtu.be/fpTvmZznpys?si=VoxAbX4l9VvvWwUM
      #1799 Tesseract — 100%  voidmvp (id 22301) [accepted]  https://youtu.be/fpTvmZznpys?si=VoxAbX4l9VvvWwUM
 
-238. https://youtu.be/RxNqLH0GMTg?si=EZIh_JQkmxt7uv9s — рекордов: 2
+239. https://youtu.be/RxNqLH0GMTg?si=EZIh_JQkmxt7uv9s — рекордов: 2
      #574 Ddiamond — 100%  whfyre (id 17043) [accepted]  https://youtu.be/RxNqLH0GMTg?si=EZIh_JQkmxt7uv9s
      #802 OUCH — 100%  whfyre (id 17043) [accepted]  https://youtu.be/RxNqLH0GMTg?si=EZIh_JQkmxt7uv9s
 
-239. https://www.youtube.com/watch?v=Bd4hexaSghQ — рекордов: 7
+240. https://www.youtube.com/watch?v=Bd4hexaSghQ — рекордов: 7
      #575 Dimensional Breaking — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=Bd4hexaSghQ
      #909 MadMansion — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=Bd4hexaSghQ
      #922 Removed Submission — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=Bd4hexaSghQ
@@ -1244,23 +1250,23 @@
      #1833 Precipitance — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=Bd4hexaSghQ
      #1867 rauchkammer — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=Bd4hexaSghQ
 
-240. https://www.youtube.com/watch?v=f0K5_0Za_Go — рекордов: 2
+241. https://www.youtube.com/watch?v=f0K5_0Za_Go — рекордов: 2
      #576 Celestial Force — 100%  ExoLiter (id 6026) [accepted]  https://www.youtube.com/watch?v=f0K5_0Za_Go
      #786 Cadrega Mode — 100%  ExoLiter (id 6026) [accepted]  https://www.youtube.com/watch?v=f0K5_0Za_Go
 
-241. https://www.youtube.com/watch?v=IOfn4uBieF4 — рекордов: 2
+242. https://www.youtube.com/watch?v=IOfn4uBieF4 — рекордов: 2
      #584 The Mainframe — 100%  RiV (id 15641) [accepted]  https://www.youtube.com/watch?v=IOfn4uBieF4
      #584 The Mainframe — 100%  RiVeL (id 5883) [accepted]  https://www.youtube.com/watch?v=IOfn4uBieF4
 
-242. https://www.youtube.com/watch?v=04WQbZFEmWc — рекордов: 2
+243. https://www.youtube.com/watch?v=04WQbZFEmWc — рекордов: 2
      #585 Devil Vortex — 100%  Wolfy (id 14109) [accepted]  https://www.youtube.com/watch?v=04WQbZFEmWc
      #585 Devil Vortex — 100%  Wolvez (id 13736) [accepted]  https://www.youtube.com/watch?v=04WQbZFEmWc
 
-243. https://youtu.be/H3_rWHf5FaE — рекордов: 2
+244. https://youtu.be/H3_rWHf5FaE — рекордов: 2
      #585 Devil Vortex — 100%  LinRay (id 7396) [accepted]  https://youtu.be/H3_rWHf5FaE
      #970 Sakupen Hell — 100%  LinRay (id 7396) [accepted]  https://youtu.be/H3_rWHf5FaE?si=pFakrjmvgKq8G1mH&t=117
 
-244. https://youtu.be/ryvLsv8JdZg — рекордов: 7
+245. https://youtu.be/ryvLsv8JdZg — рекордов: 7
      #585 Devil Vortex — 100%  Pulsarishko (id 8166) [accepted]  https://youtu.be/ryvLsv8JdZg
      #905 Ithacropolis — 100%  Pulsarishko (id 8166) [accepted]  https://youtu.be/ryvLsv8JdZg
      #1240 U235 — 100%  Pulsarishko (id 8166) [accepted]  https://youtu.be/ryvLsv8JdZg
@@ -1269,20 +1275,20 @@
      #1698 AcropoliX — 100%  Pulsarishko (id 8166) [accepted]  https://youtu.be/ryvLsv8JdZg
      #1732 Me Lin A — 100%  Pulsarishko (id 8166) [accepted]  https://youtu.be/ryvLsv8JdZg
 
-245. https://youtu.be/4Hx4nTNrrjo?si=GKdMwKf72HfMSp1H — рекордов: 3
+246. https://youtu.be/4Hx4nTNrrjo?si=GKdMwKf72HfMSp1H — рекордов: 3
      #590 River Styx — 100%  Qzerdd (id 17561) [accepted]  https://youtu.be/4Hx4nTNrrjo?si=GKdMwKf72HfMSp1H
      #663 Classwork — 100%  Qzerdd (id 17561) [accepted]  https://youtu.be/4Hx4nTNrrjo?si=GKdMwKf72HfMSp1H
      #1546 Volume — 100%  Qzerdd (id 17561) [accepted]  https://youtu.be/4Hx4nTNrrjo?si=GKdMwKf72HfMSp1H
 
-246. https://www.youtube.com/watch?v=R1KXtv5Exfg — рекордов: 2
+247. https://www.youtube.com/watch?v=R1KXtv5Exfg — рекордов: 2
      #591 super probably level — 100%  rSteel (id 13842) [accepted]  https://www.youtube.com/watch?v=R1KXtv5Exfg
      #637 RGB — 100%  rSteel (id 13842) [accepted]  https://www.youtube.com/watch?v=R1KXtv5Exfg&t=3094s
 
-247. https://youtu.be/tTYTJwZhaPQ?is=7eWepT0LwWYzV2aH — рекордов: 2
+248. https://youtu.be/tTYTJwZhaPQ?is=7eWepT0LwWYzV2aH — рекордов: 2
      #591 super probably level — 100%  xmercurylamp (id 14521) [accepted]  https://youtu.be/tTYTJwZhaPQ?is=7eWepT0LwWYzV2aH
      #1452 UNG — 100%  xmercurylamp (id 14521) [accepted]  https://youtu.be/tTYTJwZhaPQ?is=7eWepT0LwWYzV2aH
 
-248. https://www.youtube.com/watch?v=3kF8d5ncf2U — рекордов: 12
+249. https://www.youtube.com/watch?v=3kF8d5ncf2U — рекордов: 12
      #592 Belloq — 100%  SnowBallerr (id 5285) [accepted]  https://www.youtube.com/watch?v=3kF8d5ncf2U
      #738 Black Blizzard — 100%  SnowBallerr (id 5285) [accepted]  https://www.youtube.com/watch?v=3kF8d5ncf2U
      #763 Ethereal Artifice — 100%  SnowBallerr (id 5285) [accepted]  https://www.youtube.com/watch?v=3kF8d5ncf2U
@@ -1296,7 +1302,7 @@
      #1411 Elite Z Rebirth — 100%  SnowBallerr (id 5285) [accepted]  https://www.youtube.com/watch?v=3kF8d5ncf2U
      #1453 TROLLMACHINE — 100%  SnowBallerr (id 5285) [accepted]  https://www.youtube.com/watch?v=3kF8d5ncf2U
 
-249. https://youtu.be/KKvi9gOMmMg — рекордов: 14
+250. https://youtu.be/KKvi9gOMmMg — рекордов: 14
      #592 Belloq — 100%  bunvee (id 14699) [accepted]  https://youtu.be/KKvi9gOMmMg
      #709 Black Flag — 100%  bunvee (id 14699) [accepted]  https://youtu.be/KKvi9gOMmMg
      #722 Crystal — 100%  bunvee (id 14699) [accepted]  https://youtu.be/KKvi9gOMmMg
@@ -1312,79 +1318,79 @@
      #1780 Kanpai — 100%  bunvee (id 14699) [accepted]  https://youtu.be/KKvi9gOMmMg
      #1869 Gunslinga Corridor — 100%  bunvee (id 14699) [accepted]  https://youtu.be/KKvi9gOMmMg
 
-250. https://www.youtube.com/watch?v=OoJITHaB5uo — рекордов: 2
+251. https://www.youtube.com/watch?v=OoJITHaB5uo — рекордов: 2
      #601 Catalyze — 100%  bra (id 15006) [accepted]  https://www.youtube.com/watch?v=OoJITHaB5uo
      #601 Catalyze — 100%  Brandon Larkin (id 16508) [accepted]  https://www.youtube.com/watch?v=OoJITHaB5uo
 
-251. https://www.youtube.com/watch?v=sECcbNnVyew — рекордов: 2
+252. https://www.youtube.com/watch?v=sECcbNnVyew — рекордов: 2
      #601 Catalyze — 100%  luminovsky (id 3685) [accepted]  https://www.youtube.com/watch?v=sECcbNnVyew
      #601 Catalyze — 100%  Yikes (id 15110) [accepted]  https://www.youtube.com/watch?v=sECcbNnVyew
 
-252. https://www.youtube.com/watch?v=4h-y2VEtWkE — рекордов: 2
+253. https://www.youtube.com/watch?v=4h-y2VEtWkE — рекордов: 2
      #601 Catalyze — 100%  muno (id 14638) [accepted]  https://www.youtube.com/watch?v=4h-y2VEtWkE
      #1734 Cataclysm — 100%  muno (id 14638) [accepted]  https://www.youtube.com/watch?v=4h-y2VEtWkE
 
-253. https://www.youtube.com/watch?v=5OZnl4tS8XI?si=Q27qdOycQD56JdUU — рекордов: 2
+254. https://www.youtube.com/watch?v=5OZnl4tS8XI?si=Q27qdOycQD56JdUU — рекордов: 2
      #601 Catalyze — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=5OZnl4tS8XI?si=Q27qdOycQD56JdUU
      #629 ZAPHKIEL — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=5OZnl4tS8XI?si=Q27qdOycQD56JdUU
 
-254. https://youtu.be/qslENA88sJA?si=y3jJMo0bsqh35aps — рекордов: 4
+255. https://youtu.be/qslENA88sJA?si=y3jJMo0bsqh35aps — рекордов: 4
      #601 Catalyze — 100%  noxell (id 3667) [accepted]  https://youtu.be/qslENA88sJA?si=y3jJMo0bsqh35aps
      #1135 aftermath — 100%  noxell (id 3667) [accepted]  https://youtu.be/qslENA88sJA?si=y3jJMo0bsqh35aps
      #1749 niwa — 100%  noxell (id 3667) [accepted]  https://youtu.be/qslENA88sJA?si=y3jJMo0bsqh35aps
      #1834 Acu — 100%  noxell (id 3667) [accepted]  https://youtu.be/qslENA88sJA?si=y3jJMo0bsqh35aps
 
-255. https://www.youtube.com/watch?v=HG-0e-0lM9s — рекордов: 3
+256. https://www.youtube.com/watch?v=HG-0e-0lM9s — рекордов: 3
      #601 Catalyze — 100%  Gopher289 (id 6732) [accepted]  https://www.youtube.com/watch?v=HG-0e-0lM9s
      #1711 Forbidden Isle — 100%  Gopher289 (id 6732) [accepted]  https://www.youtube.com/watch?v=HG-0e-0lM9s
      #1834 Acu — 100%  Gopher289 (id 6732) [accepted]  https://www.youtube.com/watch?v=HG-0e-0lM9s
 
-256. https://youtu.be/j4t4ukiJ7UE?si=NwE7AbgUW5kF1vNS — рекордов: 3
+257. https://youtu.be/j4t4ukiJ7UE?si=NwE7AbgUW5kF1vNS — рекордов: 3
      #601 Catalyze — 100%  sundown (id 3648) [accepted]  https://youtu.be/j4t4ukiJ7UE?si=NwE7AbgUW5kF1vNS
      #805 Bausha Vortex — 100%  sundown (id 3648) [accepted]  https://youtu.be/j4t4ukiJ7UE?si=NwE7AbgUW5kF1vNS
      #1732 Me Lin A — 100%  sundown (id 3648) [accepted]  https://youtu.be/j4t4ukiJ7UE?si=NwE7AbgUW5kF1vNS
 
-257. https://www.youtube.com/watch?v=hQXGvpDaQsk&t=1s — рекордов: 4
+258. https://www.youtube.com/watch?v=hQXGvpDaQsk&t=1s — рекордов: 4
      #601 Catalyze — 100%  miozento (id 23962) [accepted]  https://www.youtube.com/watch?v=hQXGvpDaQsk&t=1s
      #710 Quantum Processing — 100%  miozento (id 23962) [accepted]  https://www.youtube.com/watch?v=hQXGvpDaQsk&t=1s
      #921 Carnage Mode — 100%  miozento (id 23962) [accepted]  https://www.youtube.com/watch?v=hQXGvpDaQsk&t=1s
      #1100 Bloodbath — 100%  miozento (id 23962) [accepted]  https://www.youtube.com/watch?v=hQXGvpDaQsk&t=1s
 
-258. https://youtu.be/hMrH9EY0_ik?si=zAjZ9TG1o0lTRfMA — рекордов: 4
+259. https://youtu.be/hMrH9EY0_ik?si=zAjZ9TG1o0lTRfMA — рекордов: 4
      #601 Catalyze — 100%  Sl1ch (id 7349) [accepted]  https://youtu.be/hMrH9EY0_ik?si=zAjZ9TG1o0lTRfMA
      #1100 Bloodbath — 100%  Sl1ch (id 7349) [accepted]  https://youtu.be/hMrH9EY0_ik?si=tWTrmJwZLwgY4S9m
      #1225 Eternal Dreams — 100%  Sl1ch (id 7349) [accepted]  https://youtu.be/hMrH9EY0_ik?si=zAjZ9TG1o0lTRfMA
      #1650 HyperSonic — 100%  Sl1ch (id 7349) [accepted]  https://youtu.be/hMrH9EY0_ik?si=zAjZ9TG1o0lTRfMA
 
-259. https://www.youtube.com/watch?v=9SWJwlf_WlM — рекордов: 2
+260. https://www.youtube.com/watch?v=9SWJwlf_WlM — рекордов: 2
      #601 Catalyze — 100%  Pulsarishko (id 8166) [accepted]  https://www.youtube.com/watch?v=9SWJwlf_WlM
      #629 ZAPHKIEL — 100%  Pulsarishko (id 8166) [accepted]  https://www.youtube.com/watch?v=9SWJwlf_WlM
 
-260. https://youtu.be/hzyClGimc4A — рекордов: 2
+261. https://youtu.be/hzyClGimc4A — рекордов: 2
      #601 Catalyze — 100%  yomayoCB (id 22961) [accepted]  https://youtu.be/hzyClGimc4A
      #1784 Wavetrip — 100%  yomayoCB (id 22961) [accepted]  https://youtu.be/hzyClGimc4A
 
-261. https://youtu.be/LCAzqCgspu8?si=Y5ZYkVrXtLRmlOoy — рекордов: 2
+262. https://youtu.be/LCAzqCgspu8?si=Y5ZYkVrXtLRmlOoy — рекордов: 2
      #601 Catalyze — 100%  temnozor (id 26684) [waiting]  https://youtu.be/LCAzqCgspu8?si=Y5ZYkVrXtLRmlOoy
      #1100 Bloodbath — 100%  temnozor (id 26684) [accepted]  https://youtu.be/LCAzqCgspu8?si=Y5ZYkVrXtLRmlOoy
 
-262. https://www.youtube.com/watch?v=2PpEvoc5QsM — рекордов: 2
+263. https://www.youtube.com/watch?v=2PpEvoc5QsM — рекордов: 2
      #603 Lucid Chaos — 100%  tayrr (id 14293) [accepted]  https://www.youtube.com/watch?v=2PpEvoc5QsM
      #1278 Concaved Memories — 100%  tayrr (id 14293) [accepted]  https://www.youtube.com/watch?v=2PpEvoc5QsM
 
-263. https://www.youtube.com/watch?v=gLKJuDRwDJs — рекордов: 2
+264. https://www.youtube.com/watch?v=gLKJuDRwDJs — рекордов: 2
      #607 Paroxysm — 100%  Mohib faisal (id 14122) [accepted]  https://www.youtube.com/watch?v=gLKJuDRwDJs
      #607 Paroxysm — 100%  HappyMoby (id 32594) [accepted]  https://www.youtube.com/watch?v=gLKJuDRwDJs
 
-264. https://youtu.be/pUuoCmlC1Uw?si=_1BSq1wliUZOCmB6 — рекордов: 2
+265. https://youtu.be/pUuoCmlC1Uw?si=_1BSq1wliUZOCmB6 — рекордов: 2
      #610 Autumn — 100%  Mansotaro (id 24093) [accepted]  https://youtu.be/pUuoCmlC1Uw?si=_1BSq1wliUZOCmB6
      #1404 Thoughtless Space  — 100%  Mansotaro (id 24093) [accepted]  https://youtu.be/pUuoCmlC1Uw?si=_1BSq1wliUZOCmB6
 
-265. https://youtu.be/9l7Q5GeZ4os?si=2Ys2a3vfbVn3ZCWV — рекордов: 2
+266. https://youtu.be/9l7Q5GeZ4os?si=2Ys2a3vfbVn3ZCWV — рекордов: 2
      #614 Thunderzone — 100%  lovemycorpse (id 6090) [accepted]  https://youtu.be/9l7Q5GeZ4os?si=2Ys2a3vfbVn3ZCWV
      #1009 SUPERMAYOHATECLUB — 100%  lovemycorpse (id 6090) [accepted]  https://youtu.be/9l7Q5GeZ4os?si=2Ys2a3vfbVn3ZCWV
 
-266. https://youtu.be/CauXtkucArk — рекордов: 8
+267. https://youtu.be/CauXtkucArk — рекордов: 8
      #618 Lateral Myst — 100%  Zlonik (id 4964) [accepted]  https://youtu.be/CauXtkucArk
      #644 FALLING — 100%  Zlonik (id 4964) [accepted]  https://youtu.be/CauXtkucArk
      #970 Sakupen Hell — 100%  Zlonik (id 4964) [accepted]  https://youtu.be/CauXtkucArk
@@ -1394,41 +1400,41 @@
      #1683 Sweater Weather — 100%  Zlonik (id 4964) [accepted]  https://youtu.be/CauXtkucArk
      #1747 BRUTAL — 100%  Zlonik (id 4964) [accepted]  https://youtu.be/CauXtkucArk
 
-267. https://www.youtube.com/watch?v=WnDA_mUauzg — рекордов: 4
+268. https://www.youtube.com/watch?v=WnDA_mUauzg — рекордов: 4
      #627 TheCinnyBun — 100%  edduh (id 15972) [accepted]  https://www.youtube.com/watch?v=WnDA_mUauzg
      #1546 Volume — 100%  edduh (id 15972) [accepted]  https://www.youtube.com/watch?v=WnDA_mUauzg
      #1612 Uprise — 100%  edduh (id 15972) [accepted]  https://www.youtube.com/watch?v=WnDA_mUauzg
      #1759 Azurite — 100%  edduh (id 15972) [accepted]  https://www.youtube.com/watch?v=WnDA_mUauzg
 
-268. https://www.youtube.com/watch?v=2_4vNB0UY6U — рекордов: 2
+269. https://www.youtube.com/watch?v=2_4vNB0UY6U — рекордов: 2
      #629 ZAPHKIEL — 100%  luminovsky (id 3685) [accepted]  https://www.youtube.com/watch?v=2_4vNB0UY6U
      #629 ZAPHKIEL — 100%  Yikes (id 15110) [accepted]  https://www.youtube.com/watch?v=2_4vNB0UY6U
 
-269. https://youtu.be/br6OuyPHRHs?si=LXAulOY6B1-cbeLK — рекордов: 2
+270. https://youtu.be/br6OuyPHRHs?si=LXAulOY6B1-cbeLK — рекордов: 2
      #632 very rusty pipeline — 100%  cr1stal (id 1491) [accepted]  https://youtu.be/br6OuyPHRHs?si=LXAulOY6B1-cbeLK
      #979 Abandoned — 100%  cr1stal (id 1491) [accepted]  https://youtu.be/br6OuyPHRHs?si=7937m-RCnswzCMhO
 
-270. https://www.youtube.com/watch?v=8clLdCyuHek — рекордов: 2
+271. https://www.youtube.com/watch?v=8clLdCyuHek — рекордов: 2
      #633 Digital Descent — 100%  Doggie (id 16572) [accepted]  https://www.youtube.com/watch?v=8clLdCyuHek
      #712 Artificial Ascent — 100%  Doggie (id 16572) [accepted]  https://www.youtube.com/watch?v=8clLdCyuHek
 
-271. https://youtu.be/koUQ7zIqaLg?si=3qQ2XMwmH-XtAvfB — рекордов: 2
+272. https://youtu.be/koUQ7zIqaLg?si=3qQ2XMwmH-XtAvfB — рекордов: 2
      #633 Digital Descent — 100%  ChaseGD (id 64457) [accepted]  https://youtu.be/koUQ7zIqaLg?si=3qQ2XMwmH-XtAvfB
      #633 Digital Descent — 100%  chaseqwe (id 34866) [accepted]  https://youtu.be/koUQ7zIqaLg?si=hQbl1y6iwmNqt6h8
 
-272. https://youtu.be/24B7vxJXXTE?si=mTRORED-d94wEJ3R&t=268 — рекордов: 3
+273. https://youtu.be/24B7vxJXXTE?si=mTRORED-d94wEJ3R&t=268 — рекордов: 3
      #633 Digital Descent — 100%  LinRay (id 7396) [accepted]  https://youtu.be/24B7vxJXXTE?si=mTRORED-d94wEJ3R&t=268
      #870 ErebuS — 100%  LinRay (id 7396) [accepted]  https://youtu.be/24B7vxJXXTE?si=Tw3dXJCN05tRvbmN&t=189
      #1867 rauchkammer — 100%  LinRay (id 7396) [accepted]  https://youtu.be/24B7vxJXXTE?si=PbDhwejDhPYrnOSq&t=137
 
-273. https://www.youtube.com/watch?v=ZxNjUmLvPsA — рекордов: 5
+274. https://www.youtube.com/watch?v=ZxNjUmLvPsA — рекордов: 5
      #637 RGB — 100%  Toxik Blaze (id 20198) [accepted]  https://www.youtube.com/watch?v=ZxNjUmLvPsA
      #650 Delta Interface — 100%  Toxik Blaze (id 20198) [accepted]  https://www.youtube.com/watch?v=ZxNjUmLvPsA
      #1520 Deception Dive — 100%  Toxik Blaze (id 20198) [accepted]  https://www.youtube.com/watch?v=ZxNjUmLvPsA
      #1698 AcropoliX — 100%  Toxik Blaze (id 20198) [accepted]  https://www.youtube.com/watch?v=ZxNjUmLvPsA
      #1822 Proteus — 100%  Toxik Blaze (id 20198) [accepted]  https://www.youtube.com/watch?v=ZxNjUmLvPsA
 
-274. https://www.youtube.com/watch?v=krNy3xxa3IE — рекордов: 28
+275. https://www.youtube.com/watch?v=krNy3xxa3IE — рекордов: 28
      #637 RGB — 100%  TheRealB3Rk (id 37232) [waiting]  https://www.youtube.com/watch?v=krNy3xxa3IE
      #752 MISFIRE — 100%  TheRealB3Rk (id 37232) [waiting]  https://www.youtube.com/watch?v=krNy3xxa3IE
      #763 Ethereal Artifice — 100%  TheRealB3Rk (id 37232) [waiting]  https://www.youtube.com/watch?v=krNy3xxa3IE
@@ -1458,26 +1464,26 @@
      #1873 TAURINE — 100%  TheRealB3Rk (id 37232) [waiting]  https://www.youtube.com/watch?v=krNy3xxa3IE
      #1878 Spectral Tentation — 100%  TheRealB3Rk (id 37232) [waiting]  https://www.youtube.com/watch?v=krNy3xxa3IE
 
-275. https://www.youtube.com/watch?v=ZXEC9LL3rCQ — рекордов: 2
+276. https://www.youtube.com/watch?v=ZXEC9LL3rCQ — рекордов: 2
      #645 Omicron — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=ZXEC9LL3rCQ
      #961 Betrayal of Fate — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=ZXEC9LL3rCQ
 
-276. https://www.youtube.com/watch?v=zsSpN5KMdC8 — рекордов: 2
+277. https://www.youtube.com/watch?v=zsSpN5KMdC8 — рекордов: 2
      #645 Omicron — 100%  WicHo (id 14979) [accepted]  https://www.youtube.com/watch?v=zsSpN5KMdC8
      #645 Omicron — 100%  WIL (id 13784) [accepted]  https://www.youtube.com/watch?v=zsSpN5KMdC8
 
-277. https://www.youtube.com/watch?v=OxWzIdcU5W4 — рекордов: 3
+278. https://www.youtube.com/watch?v=OxWzIdcU5W4 — рекордов: 3
      #645 Omicron — 100%  Zamasu (id 16564) [accepted]  https://www.youtube.com/watch?v=OxWzIdcU5W4
      #694 Aesthetic — 100%  Zamasu (id 16564) [accepted]  https://www.youtube.com/watch?v=OxWzIdcU5W4
      #712 Artificial Ascent — 100%  Zamasu (id 16564) [accepted]  https://www.youtube.com/watch?v=OxWzIdcU5W4
 
-278. https://www.youtube.com/watch?v=iXBwjxFQmDI — рекордов: 4
+279. https://www.youtube.com/watch?v=iXBwjxFQmDI — рекордов: 4
      #647 Stalemate Redux — 100%  saiyomi (id 6350) [accepted]  https://www.youtube.com/watch?v=iXBwjxFQmDI
      #1732 Me Lin A — 100%  saiyomi (id 6350) [accepted]  https://www.youtube.com/watch?v=iXBwjxFQmDI
      #1859 Lin Anya — 100%  saiyomi (id 6350) [accepted]  https://www.youtube.com/watch?v=iXBwjxFQmDI
      #1872 DoraNeDura — 100%  saiyomi (id 6350) [accepted]  https://www.youtube.com/watch?v=iXBwjxFQmDI
 
-279. https://youtu.be/W2kHAAJwrPY?si=WAjfeu9qu09T5Qc6 — рекордов: 10
+280. https://youtu.be/W2kHAAJwrPY?si=WAjfeu9qu09T5Qc6 — рекордов: 10
      #647 Stalemate Redux — 100%  Vikings (id 14220) [accepted]  https://youtu.be/W2kHAAJwrPY?si=WAjfeu9qu09T5Qc6
      #652 vaenstep — 100%  Vikings (id 14220) [accepted]  https://youtu.be/W2kHAAJwrPY?si=WAjfeu9qu09T5Qc6
      #734 Void Wave — 100%  Vikings (id 14220) [accepted]  https://youtu.be/W2kHAAJwrPY?si=WAjfeu9qu09T5Qc6
@@ -1489,19 +1495,19 @@
      #1338 SL8O — 100%  Vikings (id 14220) [accepted]  https://youtu.be/W2kHAAJwrPY?si=WAjfeu9qu09T5Qc6
      #1349 Recrystallize — 100%  Vikings (id 14220) [accepted]  https://youtu.be/W2kHAAJwrPY?si=WAjfeu9qu09T5Qc6
 
-280. https://www.youtube.com/watch?v=AbrssedbrXI — рекордов: 2
+281. https://www.youtube.com/watch?v=AbrssedbrXI — рекордов: 2
      #647 Stalemate Redux — 100%  1kartoshka123 (id 17802) [accepted]  https://www.youtube.com/watch?v=AbrssedbrXI
      #647 Stalemate Redux — 100%  1kartoshka1 (id 3428) [accepted]  https://www.youtube.com/watch?v=AbrssedbrXI
 
-281. https://www.youtube.com/watch?v=hX5_CkPcdMw?si=0EYWlsg17NuNLYbC — рекордов: 2
+282. https://www.youtube.com/watch?v=hX5_CkPcdMw?si=0EYWlsg17NuNLYbC — рекордов: 2
      #650 Delta Interface — 100%  Doggie (id 16572) [accepted]  https://www.youtube.com/watch?v=hX5_CkPcdMw?si=0EYWlsg17NuNLYbC
      #1205 Sigma Interface — 100%  Doggie (id 16572) [accepted]  https://www.youtube.com/watch?v=hX5_CkPcdMw?si=0EYWlsg17NuNLYbC
 
-282. https://www.youtube.com/watch?v=zfXGAAbdgqM — рекордов: 2
+283. https://www.youtube.com/watch?v=zfXGAAbdgqM — рекордов: 2
      #650 Delta Interface — 100%  MAXER GD (id 3697) [accepted]  https://www.youtube.com/watch?v=zfXGAAbdgqM
      #1205 Sigma Interface — 100%  MAXER GD (id 3697) [accepted]  https://www.youtube.com/watch?v=zfXGAAbdgqM
 
-283. https://youtu.be/BTjVohDiyxE?t=1148 — рекордов: 11
+284. https://youtu.be/BTjVohDiyxE?t=1148 — рекордов: 11
      #650 Delta Interface — 100%  quivie (id 4221) [accepted]  https://youtu.be/BTjVohDiyxE?t=1148
      #952 Tenth Circle — 100%  quivie (id 4221) [accepted]  https://youtu.be/BTjVohDiyxE?t=915
      #1044 Astrophobia — 100%  quivie (id 4221) [accepted]  https://youtu.be/BTjVohDiyxE?t=1032
@@ -1514,7 +1520,7 @@
      #1758 Make It Drop — 100%  quivie (id 4221) [accepted]  https://www.youtube.com/watch?v=BTjVohDiyxE
      #1759 Azurite — 100%  quivie (id 4221) [accepted]  https://youtu.be/BTjVohDiyxE?t=356
 
-284. https://www.youtube.com/watch?v=kPvUbYwIQV8 — рекордов: 8
+285. https://www.youtube.com/watch?v=kPvUbYwIQV8 — рекордов: 8
      #650 Delta Interface — 100%  gmdjackson (id 16749) [accepted]  https://www.youtube.com/watch?v=kPvUbYwIQV8
      #721 rosedynamix — 100%  gmdjackson (id 16749) [accepted]  https://www.youtube.com/watch?v=kPvUbYwIQV8
      #787 Hyper Paradox — 100%  gmdjackson (id 16749) [accepted]  https://www.youtube.com/watch?v=kPvUbYwIQV8
@@ -1524,7 +1530,7 @@
      #1650 HyperSonic — 100%  gmdjackson (id 16749) [accepted]  https://www.youtube.com/watch?v=kPvUbYwIQV8
      #1725 Dark Odyssey — 100%  gmdjackson (id 16749) [accepted]  https://www.youtube.com/watch?v=kPvUbYwIQV8
 
-285. https://www.youtube.com/watch?v=zWPdUcUbDQE — рекордов: 14
+286. https://www.youtube.com/watch?v=zWPdUcUbDQE — рекордов: 14
      #650 Delta Interface — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zWPdUcUbDQE
      #986 Carcano — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zWPdUcUbDQE
      #1091 Shinigami — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zWPdUcUbDQE
@@ -1540,7 +1546,7 @@
      #1877 Leyak — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zWPdUcUbDQE
      #1878 Spectral Tentation — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zWPdUcUbDQE
 
-286. https://www.youtube.com/watch?v=jlKPBWKlTGs&t=333s — рекордов: 10
+287. https://www.youtube.com/watch?v=jlKPBWKlTGs&t=333s — рекордов: 10
      #652 vaenstep — 100%  clubflocked (id 8973) [accepted]  https://www.youtube.com/watch?v=jlKPBWKlTGs&t=333s
      #906 Begin — 100%  clubflocked (id 8973) [accepted]  https://www.youtube.com/watch?v=jlKPBWKlTGs&t=333s
      #959 STRAIN — 100%  clubflocked (id 8973) [accepted]  https://www.youtube.com/watch?v=jlKPBWKlTGs&t=333s
@@ -1552,7 +1558,7 @@
      #1115 i hate renn — 100%  clubflocked (id 8973) [accepted]  https://youtu.be/jlKPBWKlTGs?si=rkxR5-7o0TI9VJFL
      #1625 Fun Friday — 100%  clubflocked (id 8973) [accepted]  https://www.youtube.com/watch?v=jlKPBWKlTGs&t=333s
 
-287. https://youtu.be/itl1FPRi8Rk?si=CHUClEhyTU5FtUgc — рекордов: 31
+288. https://youtu.be/itl1FPRi8Rk?si=CHUClEhyTU5FtUgc — рекордов: 31
      #652 vaenstep — 100%  bunvee (id 14699) [accepted]  https://youtu.be/itl1FPRi8Rk?si=CHUClEhyTU5FtUgc
      #733 Yuh — 100%  bunvee (id 14699) [accepted]  https://youtu.be/itl1FPRi8Rk?si=CHUClEhyTU5FtUgc
      #864 hot rod — 100%  bunvee (id 14699) [accepted]  https://youtu.be/itl1FPRi8Rk?si=CHUClEhyTU5FtUgc
@@ -1585,7 +1591,7 @@
      #1802 Prismatic — 100%  bunvee (id 14699) [accepted]  https://youtu.be/itl1FPRi8Rk?si=CHUClEhyTU5FtUgc
      #1833 Precipitance — 100%  bunvee (id 14699) [accepted]  https://youtu.be/itl1FPRi8Rk?si=CHUClEhyTU5FtUgc
 
-288. https://www.youtube.com/watch?v=Hmz7vfhyWIQ — рекордов: 8
+289. https://www.youtube.com/watch?v=Hmz7vfhyWIQ — рекордов: 8
      #655 Shiranai — 100%  BanAffect (id 7061) [accepted]  https://www.youtube.com/watch?v=Hmz7vfhyWIQ
      #812 Dolos — 100%  BanAffect (id 7061) [accepted]  https://www.youtube.com/watch?v=Hmz7vfhyWIQ
      #822 milo — 100%  BanAffect (id 7061) [accepted]  https://www.youtube.com/watch?v=Hmz7vfhyWIQ
@@ -1595,7 +1601,7 @@
      #1520 Deception Dive — 100%  BanAffect (id 7061) [accepted]  https://www.youtube.com/watch?v=Hmz7vfhyWIQ
      #1833 Precipitance — 100%  BanAffect (id 7061) [accepted]  https://www.youtube.com/watch?v=Hmz7vfhyWIQ
 
-289. https://www.youtube.com/watch?v=0SuwFn-lGWA — рекордов: 22
+290. https://www.youtube.com/watch?v=0SuwFn-lGWA — рекордов: 22
      #656 Step To Hell — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=0SuwFn-lGWA
      #699 Missing Benefits — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=0SuwFn-lGWA
      #740 Bass Cave — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=0SuwFn-lGWA
@@ -1619,7 +1625,7 @@
      #1729 Brimtanic Paradise — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=0SuwFn-lGWA
      #1753 Doop — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=0SuwFn-lGWA
 
-290. https://www.youtube.com/watch?v=OGSp89spJOs — рекордов: 8
+291. https://www.youtube.com/watch?v=OGSp89spJOs — рекордов: 8
      #665 Demonicat — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=OGSp89spJOs
      #716 BBBBBBBBBBBBBBBBBBBB — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=OGSp89spJOs
      #778 Hatred — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=OGSp89spJOs
@@ -1629,41 +1635,41 @@
      #1418 Under lavaland — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=OGSp89spJOs
      #1828 Red World — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=OGSp89spJOs
 
-291. https://www.youtube.com/watch?v=_asNcZDKgyE — рекордов: 2
+292. https://www.youtube.com/watch?v=_asNcZDKgyE — рекордов: 2
      #672 Killbot — 100%  kirtricky (id 14653) [accepted]  https://www.youtube.com/watch?v=_asNcZDKgyE
      #672 Killbot — 100%  zuprenix (id 14713) [accepted]  https://www.youtube.com/watch?v=_asNcZDKgyE
 
-292. https://youtu.be/NdsCikfpNkU?is=ZjVfcQCZ9_XpXN37 — рекордов: 2
+293. https://youtu.be/NdsCikfpNkU?is=ZjVfcQCZ9_XpXN37 — рекордов: 2
      #672 Killbot — 100%  Andromeda0022 (id 43770) [accepted]  https://youtu.be/NdsCikfpNkU?is=ZjVfcQCZ9_XpXN37
      #1759 Azurite — 100%  Andromeda0022 (id 43770) [accepted]  https://youtu.be/NdsCikfpNkU?is=ZjVfcQCZ9_XpXN37
 
-293. https://www.youtube.com/watch?v=tE8ED0m6SEM — рекордов: 2
+294. https://www.youtube.com/watch?v=tE8ED0m6SEM — рекордов: 2
      #674 Phonk Town — 100%  Marvi (id 15074) [accepted]  https://www.youtube.com/watch?v=tE8ED0m6SEM
      #674 Phonk Town — 100%  MarviGMD (id 6549) [accepted]  https://www.youtube.com/watch?v=tE8ED0m6SEM
 
-294. https://youtu.be/fQs50kcT_Og — рекордов: 2
+295. https://youtu.be/fQs50kcT_Og — рекордов: 2
      #678 Stereo Extremeness — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/fQs50kcT_Og
      #1821 Ion — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/fQs50kcT_Og
 
-295. https://www.youtube.com/watch?v=xMOcT9bLekQ?si=vqykJafkLAvBlHBN — рекордов: 4
+296. https://www.youtube.com/watch?v=xMOcT9bLekQ?si=vqykJafkLAvBlHBN — рекордов: 4
      #679 Low Death — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=xMOcT9bLekQ?si=vqykJafkLAvBlHBN
      #1402 Draco Meteor — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=xMOcT9bLekQ?si=vqykJafkLAvBlHBN
      #1617 Allegiance — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=xMOcT9bLekQ?si=vqykJafkLAvBlHBN
      #1621 Alcatraz — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=xMOcT9bLekQ?si=vqykJafkLAvBlHBN
 
-296. https://www.youtube.com/watch?v=gwGjFcAlp-I — рекордов: 2
+297. https://www.youtube.com/watch?v=gwGjFcAlp-I — рекордов: 2
      #686 2 1 1 — 100%  daky (id 15817) [accepted]  https://www.youtube.com/watch?v=gwGjFcAlp-I
      #686 2 1 1 — 100%  IDarky (id 15199) [accepted]  https://www.youtube.com/watch?v=gwGjFcAlp-I
 
-297. https://www.youtube.com/watch?v=c4zBrekbReQ — рекордов: 2
+298. https://www.youtube.com/watch?v=c4zBrekbReQ — рекордов: 2
      #689 Xronier — 100%  lumi (id 14134) [accepted]  https://www.youtube.com/watch?v=c4zBrekbReQ
      #689 Xronier — 100%  Luminala (id 13771) [accepted]  https://www.youtube.com/watch?v=c4zBrekbReQ
 
-298. https://www.youtube.com/watch?v=YpfZNFgH0eI — рекордов: 2
+299. https://www.youtube.com/watch?v=YpfZNFgH0eI — рекордов: 2
      #692 LinuGi — 100%  ksojeweu (id 7665) [accepted]  https://www.youtube.com/watch?v=YpfZNFgH0eI
      #1766 JeonGi — 100%  ksojeweu (id 7665) [accepted]  https://youtu.be/YpfZNFgH0eI?si=qfawhzxB16zzm7BU&t=108
 
-299. https://youtu.be/K7EcmXd8ZDo?si=MCMctX3THy2QHa79 — рекордов: 6
+300. https://youtu.be/K7EcmXd8ZDo?si=MCMctX3THy2QHa79 — рекордов: 6
      #699 Missing Benefits — 100%  bunvee (id 14699) [accepted]  https://youtu.be/K7EcmXd8ZDo?si=MCMctX3THy2QHa79
      #792 Disaster Dive — 100%  bunvee (id 14699) [accepted]  https://youtu.be/K7EcmXd8ZDo?si=MCMctX3THy2QHa79
      #905 Ithacropolis — 100%  bunvee (id 14699) [accepted]  https://youtu.be/K7EcmXd8ZDo?si=MCMctX3THy2QHa79
@@ -1671,19 +1677,19 @@
      #1547 Retention — 100%  bunvee (id 14699) [accepted]  https://youtu.be/K7EcmXd8ZDo?si=MCMctX3THy2QHa79
      #1648 The Lost Existence — 100%  bunvee (id 14699) [accepted]  https://youtu.be/K7EcmXd8ZDo?si=MCMctX3THy2QHa79
 
-300. https://www.youtube.com/watch?v=Qg-9UuCaxgw — рекордов: 2
+301. https://www.youtube.com/watch?v=Qg-9UuCaxgw — рекордов: 2
      #701 The Hell Zone — 100%  exsii (id 5381) [accepted]  https://www.youtube.com/watch?v=Qg-9UuCaxgw
      #918 The Hell Inferno — 100%  exsii (id 5381) [accepted]  https://www.youtube.com/watch?v=Qg-9UuCaxgw
 
-301. https://www.youtube.com/watch?v=_0yZKczE8rU?si=48RmynoQzTLGNbSy — рекордов: 2
+302. https://www.youtube.com/watch?v=_0yZKczE8rU?si=48RmynoQzTLGNbSy — рекордов: 2
      #701 The Hell Zone — 100%  ProudGiraffe311 (id 14466) [accepted]  https://www.youtube.com/watch?v=_0yZKczE8rU?si=48RmynoQzTLGNbSy
      #815 The Hell Field — 100%  ProudGiraffe311 (id 14466) [accepted]  https://www.youtube.com/watch?v=_0yZKczE8rU?si=48RmynoQzTLGNbSy
 
-302. https://www.youtube.com/watch?v=JeDJb-Bwxr8 — рекордов: 2
+303. https://www.youtube.com/watch?v=JeDJb-Bwxr8 — рекордов: 2
      #701 The Hell Zone — 100%  Sloudy (id 6675) [accepted]  https://www.youtube.com/watch?v=JeDJb-Bwxr8
      #701 The Hell Zone — 100%  Soon (id 16117) [accepted]  https://www.youtube.com/watch?v=JeDJb-Bwxr8
 
-303. https://www.youtube.com/watch?v=RKbFzbPOSwU?si=F6bTS_cR4xF6qRyj — рекордов: 7
+304. https://www.youtube.com/watch?v=RKbFzbPOSwU?si=F6bTS_cR4xF6qRyj — рекордов: 7
      #701 The Hell Zone — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=RKbFzbPOSwU?si=F6bTS_cR4xF6qRyj
      #815 The Hell Field — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=RKbFzbPOSwU?si=F6bTS_cR4xF6qRyj
      #860 The Hell World — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=RKbFzbPOSwU?si=F6bTS_cR4xF6qRyj
@@ -1692,7 +1698,7 @@
      #1062 The Hell Bird — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=RKbFzbPOSwU?si=F6bTS_cR4xF6qRyj
      #1307 The Hell Dignity — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=RKbFzbPOSwU?si=F6bTS_cR4xF6qRyj
 
-304. https://www.youtube.com/watch?v=fdgFy4tKx6o — рекордов: 10
+305. https://www.youtube.com/watch?v=fdgFy4tKx6o — рекордов: 10
      #701 The Hell Zone — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=fdgFy4tKx6o
      #782 Berserk — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=fdgFy4tKx6o
      #804 Surge of Memories — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=fdgFy4tKx6o
@@ -1704,15 +1710,15 @@
      #935 Dimension Breaker — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=fdgFy4tKx6o
      #1230 Disentombed — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=fdgFy4tKx6o
 
-305. https://www.youtube.com/watch?v=F-TNc7-WO8g&ab_channel=Laurendi — рекордов: 2
+306. https://www.youtube.com/watch?v=F-TNc7-WO8g&ab_channel=Laurendi — рекордов: 2
      #709 Black Flag — 100%  Laurendi (id 16545) [accepted]  https://www.youtube.com/watch?v=F-TNc7-WO8g&ab_channel=Laurendi
      #709 Black Flag — 100%  laurendi222 (id 6548) [accepted]  https://www.youtube.com/watch?v=F-TNc7-WO8g
 
-306. https://www.youtube.com/watch?v=kC8ayUzi0LY&amp;t=102s — рекордов: 2
+307. https://www.youtube.com/watch?v=kC8ayUzi0LY&amp;t=102s — рекордов: 2
      #710 Quantum Processing — 100%  Vir3x (id 3719) [accepted]  https://www.youtube.com/watch?v=kC8ayUzi0LY&amp;t=102s
      #710 Quantum Processing — 100%  Virex (id 15969) [accepted]  https://www.youtube.com/watch?v=kC8ayUzi0LY
 
-307. https://youtu.be/znwVTc21fkg?si=Np6vd0ks_6RvXBSP&t=671 — рекордов: 7
+308. https://youtu.be/znwVTc21fkg?si=Np6vd0ks_6RvXBSP&t=671 — рекордов: 7
      #710 Quantum Processing — 100%  GMD ChimiChanga (id 18373) [accepted]  https://youtu.be/znwVTc21fkg?si=Np6vd0ks_6RvXBSP&t=671
      #921 Carnage Mode — 100%  GMD ChimiChanga (id 18373) [accepted]  https://youtu.be/znwVTc21fkg?si=o9ADFtdaD90ST7CU&t=472
      #1252 Ch1ll Puddy — 100%  GMD ChimiChanga (id 18373) [accepted]  https://youtu.be/znwVTc21fkg?si=F4TM-EZeqhaHHfsz&t=372
@@ -1721,23 +1727,23 @@
      #1683 Sweater Weather — 100%  GMD ChimiChanga (id 18373) [accepted]  https://youtu.be/znwVTc21fkg?si=mSUm5DhpcllfJ94b
      #1697 Bangarang — 100%  GMD ChimiChanga (id 18373) [accepted]  https://youtu.be/znwVTc21fkg?si=xc440aa5hVmR_FRr&t=188
 
-308. https://youtu.be/M72cnRQd1CY — рекордов: 2
+309. https://youtu.be/M72cnRQd1CY — рекордов: 2
      #710 Quantum Processing — 100%  PixlBTW (id 6852) [accepted]  https://youtu.be/M72cnRQd1CY
      #970 Sakupen Hell — 100%  PixlBTW (id 6852) [accepted]  https://youtu.be/M72cnRQd1CY
 
-309. https://youtu.be/diiQYBaVJGA?si=eVJ4h9rLPxFrKyn- — рекордов: 2
+310. https://youtu.be/diiQYBaVJGA?si=eVJ4h9rLPxFrKyn- — рекордов: 2
      #710 Quantum Processing — 100%  venyaq (id 24944) [accepted]  https://youtu.be/diiQYBaVJGA?si=eVJ4h9rLPxFrKyn-
      #970 Sakupen Hell — 100%  venyaq (id 24944) [accepted]  https://youtu.be/diiQYBaVJGA?si=sCrdeyaO5Vw2C-jk
 
-310. https://youtu.be/ZSslkU02e04 — рекордов: 2
+311. https://youtu.be/ZSslkU02e04 — рекордов: 2
      #710 Quantum Processing — 100%  TheAmq (id 29673) [accepted]  https://youtu.be/ZSslkU02e04
      #710 Quantum Processing — 100%  bafnuipraidu (id 55849) [accepted]  https://m.youtube.com/watch?v=ZSslkU02e04
 
-311. https://www.youtube.com/watch?v=_mhKOGJmP28 — рекордов: 2
+312. https://www.youtube.com/watch?v=_mhKOGJmP28 — рекордов: 2
      #710 Quantum Processing — 100%  lKapso (id 35494) [accepted]  https://www.youtube.com/watch?v=_mhKOGJmP28
      #710 Quantum Processing — 100%  Ikapso (id 63602) [accepted]  https://youtu.be/_mhKOGJmP28?si=Qc_fZNFm982NYy4-
 
-312. https://youtu.be/VBxZZQsehhY — рекордов: 10
+313. https://youtu.be/VBxZZQsehhY — рекордов: 10
      #710 Quantum Processing — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/VBxZZQsehhY
      #830 SubSonic — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/VBxZZQsehhY
      #853 Endless Dream — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/VBxZZQsehhY
@@ -1749,16 +1755,16 @@
      #986 Carcano — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/VBxZZQsehhY
      #1380 Red World Rebirth — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/VBxZZQsehhY
 
-313. https://www.youtube.com/live/PAj25QZtll0 — рекордов: 3
+314. https://www.youtube.com/live/PAj25QZtll0 — рекордов: 3
      #710 Quantum Processing — 100%  Vokla (id 8968) [accepted]  https://www.youtube.com/live/PAj25QZtll0
      #1564 Broken Signal — 100%  Vokla (id 8968) [accepted]  https://www.youtube.com/live/PAj25QZtll0
      #1867 rauchkammer — 100%  Vokla (id 8968) [accepted]  https://www.youtube.com/live/PAj25QZtll0
 
-314. https://youtu.be/1Zc1At6XmBY — рекордов: 2
+315. https://youtu.be/1Zc1At6XmBY — рекордов: 2
      #710 Quantum Processing — 100%  forique (id 60500) [accepted]  https://youtu.be/1Zc1At6XmBY
      #767 Auditory Breaker — 100%  forique (id 60500) [accepted]  https://youtu.be/1Zc1At6XmBY
 
-315. https://www.youtube.com/watch?v=USj614bhOPU — рекордов: 8
+316. https://www.youtube.com/watch?v=USj614bhOPU — рекордов: 8
      #710 Quantum Processing — 100%  ItzXdtty (id 25556) [accepted]  https://www.youtube.com/watch?v=USj614bhOPU
      #774 Astral Divinity — 100%  ItzXdtty (id 25556) [accepted]  https://www.youtube.com/watch?v=USj614bhOPU
      #1156 Conical Depression — 100%  ItzXdtty (id 25556) [accepted]  https://www.youtube.com/watch?v=USj614bhOPU
@@ -1768,42 +1774,42 @@
      #1822 Proteus — 100%  ItzXdtty (id 25556) [accepted]  https://www.youtube.com/watch?v=USj614bhOPU
      #1867 rauchkammer — 100%  ItzXdtty (id 25556) [accepted]  https://www.youtube.com/watch?v=USj614bhOPU
 
-316. https://youtu.be/2fVtYc5ZriM?si=nG5YNdrUFLQsOL7H — рекордов: 4
+317. https://youtu.be/2fVtYc5ZriM?si=nG5YNdrUFLQsOL7H — рекордов: 4
      #710 Quantum Processing — 100%  ilyhandro71 (id 20946) [accepted]  https://youtu.be/2fVtYc5ZriM?si=nG5YNdrUFLQsOL7H
      #970 Sakupen Hell — 100%  ilyhandro71 (id 20946) [accepted]  https://youtu.be/2fVtYc5ZriM?si=nG5YNdrUFLQsOL7H
      #1784 Wavetrip — 100%  ilyhandro71 (id 20946) [accepted]  https://youtu.be/2fVtYc5ZriM?si=nG5YNdrUFLQsOL7H
      #1828 Red World — 100%  ilyhandro71 (id 20946) [accepted]  https://youtu.be/2fVtYc5ZriM?si=nG5YNdrUFLQsOL7H
 
-317. https://www.youtube.com/watch?v=GLvDwC0odvk — рекордов: 2
+318. https://www.youtube.com/watch?v=GLvDwC0odvk — рекордов: 2
      #711 Mind Control — 100%  Xander (id 7741) [accepted]  https://www.youtube.com/watch?v=GLvDwC0odvk
      #711 Mind Control — 100%  Xander (id 7741) [accepted]  https://youtu.be/GLvDwC0odvk
 
-318. https://youtu.be/QkN7smJQQes?si=obAkQpWovknm5Ifh — рекордов: 2
+319. https://youtu.be/QkN7smJQQes?si=obAkQpWovknm5Ifh — рекордов: 2
      #711 Mind Control — 100%  ScorishaGD (id 6661) [accepted]  https://youtu.be/QkN7smJQQes?si=obAkQpWovknm5Ifh
      #1543 Crowd Control — 100%  ScorishaGD (id 6661) [accepted]  https://youtu.be/QkN7smJQQes?si=obAkQpWovknm5Ifh
 
-319. https://youtu.be/ni_MTmvgGUU — рекордов: 2
+320. https://youtu.be/ni_MTmvgGUU — рекордов: 2
      #711 Mind Control — 100%  gmdjackson (id 16749) [accepted]  https://youtu.be/ni_MTmvgGUU
      #988 gravity — 100%  gmdjackson (id 16749) [accepted]  https://youtu.be/ni_MTmvgGUU
 
-320. https://www.youtube.com/watch?v=laok-nI3-t8 — рекордов: 2
+321. https://www.youtube.com/watch?v=laok-nI3-t8 — рекордов: 2
      #712 Artificial Ascent — 100%  combi (id 14144) [accepted]  https://www.youtube.com/watch?v=laok-nI3-t8
      #712 Artificial Ascent — 100%  combi (id 14144) [accepted]  https://www.youtube.com/watch?v=laok-nI3-t8
 
-321. https://www.youtube.com/watch?v=y7PevOVbRDQ&t=1075s — рекордов: 3
+322. https://www.youtube.com/watch?v=y7PevOVbRDQ&t=1075s — рекордов: 3
      #712 Artificial Ascent — 100%  faneria (id 3606) [accepted]  https://www.youtube.com/watch?v=y7PevOVbRDQ&t=1075s
      #870 ErebuS — 100%  faneria (id 3606) [accepted]  https://www.youtube.com/watch?v=y7PevOVbRDQ&t=1075s
      #1327 Glide — 100%  faneria (id 3606) [accepted]  https://www.youtube.com/watch?v=y7PevOVbRDQ
 
-322. https://www.youtube.com/watch?v=PivXnFc_4NM — рекордов: 2
+323. https://www.youtube.com/watch?v=PivXnFc_4NM — рекордов: 2
      #712 Artificial Ascent — 100%  GDZodac (id 34524) [accepted]  https://www.youtube.com/watch?v=PivXnFc_4NM
      #712 Artificial Ascent — 100%  mythicjargon (id 60709) [accepted]  https://youtu.be/PivXnFc_4NM
 
-323. https://www.youtube.com/watch?v=iG-j4Legg5Y — рекордов: 2
+324. https://www.youtube.com/watch?v=iG-j4Legg5Y — рекордов: 2
      #716 BBBBBBBBBBBBBBBBBBBB — 100%  Crisis (id 14488) [accepted]  https://www.youtube.com/watch?v=iG-j4Legg5Y
      #1856 AAAAAAAAAAAAAAAAAAAA — 100%  Crisis (id 14488) [accepted]  https://www.youtube.com/watch?v=iG-j4Legg5Y
 
-324. https://www.youtube.com/watch?v=20zu3W7Cq3Y?si=3Y0xU9_9L-onN5Bg — рекордов: 10
+325. https://www.youtube.com/watch?v=20zu3W7Cq3Y?si=3Y0xU9_9L-onN5Bg — рекордов: 10
      #718 Glowy — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=20zu3W7Cq3Y?si=3Y0xU9_9L-onN5Bg
      #775 Balengu Vortex — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=20zu3W7Cq3Y?si=3Y0xU9_9L-onN5Bg
      #776 DMG CTRL — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=20zu3W7Cq3Y?si=3Y0xU9_9L-onN5Bg
@@ -1815,67 +1821,67 @@
      #1524 Reanimate — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=20zu3W7Cq3Y?si=3Y0xU9_9L-onN5Bg
      #1779 Neon Guts — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=20zu3W7Cq3Y?si=3Y0xU9_9L-onN5Bg
 
-325. https://youtu.be/McVBdf2bRDU?si=LKClbvFvk58L-CoR — рекордов: 4
+326. https://youtu.be/McVBdf2bRDU?si=LKClbvFvk58L-CoR — рекордов: 4
      #724 luvmeonce — 100%  raw857 (id 31245) [accepted]  https://youtu.be/McVBdf2bRDU?si=LKClbvFvk58L-CoR
      #787 Hyper Paradox — 100%  raw857 (id 31245) [accepted]  https://youtu.be/McVBdf2bRDU?si=LKClbvFvk58L-CoR
      #895 Microsoft DriveThru — 100%  raw857 (id 31245) [accepted]  https://youtu.be/McVBdf2bRDU?si=LKClbvFvk58L-CoR
      #954 come as you are — 100%  raw857 (id 31245) [accepted]  https://youtu.be/McVBdf2bRDU?si=LKClbvFvk58L-CoR
 
-326. https://www.youtube.com/watch?v=f9B8n_dS9ag?si=Gess-AxMdLZEnnzA — рекордов: 3
+327. https://www.youtube.com/watch?v=f9B8n_dS9ag?si=Gess-AxMdLZEnnzA — рекордов: 3
      #733 Yuh — 100%  CringyDylan (id 13709) [accepted]  https://www.youtube.com/watch?v=f9B8n_dS9ag?si=Gess-AxMdLZEnnzA
      #1075 Prismatic Haze — 100%  CringyDylan (id 13709) [accepted]  https://www.youtube.com/watch?v=f9B8n_dS9ag?si=Gess-AxMdLZEnnzA
      #1418 Under lavaland — 100%  CringyDylan (id 13709) [accepted]  https://www.youtube.com/watch?v=f9B8n_dS9ag?si=Gess-AxMdLZEnnzA
 
-327. https://youtu.be/X8gtFqqkg1o?t=636&si=7F0lhsAx4HGWIbjr — рекордов: 4
+328. https://youtu.be/X8gtFqqkg1o?t=636&si=7F0lhsAx4HGWIbjr — рекордов: 4
      #733 Yuh — 100%  S1deVile (id 6954) [accepted]  https://youtu.be/X8gtFqqkg1o?t=636&si=7F0lhsAx4HGWIbjr
      #995 WcropoliX — 100%  S1deVile (id 6954) [accepted]  https://youtu.be/X8gtFqqkg1o?t=480&si=A5wLsNGHXcjxKwDW
      #1575 Acrozis — 100%  S1deVile (id 6954) [accepted]  https://youtu.be/X8gtFqqkg1o?t=125&si=h_epZb7O9HqjN2fh
      #1670 Robi — 100%  S1deVile (id 6954) [accepted]  https://youtu.be/X8gtFqqkg1o?t=291&si=oCiLaGFqsaC5XDZk
 
-328. https://www.youtube.com/watch?v=duB2erj_Vow&list=PL296So908XiweFSBWY-QYddsXDuQot-a-&index=32 — рекордов: 2
+329. https://www.youtube.com/watch?v=duB2erj_Vow&list=PL296So908XiweFSBWY-QYddsXDuQot-a-&index=32 — рекордов: 2
      #734 Void Wave — 100%  Swooker (id 14465) [accepted]  https://www.youtube.com/watch?v=duB2erj_Vow&list=PL296So908XiweFSBWY-QYddsXDuQot-a-&index=32
      #767 Auditory Breaker — 100%  Swooker (id 14465) [accepted]  https://www.youtube.com/watch?v=duB2erj_Vow&list=PL296So908XiweFSBWY-QYddsXDuQot-a-&index=32
 
-329. https://www.youtube.com/watch?v=LL4UPtEyfDE?si=vxMQHd1AYMyVvbjp — рекордов: 4
+330. https://www.youtube.com/watch?v=LL4UPtEyfDE?si=vxMQHd1AYMyVvbjp — рекордов: 4
      #734 Void Wave — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=LL4UPtEyfDE?si=vxMQHd1AYMyVvbjp
      #970 Sakupen Hell — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=LL4UPtEyfDE?si=vxMQHd1AYMyVvbjp
      #973 Ruler of Everything — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=LL4UPtEyfDE?si=vxMQHd1AYMyVvbjp
      #1279 Wind Storm — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=LL4UPtEyfDE?si=vxMQHd1AYMyVvbjp
 
-330. https://www.youtube.com/watch?v=lsT5TjQ1Ubc — рекордов: 2
+331. https://www.youtube.com/watch?v=lsT5TjQ1Ubc — рекордов: 2
      #738 Black Blizzard — 100%  Colorbolt (id 15943) [accepted]  https://www.youtube.com/watch?v=lsT5TjQ1Ubc
      #738 Black Blizzard — 100%  KrmaL (id 14046) [accepted]  https://www.youtube.com/watch?v=lsT5TjQ1Ubc
 
-331. https://www.youtube.com/watch?v=-S52HVJAfrY — рекордов: 2
+332. https://www.youtube.com/watch?v=-S52HVJAfrY — рекордов: 2
      #738 Black Blizzard — 100%  MadIThink (id 13714) [accepted]  https://www.youtube.com/watch?v=-S52HVJAfrY
      #738 Black Blizzard — 100%  MadlThink (id 16081) [accepted]  https://www.youtube.com/watch?v=-S52HVJAfrY
 
-332. https://www.youtube.com/watch?v=52c1WZcPFO4 — рекордов: 2
+333. https://www.youtube.com/watch?v=52c1WZcPFO4 — рекордов: 2
      #738 Black Blizzard — 100%  Pronek (id 156) [accepted]  https://www.youtube.com/watch?v=52c1WZcPFO4
      #738 Black Blizzard — 100%  ProneklolGG (id 15139) [accepted]  https://www.youtube.com/watch?v=52c1WZcPFO4
 
-333. https://www.youtube.com/watch?v=ecHNbSLIO7s — рекордов: 2
+334. https://www.youtube.com/watch?v=ecHNbSLIO7s — рекордов: 2
      #738 Black Blizzard — 100%  GDZodac (id 34524) [accepted]  https://www.youtube.com/watch?v=ecHNbSLIO7s
      #738 Black Blizzard — 100%  mythicjargon (id 60709) [accepted]  https://www.youtube.com/watch?v=ecHNbSLIO7s
 
-334. https://www.youtube.com/watch?v=kRXqTIKarDs — рекордов: 2
+335. https://www.youtube.com/watch?v=kRXqTIKarDs — рекордов: 2
      #738 Black Blizzard — 100%  lKapso (id 35494) [accepted]  https://www.youtube.com/watch?v=kRXqTIKarDs
      #738 Black Blizzard — 100%  Ikapso (id 63602) [accepted]  https://youtu.be/kRXqTIKarDs?si=Plq3Sn1iI2IV-qxT
 
-335. https://youtu.be/h2AGKRfKVKA?si=GkSBxmbvYyZhy-Iy — рекордов: 2
+336. https://youtu.be/h2AGKRfKVKA?si=GkSBxmbvYyZhy-Iy — рекордов: 2
      #738 Black Blizzard — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/h2AGKRfKVKA?si=GkSBxmbvYyZhy-Iy
      #1869 Gunslinga Corridor — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/h2AGKRfKVKA?si=GkSBxmbvYyZhy-Iy
 
-336. https://youtu.be/2NRBtx38Byo?is=X2SUmbpcZ6kseZMz — рекордов: 2
+337. https://youtu.be/2NRBtx38Byo?is=X2SUmbpcZ6kseZMz — рекордов: 2
      #738 Black Blizzard — 100%  Hlent16 (id 56095) [accepted]  https://youtu.be/2NRBtx38Byo?is=X2SUmbpcZ6kseZMz
      #738 Black Blizzard — 100%  hlent (id 24386) [accepted]  https://youtu.be/2NRBtx38Byo?is=PfLfNdoU2kMAeez5
 
-337. https://youtu.be/ql8jQh36KMM?is=gzT7G9RIxdqDG07d — рекордов: 3
+338. https://youtu.be/ql8jQh36KMM?is=gzT7G9RIxdqDG07d — рекордов: 3
      #738 Black Blizzard — 100%  Quashix (id 29751) [accepted]  https://youtu.be/ql8jQh36KMM?is=gzT7G9RIxdqDG07d
      #1135 aftermath — 100%  Quashix (id 29751) [accepted]  https://youtu.be/ql8jQh36KMM?is=gzT7G9RIxdqDG07d
      #1167 angel — 100%  Quashix (id 29751) [waiting]  https://youtu.be/ql8jQh36KMM?is=gzT7G9RIxdqDG07d
 
-338. https://youtu.be/a84yw_ybvjs — рекордов: 6
+339. https://youtu.be/a84yw_ybvjs — рекордов: 6
      #738 Black Blizzard — 100%  Meeposick (id 24027) [accepted]  https://youtu.be/a84yw_ybvjs
      #1341 NecropoliX — 100%  Meeposick (id 24027) [accepted]  https://youtu.be/a84yw_ybvjs
      #1683 Sweater Weather — 100%  Meeposick (id 24027) [accepted]  https://youtu.be/a84yw_ybvjs
@@ -1883,34 +1889,34 @@
      #1834 Acu — 100%  Meeposick (id 24027) [accepted]  https://youtu.be/a84yw_ybvjs
      #1879 MY SONG — 100%  Meeposick (id 24027) [accepted]  https://youtu.be/a84yw_ybvjs
 
-339. https://www.youtube.com/watch?v=MxzVpHbF63M — рекордов: 2
+340. https://www.youtube.com/watch?v=MxzVpHbF63M — рекордов: 2
      #738 Black Blizzard — 100%  CrystalOnSumCrack (id 60068) [waiting]  https://www.youtube.com/watch?v=MxzVpHbF63M
      #1100 Bloodbath — 100%  CrystalOnSumCrack (id 60068) [accepted]  https://www.youtube.com/watch?v=MxzVpHbF63M
 
-340. https://www.youtube.com/watch?v=ur34HwxsLQQ&ab_channel=Laurendi — рекордов: 2
+341. https://www.youtube.com/watch?v=ur34HwxsLQQ&ab_channel=Laurendi — рекордов: 2
      #742 Never Beat It — 100%  Laurendi (id 16545) [accepted]  https://www.youtube.com/watch?v=ur34HwxsLQQ&ab_channel=Laurendi
      #742 Never Beat It — 100%  laurendi222 (id 6548) [accepted]  https://www.youtube.com/watch?v=ur34HwxsLQQ
 
-341. https://www.youtube.com/watch?v=Xjnx_M8kw98 — рекордов: 2
+342. https://www.youtube.com/watch?v=Xjnx_M8kw98 — рекордов: 2
      #742 Never Beat It — 100%  RG (id 14234) [accepted]  https://www.youtube.com/watch?v=Xjnx_M8kw98
      #742 Never Beat It — 100%  RG123456789 (id 15117) [accepted]  https://www.youtube.com/watch?v=Xjnx_M8kw98
 
-342. https://www.youtube.com/watch?v=-iXZoWDawnY — рекордов: 2
+343. https://www.youtube.com/watch?v=-iXZoWDawnY — рекордов: 2
      #748 distraught — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=-iXZoWDawnY
      #1402 Draco Meteor — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=-iXZoWDawnY
 
-343. https://www.youtube.com/watch?v=jp8ijb2E2p4?si=-FJ1y1wNnNOAty4q — рекордов: 4
+344. https://www.youtube.com/watch?v=jp8ijb2E2p4?si=-FJ1y1wNnNOAty4q — рекордов: 4
      #748 distraught — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=-FJ1y1wNnNOAty4q
      #1483 Shukufuku — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=-FJ1y1wNnNOAty4q
      #1587 Voided — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=-FJ1y1wNnNOAty4q
      #1591 Marlboro reds — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=-FJ1y1wNnNOAty4q
 
-344. https://youtu.be/Tzbzem1zKJM?si=fvGUE9Y5f6IXwtgi — рекордов: 3
+345. https://youtu.be/Tzbzem1zKJM?si=fvGUE9Y5f6IXwtgi — рекордов: 3
      #756 Ouroboros Startpos 2 — 100%  sundown (id 3648) [accepted]  https://youtu.be/Tzbzem1zKJM?si=fvGUE9Y5f6IXwtgi
      #952 Tenth Circle — 100%  sundown (id 3648) [accepted]  https://youtu.be/Tzbzem1zKJM?si=fvGUE9Y5f6IXwtgi
      #986 Carcano — 100%  sundown (id 3648) [accepted]  https://youtu.be/Tzbzem1zKJM?si=fvGUE9Y5f6IXwtgi
 
-345. https://youtu.be/SWWLUui3RaQ?si=lB-Xx4qg3GPhfi2v — рекордов: 11
+346. https://youtu.be/SWWLUui3RaQ?si=lB-Xx4qg3GPhfi2v — рекордов: 11
      #756 Ouroboros Startpos 2 — 100%  bunvee (id 14699) [accepted]  https://youtu.be/SWWLUui3RaQ?si=lB-Xx4qg3GPhfi2v
      #822 milo — 100%  bunvee (id 14699) [accepted]  https://youtu.be/SWWLUui3RaQ?si=lB-Xx4qg3GPhfi2v
      #1218 Esencia — 100%  bunvee (id 14699) [accepted]  https://youtu.be/SWWLUui3RaQ?si=lB-Xx4qg3GPhfi2v
@@ -1923,24 +1929,24 @@
      #1660 Disruption — 100%  bunvee (id 14699) [accepted]  https://youtu.be/SWWLUui3RaQ?si=lB-Xx4qg3GPhfi2v
      #1778 Hakaitsu — 100%  bunvee (id 14699) [accepted]  https://youtu.be/SWWLUui3RaQ?si=lB-Xx4qg3GPhfi2v
 
-346. https://youtu.be/0y6pd70sOKA?si=oxxYo2VdeEStGj4A — рекордов: 3
+347. https://youtu.be/0y6pd70sOKA?si=oxxYo2VdeEStGj4A — рекордов: 3
      #756 Ouroboros Startpos 2 — 100%  Windix (id 20163) [accepted]  https://youtu.be/0y6pd70sOKA?si=oxxYo2VdeEStGj4A
      #1698 AcropoliX — 100%  Windix (id 20163) [accepted]  https://youtu.be/0y6pd70sOKA
      #1747 BRUTAL — 100%  Windix (id 20163) [accepted]  https://youtu.be/0y6pd70sOKA
 
-347. https://youtu.be/m5L0zq5soS0?si=LU-jLz_yq0Nz3oHi — рекордов: 2
+348. https://youtu.be/m5L0zq5soS0?si=LU-jLz_yq0Nz3oHi — рекордов: 2
      #756 Ouroboros Startpos 2 — 100%  Jirisperi (id 20819) [waiting]  https://youtu.be/m5L0zq5soS0?si=LU-jLz_yq0Nz3oHi
      #924 CHROMA II — 100%  Jirisperi (id 20819) [accepted]  https://youtu.be/m5L0zq5soS0?si=LU-jLz_yq0Nz3oHi
 
-348. https://youtu.be/4YX8VjklJAs — рекордов: 2
+349. https://youtu.be/4YX8VjklJAs — рекордов: 2
      #757 Io — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/4YX8VjklJAs
      #959 STRAIN — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/4YX8VjklJAs
 
-349. https://www.youtube.com/watch?v=h9rXlh-RSGE — рекордов: 2
+350. https://www.youtube.com/watch?v=h9rXlh-RSGE — рекордов: 2
      #763 Ethereal Artifice — 100%  Mohib faisal (id 14122) [accepted]  https://www.youtube.com/watch?v=h9rXlh-RSGE
      #763 Ethereal Artifice — 100%  HappyMoby (id 32594) [accepted]  https://www.youtube.com/watch?v=h9rXlh-RSGE
 
-350. https://youtu.be/z88XXkbZsc0?si=B5VxxUCHeuNnkSoG — рекордов: 16
+351. https://youtu.be/z88XXkbZsc0?si=B5VxxUCHeuNnkSoG — рекордов: 16
      #763 Ethereal Artifice — 100%  bunvee (id 14699) [accepted]  https://youtu.be/z88XXkbZsc0?si=B5VxxUCHeuNnkSoG
      #853 Endless Dream — 100%  bunvee (id 14699) [accepted]  https://youtu.be/z88XXkbZsc0?si=B5VxxUCHeuNnkSoG
      #940 OPSM1 — 100%  bunvee (id 14699) [accepted]  https://youtu.be/z88XXkbZsc0?si=B5VxxUCHeuNnkSoG
@@ -1958,149 +1964,149 @@
      #1849 Dreamfully — 100%  bunvee (id 14699) [accepted]  https://youtu.be/z88XXkbZsc0?si=B5VxxUCHeuNnkSoG
      #1854 Ainoseikatsu — 100%  bunvee (id 14699) [accepted]  https://youtu.be/z88XXkbZsc0?si=B5VxxUCHeuNnkSoG
 
-351. https://www.youtube.com/watch?v=rdNBuBUSTLg — рекордов: 2
+352. https://www.youtube.com/watch?v=rdNBuBUSTLg — рекордов: 2
      #764 Night Rider — 100%  Blankb (id 878) [accepted]  https://www.youtube.com/watch?v=rdNBuBUSTLg
      #764 Night Rider — 100%  pieSy (id 5890) [accepted]  https://www.youtube.com/watch?v=rdNBuBUSTLg
 
-352. https://www.youtube.com/watch?v=-SrYxpHfZzY — рекордов: 3
+353. https://www.youtube.com/watch?v=-SrYxpHfZzY — рекордов: 3
      #764 Night Rider — 100%  Boodbdog (id 15856) [accepted]  https://www.youtube.com/watch?v=-SrYxpHfZzY
      #1135 aftermath — 100%  Boodbdog (id 15856) [accepted]  https://www.youtube.com/watch?v=-SrYxpHfZzY
      #1143 INNARDS — 100%  Boodbdog (id 15856) [accepted]  https://www.youtube.com/watch?v=-SrYxpHfZzY
 
-353. https://www.youtube.com/watch?v=hV0Ug7NAQTM — рекордов: 2
+354. https://www.youtube.com/watch?v=hV0Ug7NAQTM — рекордов: 2
      #766 Ziroikabi — 100%  garrowpop (id 15950) [accepted]  https://www.youtube.com/watch?v=hV0Ug7NAQTM
      #796 Ziroikapi — 100%  garrowpop (id 15950) [accepted]  https://www.youtube.com/watch?v=hV0Ug7NAQTM
 
-354. https://www.youtube.com/watch?v=QQyfeS_1ASU — рекордов: 2
+355. https://www.youtube.com/watch?v=QQyfeS_1ASU — рекордов: 2
      #766 Ziroikabi — 100%  mike. (id 14590) [accepted]  https://www.youtube.com/watch?v=QQyfeS_1ASU
      #796 Ziroikapi — 100%  mike. (id 14590) [accepted]  https://www.youtube.com/watch?v=QQyfeS_1ASU
 
-355. https://www.youtube.com/watch?v=AUS3_d4BGZ0 — рекордов: 2
+356. https://www.youtube.com/watch?v=AUS3_d4BGZ0 — рекордов: 2
      #767 Auditory Breaker — 100%  DarkMatt (id 3346) [accepted]  https://www.youtube.com/watch?v=AUS3_d4BGZ0
      #970 Sakupen Hell — 100%  DarkMatt (id 3346) [accepted]  https://www.youtube.com/watch?v=AUS3_d4BGZ0
 
-356. https://www.youtube.com/watch?v=TVmFOD-YmpA — рекордов: 4
+357. https://www.youtube.com/watch?v=TVmFOD-YmpA — рекордов: 4
      #767 Auditory Breaker — 100%  Light (id 13504) [accepted]  https://www.youtube.com/watch?v=TVmFOD-YmpA
      #1086 Down Bass — 100%  Light (id 13504) [accepted]  https://www.youtube.com/watch?v=TVmFOD-YmpA
      #1681 8o X — 100%  Light (id 13504) [accepted]  https://www.youtube.com/watch?v=TVmFOD-YmpA
      #1869 Gunslinga Corridor — 100%  Light (id 13504) [accepted]  https://www.youtube.com/watch?v=TVmFOD-YmpA
 
-357. https://www.youtube.com/watch?v=YVwH7lSbyZ8 — рекордов: 2
+358. https://www.youtube.com/watch?v=YVwH7lSbyZ8 — рекордов: 2
      #767 Auditory Breaker — 100%  oGameplay (id 3602) [accepted]  https://www.youtube.com/watch?v=YVwH7lSbyZ8
      #1100 Bloodbath — 100%  oGameplay (id 3602) [accepted]  https://www.youtube.com/watch?v=YVwH7lSbyZ8
 
-358. https://www.youtube.com/watch?v=yiCOEFWVbpc — рекордов: 2
+359. https://www.youtube.com/watch?v=yiCOEFWVbpc — рекордов: 2
      #767 Auditory Breaker — 100%  Sharkwave (id 14286) [accepted]  https://www.youtube.com/watch?v=yiCOEFWVbpc
      #767 Auditory Breaker — 100%  sharkwave31 (id 14283) [accepted]  https://www.youtube.com/watch?v=yiCOEFWVbpc
 
-359. https://www.youtube.com/watch?v=Z6d6pJp7dSk — рекордов: 2
+360. https://www.youtube.com/watch?v=Z6d6pJp7dSk — рекордов: 2
      #767 Auditory Breaker — 100%  WicHo (id 14979) [accepted]  https://www.youtube.com/watch?v=Z6d6pJp7dSk
      #767 Auditory Breaker — 100%  WIL (id 13784) [accepted]  https://www.youtube.com/watch?v=Z6d6pJp7dSk
 
-360. https://www.youtube.com/watch?v=ybbrO32ooX8&list=PL_8ZD7hLcmpLMqbJz5prJ8ntIpS96olKc&index=10 — рекордов: 2
+361. https://www.youtube.com/watch?v=ybbrO32ooX8&list=PL_8ZD7hLcmpLMqbJz5prJ8ntIpS96olKc&index=10 — рекордов: 2
      #767 Auditory Breaker — 100%  GfireworkD (id 9459) [accepted]  https://www.youtube.com/watch?v=ybbrO32ooX8&list=PL_8ZD7hLcmpLMqbJz5prJ8ntIpS96olKc&index=10
      #767 Auditory Breaker — 100%  Asskin (id 10516) [accepted]  https://www.youtube.com/watch?v=ybbrO32ooX8&list=PL_8ZD7hLcmpLMqbJz5prJ8ntIpS96olKc&index=10
 
-361. https://youtu.be/9cP-WTdMHbs?si=37JJBWuWhdOJXOE5 — рекордов: 2
+362. https://youtu.be/9cP-WTdMHbs?si=37JJBWuWhdOJXOE5 — рекордов: 2
      #767 Auditory Breaker — 100%  soundcloudceo (id 24188) [accepted]  https://youtu.be/9cP-WTdMHbs?si=37JJBWuWhdOJXOE5
      #767 Auditory Breaker — 100%  swedbankceo (id 28220) [accepted]  https://www.youtube.com/watch?v=9cP-WTdMHbs&t=1s
 
-362. https://youtu.be/6gc9S0RYNYM — рекордов: 3
+363. https://youtu.be/6gc9S0RYNYM — рекордов: 3
      #767 Auditory Breaker — 100%  Isshue (id 22876) [accepted]  https://youtu.be/6gc9S0RYNYM
      #870 ErebuS — 100%  Isshue (id 22876) [accepted]  https://youtu.be/6gc9S0RYNYM
      #874 Athanatos — 100%  Isshue (id 22876) [accepted]  https://youtu.be/6gc9S0RYNYM
 
-363. https://youtu.be/2gc0E_fO48s?si=ws70DJR0Qt2Fbk45 — рекордов: 2
+364. https://youtu.be/2gc0E_fO48s?si=ws70DJR0Qt2Fbk45 — рекордов: 2
      #767 Auditory Breaker — 100%  Penokiller (id 27478) [accepted]  https://youtu.be/2gc0E_fO48s?si=ws70DJR0Qt2Fbk45
      #767 Auditory Breaker — 100%  penaaa (id 59338) [accepted]  https://youtu.be/2gc0E_fO48s
 
-364. https://www.youtube.com/watch?v=qQqhutHplGo — рекордов: 2
+365. https://www.youtube.com/watch?v=qQqhutHplGo — рекордов: 2
      #767 Auditory Breaker — 100%  GDZodac (id 34524) [accepted]  https://www.youtube.com/watch?v=qQqhutHplGo
      #767 Auditory Breaker — 100%  mythicjargon (id 60709) [accepted]  https://youtu.be/qQqhutHplGo
 
-365. https://youtu.be/itouL1jnmps?si=uGBxGlrVkWMdND2W — рекордов: 2
+366. https://youtu.be/itouL1jnmps?si=uGBxGlrVkWMdND2W — рекордов: 2
      #767 Auditory Breaker — 100%  MQMIFF (id 26418) [accepted]  https://youtu.be/itouL1jnmps?si=uGBxGlrVkWMdND2W
      #767 Auditory Breaker — 100%  MEILEN (id 48017) [accepted]  https://youtu.be/itouL1jnmps?si=uGBxGlrVkWMdND2W
 
-366. https://youtu.be/mxhSgz5Uqlw?si=XY7CuMCYbnnRLd1T — рекордов: 2
+367. https://youtu.be/mxhSgz5Uqlw?si=XY7CuMCYbnnRLd1T — рекордов: 2
      #767 Auditory Breaker — 100%  lKapso (id 35494) [accepted]  https://youtu.be/mxhSgz5Uqlw?si=XY7CuMCYbnnRLd1T
      #767 Auditory Breaker — 100%  Ikapso (id 63602) [accepted]  https://youtu.be/mxhSgz5Uqlw?si=F6ZMOLtxo_uO0Qg8
 
-367. https://youtu.be/O9sBe7OY4z8 — рекордов: 2
+368. https://youtu.be/O9sBe7OY4z8 — рекордов: 2
      #767 Auditory Breaker — 100%  GameVaughnEpi (id 54637) [accepted]  https://youtu.be/O9sBe7OY4z8
      #767 Auditory Breaker — 100%  gamevaughn (id 52222) [accepted]  https://www.youtube.com/watch?v=O9sBe7OY4z8&t=2s
 
-368. https://youtu.be/ttgtIapSk_A?si=cmbkL1_QAhGxhrQP — рекордов: 2
+369. https://youtu.be/ttgtIapSk_A?si=cmbkL1_QAhGxhrQP — рекордов: 2
      #767 Auditory Breaker — 100%  KMG (id 46002) [accepted]  https://youtu.be/ttgtIapSk_A?si=cmbkL1_QAhGxhrQP
      #970 Sakupen Hell — 100%  KMG (id 46002) [accepted]  https://youtu.be/ttgtIapSk_A?si=cmbkL1_QAhGxhrQP
 
-369. https://www.youtube.com/watch?v=_N_C0bwIRKU — рекордов: 2
+370. https://www.youtube.com/watch?v=_N_C0bwIRKU — рекордов: 2
      #774 Astral Divinity — 100%  MISHAJIVUNCHICK (id 20504) [accepted]  https://www.youtube.com/watch?v=_N_C0bwIRKU
      #1035 Untitled — 100%  MISHAJIVUNCHICK (id 20504) [accepted]  https://www.youtube.com/watch?v=_N_C0bwIRKU
 
-370. https://www.youtube.com/watch?v=eIUfUSkDuJg — рекордов: 2
+371. https://www.youtube.com/watch?v=eIUfUSkDuJg — рекордов: 2
      #775 Balengu Vortex — 100%  Cursed (id 14430) [accepted]  https://www.youtube.com/watch?v=eIUfUSkDuJg
      #805 Bausha Vortex — 100%  Cursed (id 14430) [accepted]  https://www.youtube.com/watch?v=eIUfUSkDuJg
 
-371. https://www.youtube.com/watch?v=ikgdMMpP9fU — рекордов: 2
+372. https://www.youtube.com/watch?v=ikgdMMpP9fU — рекордов: 2
      #775 Balengu Vortex — 100%  Hover (id 16577) [accepted]  https://www.youtube.com/watch?v=ikgdMMpP9fU
      #805 Bausha Vortex — 100%  Hover (id 16577) [accepted]  https://www.youtube.com/watch?v=ikgdMMpP9fU
 
-372. https://www.youtube.com/watch?v=8ZWF6nD9b0A — рекордов: 2
+373. https://www.youtube.com/watch?v=8ZWF6nD9b0A — рекордов: 2
      #775 Balengu Vortex — 100%  kirtricky (id 14653) [accepted]  https://www.youtube.com/watch?v=8ZWF6nD9b0A
      #775 Balengu Vortex — 100%  zuprenix (id 14713) [accepted]  https://www.youtube.com/watch?v=8ZWF6nD9b0A
 
-373. https://www.youtube.com/watch?v=F3PlbtDl9zY — рекордов: 2
+374. https://www.youtube.com/watch?v=F3PlbtDl9zY — рекордов: 2
      #775 Balengu Vortex — 100%  Mohib faisal (id 14122) [accepted]  https://www.youtube.com/watch?v=F3PlbtDl9zY
      #775 Balengu Vortex — 100%  HappyMoby (id 32594) [accepted]  https://www.youtube.com/watch?v=F3PlbtDl9zY
 
-374. https://www.youtube.com/watch?v=2-nxgcxNCXw — рекордов: 2
+375. https://www.youtube.com/watch?v=2-nxgcxNCXw — рекордов: 2
      #775 Balengu Vortex — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=2-nxgcxNCXw
      #805 Bausha Vortex — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=2-nxgcxNCXw
 
-375. https://www.youtube.com/watch?v=BH1kbiey304 — рекордов: 2
+376. https://www.youtube.com/watch?v=BH1kbiey304 — рекордов: 2
      #775 Balengu Vortex — 100%  rusterkey (id 16028) [accepted]  https://www.youtube.com/watch?v=BH1kbiey304
      #775 Balengu Vortex — 100%  Rusturkey (id 16024) [accepted]  https://www.youtube.com/watch?v=BH1kbiey304
 
-376. https://www.youtube.com/watch?v=fmzPwoj0Xo4 — рекордов: 2
+377. https://www.youtube.com/watch?v=fmzPwoj0Xo4 — рекордов: 2
      #775 Balengu Vortex — 100%  SnowBallerr (id 5285) [accepted]  https://www.youtube.com/watch?v=fmzPwoj0Xo4
      #805 Bausha Vortex — 100%  SnowBallerr (id 5285) [accepted]  https://www.youtube.com/watch?v=fmzPwoj0Xo4
 
-377. https://youtu.be/UcFRcLJCIiU?si=rdCQi6hKu5lwGBUR — рекордов: 3
+378. https://youtu.be/UcFRcLJCIiU?si=rdCQi6hKu5lwGBUR — рекордов: 3
      #775 Balengu Vortex — 100%  mafioznik (id 6384) [accepted]  https://youtu.be/UcFRcLJCIiU?si=rdCQi6hKu5lwGBUR
      #897 Infernal Abyss — 100%  mafioznik (id 6384) [accepted]  https://youtu.be/UcFRcLJCIiU?si=rdCQi6hKu5lwGBUR
      #1759 Azurite — 100%  mafioznik (id 6384) [accepted]  https://youtu.be/UcFRcLJCIiU?si=rdCQi6hKu5lwGBUR
 
-378. https://www.youtube.com/watch?v=T8OP6J8_Wxo — рекордов: 2
+379. https://www.youtube.com/watch?v=T8OP6J8_Wxo — рекордов: 2
      #775 Balengu Vortex — 100%  usadcant (id 21401) [accepted]  https://www.youtube.com/watch?v=T8OP6J8_Wxo
      #805 Bausha Vortex — 100%  usadcant (id 21401) [accepted]  https://www.youtube.com/watch?v=T8OP6J8_Wxo
 
-379. https://youtu.be/x7zCJk2Uos8?is=y7HUJM1OCfwjZ-32 — рекордов: 2
+380. https://youtu.be/x7zCJk2Uos8?is=y7HUJM1OCfwjZ-32 — рекордов: 2
      #776 DMG CTRL — 100%  GMDXyilopan78 (id 7937) [accepted]  https://youtu.be/x7zCJk2Uos8?is=y7HUJM1OCfwjZ-32
      #1809 Sephtis — 100%  GMDXyilopan78 (id 7937) [accepted]  https://youtu.be/x7zCJk2Uos8?is=y7HUJM1OCfwjZ-32
 
-380. https://youtu.be/rPCnO3404Zs — рекордов: 2
+381. https://youtu.be/rPCnO3404Zs — рекордов: 2
      #776 DMG CTRL — 100%  pushistost (id 56148) [accepted]  https://youtu.be/rPCnO3404Zs
      #1543 Crowd Control — 100%  pushistost (id 56148) [accepted]  https://youtu.be/rPCnO3404Zs
 
-381. https://youtu.be/oJgdTyACZqo — рекордов: 2
+382. https://youtu.be/oJgdTyACZqo — рекордов: 2
      #776 DMG CTRL — 100%  Qwe_Dr3am (id 20964) [accepted]  https://youtu.be/oJgdTyACZqo
      #1770 Through The Decay — 100%  Qwe_Dr3am (id 20964) [accepted]  https://youtu.be/oJgdTyACZqo
 
-382. https://youtu.be/MnUvzDvVQm8?si=-qWpZnUM_uN2DqcW — рекордов: 2
-     #776 DMG CTRL — 100%  hoesland (id 66531) [waiting]  https://youtu.be/MnUvzDvVQm8?si=-qWpZnUM_uN2DqcW
+383. https://youtu.be/MnUvzDvVQm8?si=-qWpZnUM_uN2DqcW — рекордов: 2
+     #776 DMG CTRL — 100%  hoesland (id 66531) [accepted]  https://youtu.be/MnUvzDvVQm8?si=-qWpZnUM_uN2DqcW
      #1734 Cataclysm — 100%  hoesland (id 66531) [accepted]  https://youtu.be/MnUvzDvVQm8?si=8AWU5abyym0ZQUIk
 
-383. https://www.youtube.com/watch?v=tDF9f_cJfP4 — рекордов: 3
+384. https://www.youtube.com/watch?v=tDF9f_cJfP4 — рекордов: 3
      #777 TURN THE LIGHTS OFF — 100%  TheThou1 (id 930) [waiting]  https://www.youtube.com/watch?v=tDF9f_cJfP4
      #951 Blade of Justice — 100%  TheThou1 (id 930) [waiting]  https://www.youtube.com/watch?v=tDF9f_cJfP4
      #1527 Tung Tung Sahurcles — 100%  TheThou1 (id 930) [waiting]  https://www.youtube.com/watch?v=tDF9f_cJfP4
 
-384. https://www.youtube.com/watch?v=henhWDtaTj8 — рекордов: 2
+385. https://www.youtube.com/watch?v=henhWDtaTj8 — рекордов: 2
      #778 Hatred — 100%  Sharkwave (id 14286) [accepted]  https://www.youtube.com/watch?v=henhWDtaTj8
      #778 Hatred — 100%  sharkwave31 (id 14283) [accepted]  https://www.youtube.com/watch?v=henhWDtaTj8
 
-385. https://www.youtube.com/watch?v=jp8ijb2E2p4?si=D5ElaObwe3uNtl28 — рекордов: 12
+386. https://www.youtube.com/watch?v=jp8ijb2E2p4?si=D5ElaObwe3uNtl28 — рекордов: 12
      #778 Hatred — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=D5ElaObwe3uNtl28
      #875 SPEEDRUN — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=D5ElaObwe3uNtl28
      #931 Asmodeus — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=D5ElaObwe3uNtl28
@@ -2114,19 +2120,19 @@
      #1757 Anya III — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=D5ElaObwe3uNtl28
      #1828 Red World — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=jp8ijb2E2p4?si=D5ElaObwe3uNtl28
 
-386. https://www.youtube.com/watch?v=-5OOLzMqXwM — рекордов: 5
+387. https://www.youtube.com/watch?v=-5OOLzMqXwM — рекордов: 5
      #778 Hatred — 100%  ksojeweu (id 7665) [accepted]  https://www.youtube.com/watch?v=-5OOLzMqXwM
      #822 milo — 100%  ksojeweu (id 7665) [accepted]  https://www.youtube.com/watch?v=-5OOLzMqXwM
      #951 Blade of Justice — 100%  ksojeweu (id 7665) [accepted]  https://www.youtube.com/watch?v=-5OOLzMqXwM
      #1619 SHURIMA — 100%  ksojeweu (id 7665) [accepted]  https://www.youtube.com/watch?v=-5OOLzMqXwM
      #1711 Forbidden Isle — 100%  ksojeweu (id 7665) [accepted]  https://www.youtube.com/watch?v=-5OOLzMqXwM
 
-387. https://youtu.be/T3Amv9Ek2Sw — рекордов: 3
+388. https://youtu.be/T3Amv9Ek2Sw — рекордов: 3
      #778 Hatred — 100%  ThEDetectus (id 3448) [accepted]  https://youtu.be/T3Amv9Ek2Sw
      #1470 TUAPEKA — 100%  ThEDetectus (id 3448) [accepted]  https://youtu.be/T3Amv9Ek2Sw
      #1636 SMARTISH MODE — 100%  ThEDetectus (id 3448) [accepted]  https://youtu.be/T3Amv9Ek2Sw
 
-388. https://www.youtube.com/watch?v=_MGhWgDbG_k — рекордов: 8
+389. https://www.youtube.com/watch?v=_MGhWgDbG_k — рекордов: 8
      #778 Hatred — 100%  serkname (id 10433) [accepted]  https://www.youtube.com/watch?v=_MGhWgDbG_k
      #864 hot rod — 100%  serkname (id 10433) [accepted]  https://www.youtube.com/watch?v=_MGhWgDbG_k
      #988 gravity — 100%  serkname (id 10433) [accepted]  https://www.youtube.com/watch?v=_MGhWgDbG_k
@@ -2136,27 +2142,27 @@
      #1711 Forbidden Isle — 100%  serkname (id 10433) [accepted]  https://www.youtube.com/watch?v=_MGhWgDbG_k
      #1750 Snowdrift — 100%  serkname (id 10433) [accepted]  https://www.youtube.com/watch?v=_MGhWgDbG_k
 
-389. https://www.youtube.com/watch?v=8gyJH6_tQrM — рекордов: 2
+390. https://www.youtube.com/watch?v=8gyJH6_tQrM — рекордов: 2
      #786 Cadrega Mode — 100%  mephiles175 (id 15633) [accepted]  https://www.youtube.com/watch?v=8gyJH6_tQrM
      #921 Carnage Mode — 100%  mephiles175 (id 15633) [accepted]  https://www.youtube.com/watch?v=8gyJH6_tQrM
 
-390. https://www.youtube.com/watch?v=dvKI6n2v6Sg — рекордов: 2
+391. https://www.youtube.com/watch?v=dvKI6n2v6Sg — рекордов: 2
      #787 Hyper Paradox — 100%  ax (id 15171) [accepted]  https://www.youtube.com/watch?v=dvKI6n2v6Sg
      #787 Hyper Paradox — 100%  Axinity (id 14431) [accepted]  https://www.youtube.com/watch?v=dvKI6n2v6Sg
 
-391. https://www.youtube.com/watch?v=c3dAh7h9lrI — рекордов: 2
+392. https://www.youtube.com/watch?v=c3dAh7h9lrI — рекордов: 2
      #787 Hyper Paradox — 100%  lumi (id 14134) [accepted]  https://www.youtube.com/watch?v=c3dAh7h9lrI
      #787 Hyper Paradox — 100%  Luminala (id 13771) [accepted]  https://www.youtube.com/watch?v=c3dAh7h9lrI
 
-392. https://youtu.be/_j95L_ppxOM?si=KW9jv6b-q6v8UrfN — рекордов: 2
+393. https://youtu.be/_j95L_ppxOM?si=KW9jv6b-q6v8UrfN — рекордов: 2
      #787 Hyper Paradox — 100%  vFai (id 48015) [accepted]  https://youtu.be/_j95L_ppxOM?si=KW9jv6b-q6v8UrfN
      #1869 Gunslinga Corridor — 100%  vFai (id 48015) [accepted]  https://youtu.be/_j95L_ppxOM?si=KW9jv6b-q6v8UrfN
 
-393. https://youtu.be/bHdHe2IDiEg?si=inYPJkZAXMkZJawS — рекордов: 2
+394. https://youtu.be/bHdHe2IDiEg?si=inYPJkZAXMkZJawS — рекордов: 2
      #787 Hyper Paradox — 100%  ChaseGD (id 64457) [accepted]  https://youtu.be/bHdHe2IDiEg?si=inYPJkZAXMkZJawS
      #787 Hyper Paradox — 100%  chaseqwe (id 34866) [accepted]  https://youtu.be/bHdHe2IDiEg?si=l9SCrzGEQlueIuUT
 
-394. https://www.youtube.com/watch?v=Z-xxoa49gro — рекордов: 6
+395. https://www.youtube.com/watch?v=Z-xxoa49gro — рекордов: 6
      #789 New Record — 100%  tobiro4ka (id 6187) [accepted]  https://www.youtube.com/watch?v=Z-xxoa49gro
      #1135 aftermath — 100%  tobiro4ka (id 6187) [accepted]  https://www.youtube.com/watch?v=Z-xxoa49gro
      #1526 doradura — 100%  tobiro4ka (id 6187) [accepted]  https://www.youtube.com/watch?v=Z-xxoa49gro
@@ -2164,35 +2170,35 @@
      #1725 Dark Odyssey — 100%  tobiro4ka (id 6187) [accepted]  https://www.youtube.com/watch?v=Z-xxoa49gro
      #1806 Thanatophobia — 100%  tobiro4ka (id 6187) [accepted]  https://www.youtube.com/watch?v=Z-xxoa49gro
 
-395. https://youtu.be/3dcDJwJ8-q0?si=qwF3jw8m8OU6LRoC — рекордов: 5
+396. https://youtu.be/3dcDJwJ8-q0?si=qwF3jw8m8OU6LRoC — рекордов: 5
      #789 New Record — 100%  bunvee (id 14699) [accepted]  https://youtu.be/3dcDJwJ8-q0?si=qwF3jw8m8OU6LRoC
      #926 DARKENED — 100%  bunvee (id 14699) [accepted]  https://youtu.be/3dcDJwJ8-q0?si=qwF3jw8m8OU6LRoC
      #970 Sakupen Hell — 100%  bunvee (id 14699) [accepted]  https://youtu.be/3dcDJwJ8-q0?si=qwF3jw8m8OU6LRoC
      #1023 Barbaros Finale — 100%  bunvee (id 14699) [accepted]  https://youtu.be/3dcDJwJ8-q0?si=qwF3jw8m8OU6LRoC
      #1759 Azurite — 100%  bunvee (id 14699) [accepted]  https://youtu.be/3dcDJwJ8-q0?si=qwF3jw8m8OU6LRoC
 
-396. https://youtu.be/BqH00rGs0h8 — рекордов: 2
+397. https://youtu.be/BqH00rGs0h8 — рекордов: 2
      #790 BuTiTi III — 100%  ScorishaGD (id 6661) [accepted]  https://youtu.be/BqH00rGs0h8
      #1648 The Lost Existence — 100%  ScorishaGD (id 6661) [accepted]  https://youtu.be/BqH00rGs0h8
 
-397. https://www.youtube.com/watch?v=zDNyq0l7yAk&t=48s — рекордов: 3
+398. https://www.youtube.com/watch?v=zDNyq0l7yAk&t=48s — рекордов: 3
      #790 BuTiTi III — 100%  NoNe1 (id 46284) [accepted]  https://www.youtube.com/watch?v=zDNyq0l7yAk&t=48s
      #1135 aftermath — 100%  NoNe1 (id 46284) [accepted]  https://www.youtube.com/watch?v=zDNyq0l7yAk&t=48s
      #1520 Deception Dive — 100%  NoNe1 (id 46284) [accepted]  https://www.youtube.com/watch?v=zDNyq0l7yAk&t=48s
 
-398. https://www.youtube.com/watch?v=s69KyGOA3YQ — рекордов: 2
+399. https://www.youtube.com/watch?v=s69KyGOA3YQ — рекордов: 2
      #812 Dolos — 100%  RockHole (id 15400) [accepted]  https://www.youtube.com/watch?v=s69KyGOA3YQ
      #1749 niwa — 100%  RockHole (id 15400) [accepted]  https://www.youtube.com/watch?v=s69KyGOA3YQ
 
-399. https://www.youtube.com/watch?v=DkQFQoSBMY0 — рекордов: 2
+400. https://www.youtube.com/watch?v=DkQFQoSBMY0 — рекордов: 2
      #812 Dolos — 100%  venly (id 6709) [accepted]  https://www.youtube.com/watch?v=DkQFQoSBMY0
      #812 Dolos — 100%  vVenly (id 36209) [accepted]  https://youtu.be/DkQFQoSBMY0?si=vgABn_SId_0HHwT_
 
-400. https://www.youtube.com/watch?v=OuO-cdVdQFc — рекордов: 2
+401. https://www.youtube.com/watch?v=OuO-cdVdQFc — рекордов: 2
      #815 The Hell Field — 100%  TGI (id 15684) [accepted]  https://www.youtube.com/watch?v=OuO-cdVdQFc
      #815 The Hell Field — 100%  Stormfly (id 15629) [accepted]  https://www.youtube.com/watch?v=OuO-cdVdQFc
 
-401. https://www.youtube.com/watch?v=t-tMgb6dzKk — рекордов: 6
+402. https://www.youtube.com/watch?v=t-tMgb6dzKk — рекордов: 6
      #817 Audio Expulsion — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=t-tMgb6dzKk
      #870 ErebuS — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=t-tMgb6dzKk
      #1072 Voltaic — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=t-tMgb6dzKk
@@ -2200,59 +2206,59 @@
      #1582 Breakout — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=t-tMgb6dzKk
      #1869 Gunslinga Corridor — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=t-tMgb6dzKk
 
-402. https://youtu.be/zrp-2K-JRk8?si=y2r0EyKWWUYw9ImJ — рекордов: 3
+403. https://youtu.be/zrp-2K-JRk8?si=y2r0EyKWWUYw9ImJ — рекордов: 3
      #822 milo — 100%  NEiZER (id 12420) [accepted]  https://youtu.be/zrp-2K-JRk8?si=y2r0EyKWWUYw9ImJ
      #874 Athanatos — 100%  NEiZER (id 12420) [accepted]  https://youtu.be/zrp-2K-JRk8?si=ZIZGSrBl2iWmJYlf
      #988 gravity — 100%  NEiZER (id 12420) [accepted]  https://youtu.be/zrp-2K-JRk8?si=ZIZGSrBl2iWmJYlf
 
-403. https://youtu.be/TeW_8GCU4BI?si=8agI5fANnGObiofE&t=333 — рекордов: 3
+404. https://youtu.be/TeW_8GCU4BI?si=8agI5fANnGObiofE&t=333 — рекордов: 3
      #822 milo — 100%  S0lRAk (id 34787) [accepted]  https://youtu.be/TeW_8GCU4BI?si=8agI5fANnGObiofE&t=333
      #981 Screaming — 100%  S0lRAk (id 34787) [accepted]  https://www.youtube.com/watch?v=TeW_8GCU4BI&t=234
      #1147 Galaxy Gas — 100%  S0lRAk (id 34787) [accepted]  https://www.youtube.com/watch?v=TeW_8GCU4BI&t=94
 
-404. https://www.youtube.com/watch?v=S5bo-JapMKY — рекордов: 3
+405. https://www.youtube.com/watch?v=S5bo-JapMKY — рекордов: 3
      #829 Hazy Skyscrapr — 100%  Psyh0delik (id 20626) [accepted]  https://www.youtube.com/watch?v=S5bo-JapMKY
      #1543 Crowd Control — 100%  Psyh0delik (id 20626) [accepted]  https://www.youtube.com/watch?v=S5bo-JapMKY
      #1800 Femboy Fantasy — 100%  Psyh0delik (id 20626) [accepted]  https://www.youtube.com/watch?v=S5bo-JapMKY
 
-405. https://www.youtube.com/watch?v=x0v0dWgSRWQ — рекордов: 2
+406. https://www.youtube.com/watch?v=x0v0dWgSRWQ — рекордов: 2
      #830 SubSonic — 100%   SiKky (id 15701) [accepted]  https://www.youtube.com/watch?v=x0v0dWgSRWQ
      #830 SubSonic — 100%  SiKky (id 15698) [accepted]  https://www.youtube.com/watch?v=x0v0dWgSRWQ
 
-406. https://www.youtube.com/watch?v=YaHYtYf5aUA — рекордов: 2
+407. https://www.youtube.com/watch?v=YaHYtYf5aUA — рекордов: 2
      #830 SubSonic — 100%  BoldStep (id 14973) [accepted]  https://www.youtube.com/watch?v=YaHYtYf5aUA
      #830 SubSonic — 100%  BouldStep (id 15242) [accepted]  https://www.youtube.com/watch?v=YaHYtYf5aUA
 
-407. https://www.youtube.com/watch?v=UJ1fhmdP4cQ — рекордов: 2
+408. https://www.youtube.com/watch?v=UJ1fhmdP4cQ — рекордов: 2
      #830 SubSonic — 100%  DarkMatt (id 3346) [accepted]  https://www.youtube.com/watch?v=UJ1fhmdP4cQ
      #1759 Azurite — 100%  DarkMatt (id 3346) [accepted]  https://www.youtube.com/watch?v=UJ1fhmdP4cQ
 
-408. https://www.youtube.com/watch?v=W_SzB5aHZgE — рекордов: 2
+409. https://www.youtube.com/watch?v=W_SzB5aHZgE — рекордов: 2
      #830 SubSonic — 100%  kkg (id 15124) [accepted]  https://www.youtube.com/watch?v=W_SzB5aHZgE
      #1650 HyperSonic — 100%  kkg (id 15124) [accepted]  https://www.youtube.com/watch?v=W_SzB5aHZgE
 
-409. https://youtu.be/D4b1fbcbi38?si=2CpOuZXe3q8n-mnT — рекордов: 2
+410. https://youtu.be/D4b1fbcbi38?si=2CpOuZXe3q8n-mnT — рекордов: 2
      #830 SubSonic — 100%  Telex (id 7131) [accepted]  https://youtu.be/D4b1fbcbi38?si=2CpOuZXe3q8n-mnT
      #951 Blade of Justice — 100%  Telex (id 7131) [accepted]  https://youtu.be/D4b1fbcbi38?si=dVUXhNhJeKr8YdIL
 
-410. https://youtu.be/-0JJrWAdAxw?si=JFnFU5olg7O5Vflm — рекордов: 2
+411. https://youtu.be/-0JJrWAdAxw?si=JFnFU5olg7O5Vflm — рекордов: 2
      #830 SubSonic — 100%  Isshue (id 22876) [accepted]  https://youtu.be/-0JJrWAdAxw?si=JFnFU5olg7O5Vflm
      #1650 HyperSonic — 100%  Isshue (id 22876) [accepted]  https://youtu.be/-0JJrWAdAxw?si=JFnFU5olg7O5Vflm
 
-411. https://www.youtube.com/watch?v=yPnzSMoJFSg — рекордов: 3
+412. https://www.youtube.com/watch?v=yPnzSMoJFSg — рекордов: 3
      #841 Anoxysm — 100%  Doggie (id 16572) [accepted]  https://www.youtube.com/watch?v=yPnzSMoJFSg
      #1135 aftermath — 100%  Doggie (id 16572) [accepted]  https://www.youtube.com/watch?v=yPnzSMoJFSg
      #1231 Maybe Possibly Thing — 100%  Doggie (id 16572) [accepted]  https://www.youtube.com/watch?v=yPnzSMoJFSg
 
-412. https://www.youtube.com/watch?v=mWvmrirTQMc — рекордов: 2
+413. https://www.youtube.com/watch?v=mWvmrirTQMc — рекордов: 2
      #841 Anoxysm — 100%  lTria (id 15215) [accepted]  https://www.youtube.com/watch?v=mWvmrirTQMc
      #841 Anoxysm — 100%  tria (id 14253) [accepted]  https://www.youtube.com/watch?v=mWvmrirTQMc
 
-413. https://www.youtube.com/watch?v=zzgM4Abw6dE?si=faSGYtp3R6RtrbZw — рекордов: 2
+414. https://www.youtube.com/watch?v=zzgM4Abw6dE?si=faSGYtp3R6RtrbZw — рекордов: 2
      #841 Anoxysm — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=zzgM4Abw6dE?si=faSGYtp3R6RtrbZw
      #853 Endless Dream — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=zzgM4Abw6dE?si=faSGYtp3R6RtrbZw
 
-414. https://www.youtube.com/watch?v=yQTcA7BaC1Y — рекордов: 8
+415. https://www.youtube.com/watch?v=yQTcA7BaC1Y — рекордов: 8
      #843 Boogie — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=yQTcA7BaC1Y
      #1141 Extinction — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=yQTcA7BaC1Y
      #1237 PanaSonic — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=yQTcA7BaC1Y
@@ -2262,11 +2268,11 @@
      #1621 Alcatraz — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=yQTcA7BaC1Y
      #1777 Insaction — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=yQTcA7BaC1Y
 
-415. https://www.youtube.com/watch?v=ZuLzrTrlmXM&t=9s — рекордов: 2
+416. https://www.youtube.com/watch?v=ZuLzrTrlmXM&t=9s — рекордов: 2
      #853 Endless Dream — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=ZuLzrTrlmXM&t=9s
      #1190 Annihilation Nation — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=ZuLzrTrlmXM&t=9s
 
-416. https://www.youtube.com/watch?v=SPu4nSxlRd4 — рекордов: 9
+417. https://www.youtube.com/watch?v=SPu4nSxlRd4 — рекордов: 9
      #853 Endless Dream — 100%  mike. (id 14590) [accepted]  https://www.youtube.com/watch?v=SPu4nSxlRd4
      #864 hot rod — 100%  mike. (id 14590) [accepted]  https://www.youtube.com/watch?v=SPu4nSxlRd4
      #1119 Universe on fire — 100%  mike. (id 14590) [accepted]  https://www.youtube.com/watch?v=SPu4nSxlRd4
@@ -2277,11 +2283,11 @@
      #1749 niwa — 100%  mike. (id 14590) [accepted]  https://www.youtube.com/watch?v=SPu4nSxlRd4
      #1805 9blue — 100%  mike. (id 14590) [accepted]  https://www.youtube.com/watch?v=SPu4nSxlRd4
 
-417. https://www.youtube.com/watch?v=Zj6RhipE1pQ — рекордов: 2
+418. https://www.youtube.com/watch?v=Zj6RhipE1pQ — рекордов: 2
      #854 My Worst Demon Level — 100%  Makupulver (id 31172) [accepted]  https://www.youtube.com/watch?v=Zj6RhipE1pQ
      #1666 my worst level — 100%  Makupulver (id 31172) [accepted]  https://www.youtube.com/watch?v=Zj6RhipE1pQ
 
-418. https://www.youtube.com/watch?v=tosD3rtZuNo — рекордов: 6
+419. https://www.youtube.com/watch?v=tosD3rtZuNo — рекордов: 6
      #859 Breakout Redux — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=tosD3rtZuNo
      #896 Mystic — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=tosD3rtZuNo
      #908 TeaM Z — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=tosD3rtZuNo
@@ -2289,53 +2295,53 @@
      #1190 Annihilation Nation — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=tosD3rtZuNo
      #1796 Raindance — 100%  CreatorRiley (id 15004) [accepted]  https://www.youtube.com/watch?v=tosD3rtZuNo
 
-419. https://www.youtube.com/watch?v=R76OYUNqW64?si=_Yep3U2ya93_FJqB — рекордов: 3
+420. https://www.youtube.com/watch?v=R76OYUNqW64?si=_Yep3U2ya93_FJqB — рекордов: 3
      #859 Breakout Redux — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=R76OYUNqW64?si=_Yep3U2ya93_FJqB
      #1238 Novasphere — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=R76OYUNqW64?si=_Yep3U2ya93_FJqB
      #1670 Robi — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=R76OYUNqW64?si=_Yep3U2ya93_FJqB
 
-420. https://youtu.be/tRnjtkQBnKI?is=O3YYF6p7BLbgkLNm — рекордов: 3
+421. https://youtu.be/tRnjtkQBnKI?is=O3YYF6p7BLbgkLNm — рекордов: 3
      #864 hot rod — 100%  GMDcat13 (id 36904) [accepted]  https://youtu.be/tRnjtkQBnKI?is=O3YYF6p7BLbgkLNm
      #1711 Forbidden Isle — 100%  GMDcat13 (id 36904) [accepted]  https://youtu.be/tRnjtkQBnKI?is=O3YYF6p7BLbgkLNm
      #1715 violetwall — 100%  GMDcat13 (id 36904) [accepted]  https://youtu.be/tRnjtkQBnKI?is=O3YYF6p7BLbgkLNm
 
-421. https://youtu.be/bgvW25Cmzt4?is=RQdOcsJ5cgLoqz2n — рекордов: 2
+422. https://youtu.be/bgvW25Cmzt4?is=RQdOcsJ5cgLoqz2n — рекордов: 2
      #864 hot rod — 100%  Newacedcave (id 67950) [waiting]  https://youtu.be/bgvW25Cmzt4?is=RQdOcsJ5cgLoqz2n
      #1683 Sweater Weather — 100%  Newacedcave (id 67950) [waiting]  https://youtu.be/bgvW25Cmzt4?is=RQdOcsJ5cgLoqz2n
 
-422. https://www.youtube.com/watch?v=3ze-Guo2Z5U — рекордов: 3
+423. https://www.youtube.com/watch?v=3ze-Guo2Z5U — рекордов: 3
      #867 Wild Rose — 100%  redd (id 3668) [accepted]  https://www.youtube.com/watch?v=3ze-Guo2Z5U
      #1216 1330X — 100%  redd (id 3668) [accepted]  https://www.youtube.com/watch?v=3ze-Guo2Z5U
      #1729 Brimtanic Paradise — 100%  redd (id 3668) [accepted]  https://www.youtube.com/watch?v=3ze-Guo2Z5U
 
-423. https://youtu.be/V3uwTrCBUbE?si=ZISkyshwqBHKn1mY — рекордов: 5
+424. https://youtu.be/V3uwTrCBUbE?si=ZISkyshwqBHKn1mY — рекордов: 5
      #867 Wild Rose — 100%  kissyourself (id 20824) [accepted]  https://youtu.be/V3uwTrCBUbE?si=ZISkyshwqBHKn1mY
      #1235 ChopStep — 100%  kissyourself (id 20824) [accepted]  https://youtu.be/V3uwTrCBUbE?si=ZISkyshwqBHKn1mY
      #1676 Hidden in the Sand — 100%  kissyourself (id 20824) [accepted]  https://youtu.be/V3uwTrCBUbE?si=ZISkyshwqBHKn1mY
      #1711 Forbidden Isle — 100%  kissyourself (id 20824) [accepted]  https://youtu.be/V3uwTrCBUbE?si=ZISkyshwqBHKn1mY
      #1806 Thanatophobia — 100%  kissyourself (id 20824) [accepted]  https://youtu.be/V3uwTrCBUbE?si=ZISkyshwqBHKn1mY
 
-424. https://www.youtube.com/watch?v=s6N8KoCnI_A — рекордов: 2
+425. https://www.youtube.com/watch?v=s6N8KoCnI_A — рекордов: 2
      #870 ErebuS — 100%  Enzolls (id 15378) [accepted]  https://www.youtube.com/watch?v=s6N8KoCnI_A
      #870 ErebuS — 100%  Enzollz (id 15437) [accepted]  https://www.youtube.com/watch?v=s6N8KoCnI_A
 
-425. https://www.youtube.com/watch?v=dROlzvNn_lE — рекордов: 2
+426. https://www.youtube.com/watch?v=dROlzvNn_lE — рекордов: 2
      #870 ErebuS — 100%  Mohib faisal (id 14122) [accepted]  https://www.youtube.com/watch?v=dROlzvNn_lE
      #870 ErebuS — 100%  HappyMoby (id 32594) [accepted]  https://www.youtube.com/watch?v=dROlzvNn_lE
 
-426. https://www.youtube.com/watch?v=g1DA3sfD9EE?si=t_tLsrXeulVkv9KK — рекордов: 5
+427. https://www.youtube.com/watch?v=g1DA3sfD9EE?si=t_tLsrXeulVkv9KK — рекордов: 5
      #870 ErebuS — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=g1DA3sfD9EE?si=t_tLsrXeulVkv9KK
      #1135 aftermath — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=g1DA3sfD9EE?si=t_tLsrXeulVkv9KK
      #1268 Twisted Tranquility — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=g1DA3sfD9EE?si=t_tLsrXeulVkv9KK
      #1317 Skrrah — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=g1DA3sfD9EE?si=t_tLsrXeulVkv9KK
      #1607 The Flawless — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=g1DA3sfD9EE?si=t_tLsrXeulVkv9KK
 
-427. https://www. — рекордов: 3
+428. https://www. — рекордов: 3
      #870 ErebuS — 100%  Ozzy (id 14717) [accepted]  https://www.
      #1036 Azurite — 100%  royen (id 15460) [accepted]  https://www.
      #1180 cytokinesis — 100%  Dorami (id 14087) [accepted]  https://www.
 
-428. https://www.youtube.com/watch?v=sgGD9ckNc8w — рекордов: 11
+429. https://www.youtube.com/watch?v=sgGD9ckNc8w — рекордов: 11
      #874 Athanatos — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=sgGD9ckNc8w
      #921 Carnage Mode — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=sgGD9ckNc8w
      #986 Carcano — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=sgGD9ckNc8w
@@ -2348,11 +2354,11 @@
      #1632 Just DANCE — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=sgGD9ckNc8w
      #1757 Anya III — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=sgGD9ckNc8w
 
-429. https://www.youtube.com/watch?v=exjYKQ0hxtc — рекордов: 2
+430. https://www.youtube.com/watch?v=exjYKQ0hxtc — рекордов: 2
      #874 Athanatos — 100%  Jeremy Clarkson (id 14608) [accepted]  https://www.youtube.com/watch?v=exjYKQ0hxtc
      #874 Athanatos — 100%  JeremyClarkson (id 15190) [accepted]  https://www.youtube.com/watch?v=exjYKQ0hxtc
 
-430. https://www.youtube.com/watch?v=MirWCeH8wwk?si=VJI8nS4jEk5900HK — рекордов: 10
+431. https://www.youtube.com/watch?v=MirWCeH8wwk?si=VJI8nS4jEk5900HK — рекордов: 10
      #874 Athanatos — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=MirWCeH8wwk?si=VJI8nS4jEk5900HK
      #921 Carnage Mode — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=MirWCeH8wwk?si=VJI8nS4jEk5900HK
      #1073 Idols — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=MirWCeH8wwk?si=VJI8nS4jEk5900HK
@@ -2364,18 +2370,18 @@
      #1796 Raindance — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=MirWCeH8wwk?si=VJI8nS4jEk5900HK
      #1822 Proteus — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=MirWCeH8wwk?si=VJI8nS4jEk5900HK
 
-431. https://www.youtube.com/watch?v=mMJSUf52M54 — рекордов: 5
+432. https://www.youtube.com/watch?v=mMJSUf52M54 — рекордов: 5
      #874 Athanatos — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=mMJSUf52M54
      #1011 Biohazard — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=mMJSUf52M54
      #1409 Vociferous — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=mMJSUf52M54
      #1528 Hydratic — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=mMJSUf52M54
      #1632 Just DANCE — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=mMJSUf52M54
 
-432. https://youtu.be/rROLXHo65Ko?si=sLksFmWn14-y5bIU — рекордов: 2
+433. https://youtu.be/rROLXHo65Ko?si=sLksFmWn14-y5bIU — рекордов: 2
      #874 Athanatos — 100%  hyperboll (id 17731) [accepted]  https://youtu.be/rROLXHo65Ko?si=sLksFmWn14-y5bIU
      #1156 Conical Depression — 100%  hyperboll (id 17731) [accepted]  https://youtu.be/rROLXHo65Ko?si=dTgCPCh-N7q4ACCN
 
-433. https://youtu.be/7PBwK4ybNwc — рекордов: 6
+434. https://youtu.be/7PBwK4ybNwc — рекордов: 6
      #874 Athanatos — 100%  sundown (id 3648) [accepted]  https://youtu.be/7PBwK4ybNwc
      #1070 A Home For Flowers — 100%  sundown (id 3648) [accepted]  https://youtu.be/7PBwK4ybNwc
      #1335 Fexty — 100%  sundown (id 3648) [accepted]  https://youtu.be/7PBwK4ybNwc
@@ -2383,7 +2389,7 @@
      #1759 Azurite — 100%  sundown (id 3648) [accepted]  https://youtu.be/7PBwK4ybNwc
      #1765 Mizureta — 100%  sundown (id 3648) [accepted]  https://youtu.be/7PBwK4ybNwc
 
-434. https://www.youtube.com/watch?v=x5fijzuN9Ys — рекордов: 15
+435. https://www.youtube.com/watch?v=x5fijzuN9Ys — рекордов: 15
      #874 Athanatos — 100%  goobs (id 67377) [accepted]  https://www.youtube.com/watch?v=x5fijzuN9Ys
      #931 Asmodeus — 100%  goobs (id 67377) [accepted]  https://www.youtube.com/watch?v=x5fijzuN9Ys
      #988 gravity — 100%  goobs (id 67377) [accepted]  https://www.youtube.com/watch?v=x5fijzuN9Ys
@@ -2400,13 +2406,13 @@
      #1734 Cataclysm — 100%  goobs (id 67377) [accepted]  https://www.youtube.com/watch?v=x5fijzuN9Ys
      #1834 Acu — 100%  goobs (id 67377) [accepted]  https://www.youtube.com/watch?v=x5fijzuN9Ys
 
-435. https://www.youtube.com/watch?v=8NjqmYNcw7k&t=120 — рекордов: 4
+436. https://www.youtube.com/watch?v=8NjqmYNcw7k&t=120 — рекордов: 4
      #875 SPEEDRUN — 100%  returbio (id 34836) [accepted]  https://www.youtube.com/watch?v=8NjqmYNcw7k&t=120
      #896 Mystic — 100%  returbio (id 34836) [accepted]  https://www.youtube.com/watch?v=8NjqmYNcw7k&t=250
      #1564 Broken Signal — 100%  returbio (id 34836) [accepted]  https://www.youtube.com/watch?v=8NjqmYNcw7k
      #1582 Breakout — 100%  returbio (id 34836) [accepted]  https://www.youtube.com/watch?v=8NjqmYNcw7k&t=360
 
-436. https://youtu.be/FFSZ3NfbVok?t=580 — рекордов: 6
+437. https://youtu.be/FFSZ3NfbVok?t=580 — рекордов: 6
      #900 Dusker Processing — 100%  SliderBreaks (id 33523) [accepted]  https://youtu.be/FFSZ3NfbVok?t=580
      #1086 Down Bass — 100%  SliderBreaks (id 33523) [accepted]  https://youtu.be/FFSZ3NfbVok?t=485
      #1589 Heart Attack — 100%  SliderBreaks (id 33523) [accepted]  https://youtu.be/FFSZ3NfbVok?t=339
@@ -2414,66 +2420,66 @@
      #1771 Komodo — 100%  SliderBreaks (id 33523) [accepted]  https://youtu.be/FFSZ3NfbVok?t=72
      #1867 rauchkammer — 100%  SliderBreaks (id 33523) [accepted]  https://youtu.be/FFSZ3NfbVok
 
-437. https://www.youtube.com/watch?v=EWPTC063ZYc — рекордов: 2
+438. https://www.youtube.com/watch?v=EWPTC063ZYc — рекордов: 2
      #902 Eleos — 100%  Paip (id 14235) [accepted]  https://www.youtube.com/watch?v=EWPTC063ZYc
      #1183 Digital Disarray — 100%  Paip (id 14235) [accepted]  https://www.youtube.com/watch?v=EWPTC063ZYc
 
-438. https://youtu.be/4ogmOjBD9gc?t=263 — рекордов: 4
+439. https://youtu.be/4ogmOjBD9gc?t=263 — рекордов: 4
      #905 Ithacropolis — 100%  LanLiangator (id 6547) [accepted]  https://youtu.be/4ogmOjBD9gc?t=263
      #1098 Le Fishe — 100%  LanLiangator (id 6547) [accepted]  https://youtu.be/4ogmOjBD9gc?t=12
      #1340 The Ultimate Return — 100%  LanLiangator (id 6547) [accepted]  https://youtu.be/4ogmOjBD9gc?t=106
      #1730 Jumping Demons — 100%  LanLiangator (id 6547) [accepted]  https://youtu.be/4ogmOjBD9gc?t=401
 
-439. https://www.youtube.com/watch?v=hS7QmV7kjP0 — рекордов: 2
+440. https://www.youtube.com/watch?v=hS7QmV7kjP0 — рекордов: 2
      #909 MadMansion — 100%  HargChucu (id 13870) [accepted]  https://www.youtube.com/watch?v=hS7QmV7kjP0
      #909 MadMansion — 100%  HargChucu핫츄쿠 (id 15804) [accepted]  https://www.youtube.com/watch?v=hS7QmV7kjP0
 
-440. https://www.youtube.com/watch?v=eyn6n_m26hQ — рекордов: 2
+441. https://www.youtube.com/watch?v=eyn6n_m26hQ — рекордов: 2
      #918 The Hell Inferno — 100%  returbio (id 34836) [accepted]  https://www.youtube.com/watch?v=eyn6n_m26hQ
      #1612 Uprise — 100%  returbio (id 34836) [accepted]  https://youtu.be/eyn6n_m26hQ?t=93
 
-441. https://www.youtube.com/watch?v=L7nb9IOykeU — рекордов: 2
+442. https://www.youtube.com/watch?v=L7nb9IOykeU — рекордов: 2
      #919 EnvY — 100%  BrianTheBurger (id 13711) [accepted]  https://www.youtube.com/watch?v=L7nb9IOykeU
      #919 EnvY — 100%  Technical (id 14225) [accepted]  https://www.youtube.com/watch?v=L7nb9IOykeU
 
-442. https://www.youtube.com/watch?v=Rq55-zq32a4 — рекордов: 2
+443. https://www.youtube.com/watch?v=Rq55-zq32a4 — рекордов: 2
      #921 Carnage Mode — 100%  Neon (id 15450) [accepted]  https://www.youtube.com/watch?v=Rq55-zq32a4
      #921 Carnage Mode — 100%  Neon_ (id 28821) [accepted]  https://www.youtube.com/watch?v=Rq55-zq32a4&list=PLX2WjXygToT_19Vj9Jy1-XxNLeRI_jxRh&index=22
 
-443. https://youtu.be/svMI65khFCs?si=ApJaASs1y73U8G5- — рекордов: 2
+444. https://youtu.be/svMI65khFCs?si=ApJaASs1y73U8G5- — рекордов: 2
      #921 Carnage Mode — 100%  Isshue (id 22876) [accepted]  https://youtu.be/svMI65khFCs?si=ApJaASs1y73U8G5-
      #986 Carcano — 100%  Isshue (id 22876) [accepted]  https://youtu.be/svMI65khFCs
 
-444. https://youtu.be/uGBbzjCZGw0 — рекордов: 2
+445. https://youtu.be/uGBbzjCZGw0 — рекордов: 2
      #921 Carnage Mode — 100%  TheAmq (id 29673) [accepted]  https://youtu.be/uGBbzjCZGw0
      #921 Carnage Mode — 100%  bafnuipraidu (id 55849) [accepted]  https://m.youtube.com/watch?v=uGBbzjCZGw0
 
-445. https://www.youtube.com/watch?v=uwXtcsnaamQ — рекордов: 2
+446. https://www.youtube.com/watch?v=uwXtcsnaamQ — рекордов: 2
      #921 Carnage Mode — 100%  hisewi (id 56534) [waiting]  https://www.youtube.com/watch?v=uwXtcsnaamQ
      #1802 Prismatic — 100%  hisewi (id 56534) [waiting]  https://www.youtube.com/watch?v=uwXtcsnaamQ
 
-446. https://youtu.be/sGQh6n-rjRA — рекордов: 3
+447. https://youtu.be/sGQh6n-rjRA — рекордов: 3
      #924 CHROMA II — 100%  dantor (id 6978) [accepted]  https://youtu.be/sGQh6n-rjRA
      #1483 Shukufuku — 100%  dantor (id 6978) [accepted]  https://youtu.be/sGQh6n-rjRA
      #1833 Precipitance — 100%  dantor (id 6978) [accepted]  https://youtu.be/sGQh6n-rjRA
 
-447. https://youtu.be/HubOH9_XuXo?t=737 — рекордов: 5
+448. https://youtu.be/HubOH9_XuXo?t=737 — рекордов: 5
      #925 Cryothorn Hell — 100%  quivie (id 4221) [accepted]  https://youtu.be/HubOH9_XuXo?t=737
      #950 Silentium Gradas — 100%  quivie (id 4221) [accepted]  https://youtu.be/HubOH9_XuXo?t=562
      #1193 Cat Planet — 100%  quivie (id 4221) [accepted]  https://youtu.be/HubOH9_XuXo?t=663
      #1492 The Ultimate Phase — 100%  quivie (id 4221) [accepted]  https://youtu.be/HubOH9_XuXo?t=440
      #1615 Vignette — 100%  quivie (id 4221) [accepted]  https://www.youtube.com/watch?v=HubOH9_XuXo
 
-448. https://youtu.be/LSUXzlS2yHU?si=W9C9LBUd-bHZTXWO — рекордов: 2
+449. https://youtu.be/LSUXzlS2yHU?si=W9C9LBUd-bHZTXWO — рекордов: 2
      #925 Cryothorn Hell — 100%  HeHeoH (id 8813) [accepted]  https://youtu.be/LSUXzlS2yHU?si=W9C9LBUd-bHZTXWO
      #970 Sakupen Hell — 100%  HeHeoH (id 8813) [accepted]  https://youtu.be/LSUXzlS2yHU?si=W9C9LBUd-bHZTXWO
 
-449. https://youtu.be/KCxzMnSnP8Q — рекордов: 3
+450. https://youtu.be/KCxzMnSnP8Q — рекордов: 3
      #925 Cryothorn Hell — 100%  DimanDash (id 6704) [waiting]  https://youtu.be/KCxzMnSnP8Q
      #970 Sakupen Hell — 100%  DimanDash (id 6704) [waiting]  https://youtu.be/KCxzMnSnP8Q
      #1353 Sakupen Joy — 100%  DimanDash (id 6704) [waiting]  https://youtu.be/KCxzMnSnP8Q
 
-450. https://youtu.be/zixdUJf3X2A — рекордов: 10
+451. https://youtu.be/zixdUJf3X2A — рекордов: 10
      #925 Cryothorn Hell — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/zixdUJf3X2A
      #999 Game Over — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/zixdUJf3X2A
      #1530 Artificial Dream — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/zixdUJf3X2A
@@ -2485,7 +2491,7 @@
      #1821 Ion — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/zixdUJf3X2A
      #1822 Proteus — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/zixdUJf3X2A
 
-451. https://www.youtube.com/watch?v=Kw2nk7kQjtM?si=MeA0e-sBah2vvTdM — рекордов: 10
+452. https://www.youtube.com/watch?v=Kw2nk7kQjtM?si=MeA0e-sBah2vvTdM — рекордов: 10
      #926 DARKENED — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=Kw2nk7kQjtM?si=MeA0e-sBah2vvTdM
      #1003 Molten Mercury — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=Kw2nk7kQjtM?si=MeA0e-sBah2vvTdM
      #1122 Goldcrest Palace — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=Kw2nk7kQjtM?si=MeA0e-sBah2vvTdM
@@ -2497,30 +2503,30 @@
      #1711 Forbidden Isle — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=Kw2nk7kQjtM?si=MeA0e-sBah2vvTdM
      #1729 Brimtanic Paradise — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=Kw2nk7kQjtM?si=MeA0e-sBah2vvTdM
 
-452. https://www.youtube.com/watch?v=Aic-0wPXaO8 — рекордов: 2
+453. https://www.youtube.com/watch?v=Aic-0wPXaO8 — рекордов: 2
      #926 DARKENED — 100%  nitrogd (id 20904) [accepted]  https://www.youtube.com/watch?v=Aic-0wPXaO8
      #986 Carcano — 100%  Bro9ipon111 (id 57531) [waiting]  https://youtu.be/Aic-0wPXaO8?si=EU5I3JqH7zVwQiEg
 
-453. https://www.youtube.com/watch?v=MgpMLY2HiTU — рекордов: 2
+454. https://www.youtube.com/watch?v=MgpMLY2HiTU — рекордов: 2
      #931 Asmodeus — 100%  Iiwappon77ii (id 16124) [accepted]  https://www.youtube.com/watch?v=MgpMLY2HiTU
      #931 Asmodeus — 100%  okjongmin (id 14232) [accepted]  https://www.youtube.com/watch?v=MgpMLY2HiTU
 
-454. https://www.youtube.com/watch?v=NJiyezg0F9w — рекордов: 3
+455. https://www.youtube.com/watch?v=NJiyezg0F9w — рекордов: 3
      #931 Asmodeus — 100%  WozertWW (id 17212) [accepted]  https://www.youtube.com/watch?v=NJiyezg0F9w
      #1582 Breakout — 100%  WozertWW (id 17212) [accepted]  https://www.youtube.com/watch?v=NJiyezg0F9w
      #1799 Tesseract — 100%  WozertWW (id 17212) [accepted]  https://www.youtube.com/watch?v=NJiyezg0F9w
 
-455. https://www.youtube.com/watch?v=4ZT13nIU3J8 — рекордов: 2
+456. https://www.youtube.com/watch?v=4ZT13nIU3J8 — рекордов: 2
      #931 Asmodeus — 100%  spiderongamepad (id 20916) [accepted]  https://www.youtube.com/watch?v=4ZT13nIU3J8
      #1867 rauchkammer — 100%  spiderongamepad (id 20916) [accepted]  https://www.youtube.com/watch?v=4ZT13nIU3J8
 
-456. https://www.youtube.com/watch?v=Q9XqXobYhKo?si=MWTRVWdQx_FRlkQS — рекордов: 4
+457. https://www.youtube.com/watch?v=Q9XqXobYhKo?si=MWTRVWdQx_FRlkQS — рекордов: 4
      #933 Falcon16 — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=Q9XqXobYhKo?si=MWTRVWdQx_FRlkQS
      #1525 Sky tech — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=Q9XqXobYhKo?si=MWTRVWdQx_FRlkQS
      #1564 Broken Signal — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=Q9XqXobYhKo?si=MWTRVWdQx_FRlkQS
      #1637 Explosion — 100%  theworldofme (id 14547) [accepted]  https://www.youtube.com/watch?v=Q9XqXobYhKo?si=MWTRVWdQx_FRlkQS
 
-457. https://www.youtube.com/watch?v=zIRykuzKIx8 — рекордов: 12
+458. https://www.youtube.com/watch?v=zIRykuzKIx8 — рекордов: 12
      #933 Falcon16 — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zIRykuzKIx8
      #988 gravity — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zIRykuzKIx8
      #1125 Quaoar — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zIRykuzKIx8
@@ -2534,31 +2540,31 @@
      #1743 Penombre — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zIRykuzKIx8
      #1754 Lost Love — 100%  bunvee (id 14699) [accepted]  https://www.youtube.com/watch?v=zIRykuzKIx8
 
-458. https://www.youtube.com/watch?v=fNndvUf0bIc — рекордов: 3
+459. https://www.youtube.com/watch?v=fNndvUf0bIc — рекордов: 3
      #934 VendetTa — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=fNndvUf0bIc
      #950 Silentium Gradas — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=fNndvUf0bIc
      #992 Atmosphere — 100%  xmercurylamp (id 14521) [accepted]  https://www.youtube.com/watch?v=fNndvUf0bIc
 
-459. https://www.youtube.com/watch?v=STGkcB-TaVQ — рекордов: 4
+460. https://www.youtube.com/watch?v=STGkcB-TaVQ — рекордов: 4
      #934 VendetTa — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=STGkcB-TaVQ
      #1317 Skrrah — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=STGkcB-TaVQ&t=90s
      #1495 reverence — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=STGkcB-TaVQ&t=178s
      #1622 Liz — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=STGkcB-TaVQ&t=267s
 
-460. https://www.youtube.com/watch?v=y9R6nxg8rIU — рекордов: 2
+461. https://www.youtube.com/watch?v=y9R6nxg8rIU — рекордов: 2
      #938 Phobos — 100%  The Slammed (id 14872) [accepted]  https://www.youtube.com/watch?v=y9R6nxg8rIU
      #938 Phobos — 100%  TheSlammed (id 15516) [accepted]  https://www.youtube.com/watch?v=y9R6nxg8rIU
 
-461. https://www.youtube.com/watch?v=Mi8Dd6HkVxA — рекордов: 2
+462. https://www.youtube.com/watch?v=Mi8Dd6HkVxA — рекордов: 2
      #938 Phobos — 100%  Vir3x (id 3719) [accepted]  https://www.youtube.com/watch?v=Mi8Dd6HkVxA
      #938 Phobos — 100%  Virex (id 15969) [accepted]  https://www.youtube.com/watch?v=Mi8Dd6HkVxA
 
-462. https://www.youtube.com/watch?v=Um-fLgl4Muw?si=2R0VrkUj-rEu5ykj — рекордов: 3
+463. https://www.youtube.com/watch?v=Um-fLgl4Muw?si=2R0VrkUj-rEu5ykj — рекордов: 3
      #938 Phobos — 100%  wPopoff (id 13502) [accepted]  https://www.youtube.com/watch?v=Um-fLgl4Muw?si=2R0VrkUj-rEu5ykj
      #970 Sakupen Hell — 100%  wPopoff (id 13502) [accepted]  https://www.youtube.com/watch?v=Um-fLgl4Muw?si=2R0VrkUj-rEu5ykj
      #1100 Bloodbath — 100%  wPopoff (id 13502) [accepted]  https://www.youtube.com/watch?v=Um-fLgl4Muw?si=2R0VrkUj-rEu5ykj
 
-463. https://youtu.be/X-zIjQYYG-U?t=1631 — рекордов: 15
+464. https://youtu.be/X-zIjQYYG-U?t=1631 — рекордов: 15
      #940 OPSM1 — 100%  Willow (id 6599) [accepted]  https://youtu.be/X-zIjQYYG-U?t=1631
      #1023 Barbaros Finale — 100%  Willow (id 6599) [accepted]  https://youtu.be/X-zIjQYYG-U?t=852
      #1147 Galaxy Gas — 100%  Willow (id 6599) [accepted]  https://youtu.be/X-zIjQYYG-U
@@ -2575,11 +2581,11 @@
      #1804 PARADISE POINT — 100%  Willow (id 6599) [accepted]  https://youtu.be/X-zIjQYYG-U?t=1492
      #1867 rauchkammer — 100%  Willow (id 6599) [accepted]  https://youtu.be/X-zIjQYYG-U?t=1721
 
-464. https://youtu.be/rvCsBTQHCoQ?si=4JthiUj9BENG8P7n — рекордов: 2
+465. https://youtu.be/rvCsBTQHCoQ?si=4JthiUj9BENG8P7n — рекордов: 2
      #947 EXPLICIT — 100%  gmdjackson (id 16749) [accepted]  https://youtu.be/rvCsBTQHCoQ?si=4JthiUj9BENG8P7n
      #1551 FISH FISH GODMODE — 100%  gmdjackson (id 16749) [accepted]  https://youtu.be/rvCsBTQHCoQ?si=4JthiUj9BENG8P7n
 
-465. https://www.youtube.com/watch?v=lbZ2jlK6X_w — рекордов: 11
+466. https://www.youtube.com/watch?v=lbZ2jlK6X_w — рекордов: 11
      #947 EXPLICIT — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=lbZ2jlK6X_w
      #1459 CANCAN — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=lbZ2jlK6X_w
      #1526 doradura — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=lbZ2jlK6X_w
@@ -2592,11 +2598,11 @@
      #1765 Mizureta — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=lbZ2jlK6X_w
      #1798 Shine For Me — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=lbZ2jlK6X_w
 
-466. https://www.youtube.com/watch?v=70F2Lqzfxy8 — рекордов: 2
+467. https://www.youtube.com/watch?v=70F2Lqzfxy8 — рекордов: 2
      #947 EXPLICIT — 100%  lKapso (id 35494) [accepted]  https://www.youtube.com/watch?v=70F2Lqzfxy8
      #947 EXPLICIT — 100%  Ikapso (id 63602) [accepted]  https://youtu.be/70F2Lqzfxy8?si=mYeSGXQHg6hWZXlo
 
-467. https://youtu.be/93RlQ2onLqk?si=RHCP1OWAqYxW4nM3 — рекордов: 11
+468. https://youtu.be/93RlQ2onLqk?si=RHCP1OWAqYxW4nM3 — рекордов: 11
      #947 EXPLICIT — 100%  M0Ro (id 13865) [accepted]  https://youtu.be/93RlQ2onLqk?si=RHCP1OWAqYxW4nM3
      #992 Atmosphere — 100%  M0Ro (id 13865) [accepted]  https://youtu.be/93RlQ2onLqk?si=RHCP1OWAqYxW4nM3
      #1015 Monstercat — 100%  M0Ro (id 13865) [accepted]  https://youtu.be/93RlQ2onLqk?si=RHCP1OWAqYxW4nM3
@@ -2609,63 +2615,63 @@
      #1822 Proteus — 100%  M0Ro (id 13865) [accepted]  https://youtu.be/93RlQ2onLqk?si=RHCP1OWAqYxW4nM3
      #1828 Red World — 100%  M0Ro (id 13865) [accepted]  https://youtu.be/93RlQ2onLqk?si=ve4AjfuifND_1FZ_
 
-468. https://www.youtube.com/watch?v=cTm60Qy6rd0 — рекордов: 5
+469. https://www.youtube.com/watch?v=cTm60Qy6rd0 — рекордов: 5
      #950 Silentium Gradas — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=cTm60Qy6rd0
      #952 Tenth Circle — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=cTm60Qy6rd0
      #1003 Molten Mercury — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=cTm60Qy6rd0
      #1089 Aura — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=cTm60Qy6rd0
      #1169 PURE VALE — 100%  Twister21 (id 14233) [accepted]  https://www.youtube.com/watch?v=cTm60Qy6rd0
 
-469. https://youtu.be/EpyZVP_Fbwc?si=mdunAK47ycLH4mBT — рекордов: 2
+470. https://youtu.be/EpyZVP_Fbwc?si=mdunAK47ycLH4mBT — рекордов: 2
      #950 Silentium Gradas — 100%  warpshock (id 16756) [accepted]  https://youtu.be/EpyZVP_Fbwc?si=mdunAK47ycLH4mBT
      #1867 rauchkammer — 100%  warpshock (id 16756) [accepted]  https://youtu.be/EpyZVP_Fbwc?si=mdunAK47ycLH4mBT
 
-470. https://www.youtube.com/watch?v=Tc6-sIxmHvs — рекордов: 2
+471. https://www.youtube.com/watch?v=Tc6-sIxmHvs — рекордов: 2
      #951 Blade of Justice — 100%  Itzqund (id 6733) [accepted]  https://www.youtube.com/watch?v=Tc6-sIxmHvs
      #1135 aftermath — 100%  Itzqund (id 6733) [accepted]  https://www.youtube.com/watch?v=Tc6-sIxmHvs
 
-471. https://www.youtube.com/watch?v=-oV3g4DnBMg — рекордов: 2
+472. https://www.youtube.com/watch?v=-oV3g4DnBMg — рекордов: 2
      #951 Blade of Justice — 100%  Miro (id 16559) [accepted]  https://www.youtube.com/watch?v=-oV3g4DnBMg
      #951 Blade of Justice — 100%  MirQ (id 15258) [accepted]  https://www.youtube.com/watch?v=-oV3g4DnBMg
 
-472. https://www.youtube.com/watch?v=_qJFMzyt53Q — рекордов: 2
+473. https://www.youtube.com/watch?v=_qJFMzyt53Q — рекордов: 2
      #951 Blade of Justice — 100%  OpticIlluzhion (id 14067) [accepted]  https://www.youtube.com/watch?v=_qJFMzyt53Q
      #1100 Bloodbath — 100%  OpticIlluzhion (id 14067) [accepted]  https://www.youtube.com/watch?v=_qJFMzyt53Q
 
-473. https://www.youtube.com/watch?v=4q_4tS0bde4 — рекордов: 2
+474. https://www.youtube.com/watch?v=4q_4tS0bde4 — рекордов: 2
      #951 Blade of Justice — 100%  SantiUzZ (id 15092) [accepted]  https://www.youtube.com/watch?v=4q_4tS0bde4
      #951 Blade of Justice — 100%  Suniixx (id 2080) [accepted]  https://www.youtube.com/watch?v=4q_4tS0bde4
 
-474. https://www.youtube.com/watch?v=VnXXO9kbfk0?si=s1LWXpjdIOHfrhQB — рекордов: 4
+475. https://www.youtube.com/watch?v=VnXXO9kbfk0?si=s1LWXpjdIOHfrhQB — рекордов: 4
      #951 Blade of Justice — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=VnXXO9kbfk0?si=s1LWXpjdIOHfrhQB
      #990 Anahita — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=VnXXO9kbfk0?si=s1LWXpjdIOHfrhQB
      #1380 Red World Rebirth — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=VnXXO9kbfk0?si=s1LWXpjdIOHfrhQB
      #1478 HURRICANE — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=VnXXO9kbfk0?si=s1LWXpjdIOHfrhQB
 
-475. https://youtu.be/vHolkFVGCmc?si=c2UCXTBvq3rg0_ks — рекордов: 2
+476. https://youtu.be/vHolkFVGCmc?si=c2UCXTBvq3rg0_ks — рекордов: 2
      #951 Blade of Justice — 100%  AnanasGMD (id 17341) [accepted]  https://youtu.be/vHolkFVGCmc?si=c2UCXTBvq3rg0_ks
      #951 Blade of Justice — 100%  Archimonde (id 21510) [accepted]  https://youtu.be/vHolkFVGCmc?si=LV4vSSwMNHKhW-jP
 
-476. https://youtu.be/LynHKGGRSKk — рекордов: 2
+477. https://youtu.be/LynHKGGRSKk — рекордов: 2
      #951 Blade of Justice — 100%  saiyomi (id 6350) [accepted]  https://youtu.be/LynHKGGRSKk
      #1711 Forbidden Isle — 100%  saiyomi (id 6350) [accepted]  https://youtu.be/LynHKGGRSKk
 
-477. https://www.youtube.com/watch?v=bT7WepaRaqw&t=5s — рекордов: 2
+478. https://www.youtube.com/watch?v=bT7WepaRaqw&t=5s — рекордов: 2
      #951 Blade of Justice — 100%  masi4ka (id 8804) [accepted]  https://www.youtube.com/watch?v=bT7WepaRaqw&t=5s
      #1261 PixelSonic — 100%  masi4ka (id 8804) [accepted]  https://www.youtube.com/watch?v=bT7WepaRaqw&t=5s
 
-478. https://www.youtube.com/watch?v=808syZpw0eU — рекордов: 5
+479. https://www.youtube.com/watch?v=808syZpw0eU — рекордов: 5
      #951 Blade of Justice — 100%  vexxx (id 20359) [accepted]  https://www.youtube.com/watch?v=808syZpw0eU
      #1100 Bloodbath — 100%  vexxx (id 20359) [accepted]  https://www.youtube.com/watch?v=808syZpw0eU
      #1617 Allegiance — 100%  vexxx (id 20359) [accepted]  https://www.youtube.com/watch?v=808syZpw0eU
      #1734 Cataclysm — 100%  vexxx (id 20359) [accepted]  https://www.youtube.com/watch?v=808syZpw0eU
      #1834 Acu — 100%  vexxx (id 20359) [accepted]  https://www.youtube.com/watch?v=808syZpw0eU
 
-479. https://youtu.be/a6PaP-0YZj8 — рекордов: 2
+480. https://youtu.be/a6PaP-0YZj8 — рекордов: 2
      #951 Blade of Justice — 100%  Kuyix (id 6479) [accepted]  https://youtu.be/a6PaP-0YZj8
      #1711 Forbidden Isle — 100%  Kuyix (id 6479) [accepted]  https://youtu.be/a6PaP-0YZj8
 
-480. https://youtu.be/BQH2AhIgGg0 — рекордов: 17
+481. https://youtu.be/BQH2AhIgGg0 — рекордов: 17
      #951 Blade of Justice — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/BQH2AhIgGg0
      #1027 PROTOFLICKER — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/BQH2AhIgGg0
      #1059 OOPZ — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/BQH2AhIgGg0
@@ -2684,34 +2690,34 @@
      #1755 Dismal Duststorm — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/BQH2AhIgGg0
      #1821 Ion — 100%  MRTrombocit (id 18505) [accepted]  https://youtu.be/BQH2AhIgGg0
 
-481. https://youtu.be/ilKJyLyLryc?si=CEEhQxDAErIshJTW — рекордов: 2
+482. https://youtu.be/ilKJyLyLryc?si=CEEhQxDAErIshJTW — рекордов: 2
      #951 Blade of Justice — 100%  Qzerdd (id 17561) [accepted]  https://youtu.be/ilKJyLyLryc?si=CEEhQxDAErIshJTW
      #1869 Gunslinga Corridor — 100%  Qzerdd (id 17561) [accepted]  https://youtu.be/ilKJyLyLryc?si=CEEhQxDAErIshJTW
 
-482. https://youtu.be/b1ahJKbg8iM?si=9Rytte5bHosCw_yR — рекордов: 5
+483. https://youtu.be/b1ahJKbg8iM?si=9Rytte5bHosCw_yR — рекордов: 5
      #951 Blade of Justice — 100%  Dfeattt (id 27828) [accepted]  https://youtu.be/b1ahJKbg8iM?si=9Rytte5bHosCw_yR
      #1573 La Llorona — 100%  Dfeattt (id 27828) [accepted]  https://youtu.be/b1ahJKbg8iM?si=9Rytte5bHosCw_yR
      #1577 Rayovac — 100%  Dfeattt (id 27828) [accepted]  https://youtu.be/b1ahJKbg8iM?si=9Rytte5bHosCw_yR
      #1749 niwa — 100%  Dfeattt (id 27828) [accepted]  https://youtu.be/b1ahJKbg8iM?si=9Rytte5bHosCw_yR
      #1758 Make It Drop — 100%  Dfeattt (id 27828) [accepted]  https://youtu.be/b1ahJKbg8iM?si=9Rytte5bHosCw_yR
 
-483. https://youtu.be/zMcadwIBSWM — рекордов: 2
+484. https://youtu.be/zMcadwIBSWM — рекордов: 2
      #951 Blade of Justice — 100%  Meeposick (id 24027) [accepted]  https://youtu.be/zMcadwIBSWM
      #970 Sakupen Hell — 100%  Meeposick (id 24027) [accepted]  https://youtu.be/zMcadwIBSWM
 
-484. https://www.youtube.com/watch?v=Ww3XbFi6hgs — рекордов: 4
+485. https://www.youtube.com/watch?v=Ww3XbFi6hgs — рекордов: 4
      #952 Tenth Circle — 100%  anix (id 16587) [accepted]  https://www.youtube.com/watch?v=Ww3XbFi6hgs
      #1335 Fexty — 100%  anix (id 16587) [accepted]  https://www.youtube.com/watch?v=Ww3XbFi6hgs
      #1681 8o X — 100%  anix (id 16587) [accepted]  https://www.youtube.com/watch?v=Ww3XbFi6hgs
      #1806 Thanatophobia — 100%  anix (id 16587) [accepted]  https://www.youtube.com/watch?v=Ww3XbFi6hgs
 
-485. https://www.youtube.com/watch?v=pJjFfmzYUD8?si=ltqlDgkBC6VCKOBJ — рекордов: 4
+486. https://www.youtube.com/watch?v=pJjFfmzYUD8?si=ltqlDgkBC6VCKOBJ — рекордов: 4
      #952 Tenth Circle — 100%  Teno (id 14191) [accepted]  https://www.youtube.com/watch?v=pJjFfmzYUD8?si=ltqlDgkBC6VCKOBJ
      #1472 Napalm — 100%  Teno (id 14191) [accepted]  https://www.youtube.com/watch?v=pJjFfmzYUD8?si=ltqlDgkBC6VCKOBJ
      #1543 Crowd Control — 100%  Teno (id 14191) [accepted]  https://www.youtube.com/watch?v=pJjFfmzYUD8?si=ltqlDgkBC6VCKOBJ
      #1833 Precipitance — 100%  Teno (id 14191) [accepted]  https://www.youtube.com/watch?v=pJjFfmzYUD8?si=ltqlDgkBC6VCKOBJ
 
-486. https://www.youtube.com/watch?v=1ofQFKPZ4u8 — рекордов: 7
+487. https://www.youtube.com/watch?v=1ofQFKPZ4u8 — рекордов: 7
      #952 Tenth Circle — 100%  truegaymer (id 5600) [accepted]  https://www.youtube.com/watch?v=1ofQFKPZ4u8
      #970 Sakupen Hell — 100%  truegaymer (id 5600) [accepted]  https://www.youtube.com/watch?v=1ofQFKPZ4u8
      #1023 Barbaros Finale — 100%  truegaymer (id 5600) [accepted]  https://www.youtube.com/watch?v=1ofQFKPZ4u8
@@ -2720,79 +2726,79 @@
      #1648 The Lost Existence — 100%  truegaymer (id 5600) [accepted]  https://www.youtube.com/watch?v=1ofQFKPZ4u8
      #1859 Lin Anya — 100%  truegaymer (id 5600) [accepted]  https://www.youtube.com/watch?v=1ofQFKPZ4u8
 
-487. https://youtu.be/cJD01NyA_ZQ?si=coYy40VUJyPiogA0 — рекордов: 5
+488. https://youtu.be/cJD01NyA_ZQ?si=coYy40VUJyPiogA0 — рекордов: 5
      #952 Tenth Circle — 100%  JustaCheemsDoge (id 19623) [accepted]  https://youtu.be/cJD01NyA_ZQ?si=coYy40VUJyPiogA0
      #1495 reverence — 100%  JustaCheemsDoge (id 19623) [accepted]  https://youtu.be/cJD01NyA_ZQ?si=coYy40VUJyPiogA0
      #1749 niwa — 100%  JustaCheemsDoge (id 19623) [accepted]  https://youtu.be/cJD01NyA_ZQ?si=coYy40VUJyPiogA0
      #1759 Azurite — 100%  JustaCheemsDoge (id 19623) [accepted]  https://youtu.be/cJD01NyA_ZQ?si=coYy40VUJyPiogA0
      #1833 Precipitance — 100%  JustaCheemsDoge (id 19623) [accepted]  https://youtu.be/cJD01NyA_ZQ?si=coYy40VUJyPiogA0
 
-488. https://youtu.be/uqVFIfKeQHE — рекордов: 2
+489. https://youtu.be/uqVFIfKeQHE — рекордов: 2
      #952 Tenth Circle — 100%  Blamsus (id 12448) [accepted]  https://youtu.be/uqVFIfKeQHE
      #1734 Cataclysm — 100%  Blamsus (id 12448) [accepted]  https://youtu.be/uqVFIfKeQHE
 
-489. https://youtu.be/CsJ0zBUgitc — рекордов: 4
+490. https://youtu.be/CsJ0zBUgitc — рекордов: 4
      #952 Tenth Circle — 100%  ScorishaGD (id 6661) [accepted]  https://youtu.be/CsJ0zBUgitc
      #1523 3ABNCNMOCT6 — 100%  ScorishaGD (id 6661) [accepted]  https://youtu.be/CsJ0zBUgitc
      #1732 Me Lin A — 100%  ScorishaGD (id 6661) [accepted]  https://youtu.be/CsJ0zBUgitc
      #1792 Expedition — 100%  ScorishaGD (id 6661) [accepted]  https://youtu.be/CsJ0zBUgitc
 
-490. https://youtu.be/HIPQ_nDlKwY — рекордов: 3
+491. https://youtu.be/HIPQ_nDlKwY — рекордов: 3
      #952 Tenth Circle — 100%  Playemir (id 18581) [accepted]  https://youtu.be/HIPQ_nDlKwY
      #1018 Revelations — 100%  Playemir (id 18581) [accepted]  https://youtu.be/HIPQ_nDlKwY
      #1075 Prismatic Haze — 100%  Playemir (id 18581) [accepted]  https://youtu.be/HIPQ_nDlKwY
 
-491. https://www.youtube.com/watch?v=l-NwhZd1IdE?si=H773nTK1wLZw-MoR — рекордов: 4
+492. https://www.youtube.com/watch?v=l-NwhZd1IdE?si=H773nTK1wLZw-MoR — рекордов: 4
      #961 Betrayal of Fate — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=l-NwhZd1IdE?si=H773nTK1wLZw-MoR
      #1366 Hydraulic Overdrive — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=l-NwhZd1IdE?si=H773nTK1wLZw-MoR
      #1674 MELTDOWN — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=l-NwhZd1IdE?si=H773nTK1wLZw-MoR
      #1701 IDOL19 — 100%  Vikings (id 14220) [accepted]  https://www.youtube.com/watch?v=l-NwhZd1IdE?si=H773nTK1wLZw-MoR
 
-492. https://www.youtube.com/watch?v=LlJbCkiFeVs — рекордов: 2
+493. https://www.youtube.com/watch?v=LlJbCkiFeVs — рекордов: 2
      #967 Artifice — 100%  kamurutii (id 15327) [accepted]  https://www.youtube.com/watch?v=LlJbCkiFeVs
      #967 Artifice — 100%  にぼし (id 15301) [accepted]  https://www.youtube.com/watch?v=LlJbCkiFeVs
 
-493. https://www.youtube.com/watch?v=ed27JJ6O2Io&amp;t — рекордов: 2
+494. https://www.youtube.com/watch?v=ed27JJ6O2Io&amp;t — рекордов: 2
      #970 Sakupen Hell — 100%  0Epic0 (id 6834) [accepted]  https://www.youtube.com/watch?v=ed27JJ6O2Io&amp;t
      #970 Sakupen Hell — 100%  QuarTez (id 6828) [accepted]  https://www.youtube.com/watch?v=ed27JJ6O2Io
 
-494. https://www.youtube.com/watch?v=du4E1_YeDCU — рекордов: 2
+495. https://www.youtube.com/watch?v=du4E1_YeDCU — рекордов: 2
      #970 Sakupen Hell — 100%  Sharkwave (id 14286) [accepted]  https://www.youtube.com/watch?v=du4E1_YeDCU
      #970 Sakupen Hell — 100%  sharkwave31 (id 14283) [accepted]  https://www.youtube.com/watch?v=du4E1_YeDCU
 
-495. https://www.youtube.com/watch?v=kdOgvyxZWhw?si=snjRSzf3WbVYUeGv — рекордов: 5
+496. https://www.youtube.com/watch?v=kdOgvyxZWhw?si=snjRSzf3WbVYUeGv — рекордов: 5
      #970 Sakupen Hell — 100%  Vegardo (id 3286) [accepted]  https://www.youtube.com/watch?v=kdOgvyxZWhw?si=snjRSzf3WbVYUeGv
      #1114 A Bizarre Phantasm — 100%  Vegardo (id 3286) [accepted]  https://www.youtube.com/watch?v=kdOgvyxZWhw?si=snjRSzf3WbVYUeGv
      #1335 Fexty — 100%  Vegardo (id 3286) [accepted]  https://www.youtube.com/watch?v=kdOgvyxZWhw?si=snjRSzf3WbVYUeGv
      #1627 night party — 100%  Vegardo (id 3286) [accepted]  https://www.youtube.com/watch?v=kdOgvyxZWhw?si=snjRSzf3WbVYUeGv
      #1648 The Lost Existence — 100%  Vegardo (id 3286) [accepted]  https://www.youtube.com/watch?v=kdOgvyxZWhw?si=snjRSzf3WbVYUeGv
 
-496. https://www.youtube.com/watch?v=s57oJ9PqJak — рекордов: 3
+497. https://www.youtube.com/watch?v=s57oJ9PqJak — рекордов: 3
      #970 Sakupen Hell — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=s57oJ9PqJak
      #1135 aftermath — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=s57oJ9PqJak
      #1734 Cataclysm — 100%  ViperVenom95 (id 16496) [accepted]  https://www.youtube.com/watch?v=s57oJ9PqJak
 
-497. https://www.youtube.com/watch?v=sUNFNoScVSQ — рекордов: 2
+498. https://www.youtube.com/watch?v=sUNFNoScVSQ — рекордов: 2
      #970 Sakupen Hell — 100%  WicHo (id 14979) [accepted]  https://www.youtube.com/watch?v=sUNFNoScVSQ
      #970 Sakupen Hell — 100%  WIL (id 13784) [accepted]  https://www.youtube.com/watch?v=sUNFNoScVSQ
 
-498. https://youtu.be/E3Yyo1PnWx0 — рекордов: 2
+499. https://youtu.be/E3Yyo1PnWx0 — рекордов: 2
      #970 Sakupen Hell — 100%  Pulsarishko (id 8166) [accepted]  https://youtu.be/E3Yyo1PnWx0
      #1193 Cat Planet — 100%  Pulsarishko (id 8166) [accepted]  https://youtu.be/E3Yyo1PnWx0
 
-499. https://youtu.be/0kJWVePsgFg — рекордов: 5
+500. https://youtu.be/0kJWVePsgFg — рекордов: 5
      #970 Sakupen Hell — 100%  JustHelli (id 36267) [accepted]  https://youtu.be/0kJWVePsgFg
      #1056 SLAY MOMENT — 100%  JustHelli (id 36267) [accepted]  https://youtu.be/0kJWVePsgFg
      #1450 Wacky McWhackface v2 — 100%  JustHelli (id 36267) [accepted]  https://youtu.be/0kJWVePsgFg
      #1738 Nostalgic Overdrive — 100%  JustHelli (id 36267) [accepted]  https://youtu.be/0kJWVePsgFg
      #1757 Anya III — 100%  JustHelli (id 36267) [accepted]  https://youtu.be/0kJWVePsgFg
 
-500. https://youtu.be/LAaXOrcRklA?si=l2Y4chzqv4eBWkYh&t=79 — рекордов: 3
+501. https://youtu.be/LAaXOrcRklA?si=l2Y4chzqv4eBWkYh&t=79 — рекордов: 3
      #970 Sakupen Hell — 100%  S1deVile (id 6954) [accepted]  https://youtu.be/LAaXOrcRklA?si=l2Y4chzqv4eBWkYh&t=79
      #1216 1330X — 100%  S1deVile (id 6954) [accepted]  https://www.youtube.com/watch?v=LAaXOrcRklA
      #1822 Proteus — 100%  S1deVile (id 6954) [accepted]  https://youtu.be/LAaXOrcRklA?si=uM5eq7eEI4zpF4N3&t=140
 
-501. https://youtu.be/H1PqZ756BDs?si=AiHXJvm8JoU6BuOT — рекордов: 8
+502. https://youtu.be/H1PqZ756BDs?si=AiHXJvm8JoU6BuOT — рекордов: 8
      #970 Sakupen Hell — 100%  ThEDetectus (id 3448) [accepted]  https://youtu.be/H1PqZ756BDs?si=AiHXJvm8JoU6BuOT
      #986 Carcano — 100%  ThEDetectus (id 3448) [accepted]  https://youtu.be/H1PqZ756BDs?si=mVlxoCwWx3_-ZfN5
      #1252 Ch1ll Puddy — 100%  ThEDetectus (id 3448) [accepted]  https://youtu.be/H1PqZ756BDs?si=mVlxoCwWx3_-ZfN5
@@ -2802,29 +2808,29 @@
      #1774 Misty Mountains — 100%  ThEDetectus (id 3448) [accepted]  https://youtu.be/H1PqZ756BDs?si=AiHXJvm8JoU6BuOT
      #1822 Proteus — 100%  ThEDetectus (id 3448) [accepted]  https://youtu.be/H1PqZ756BDs?si=mVlxoCwWx3_-ZfN5
 
-502. https://youtu.be/z_Vi9LWh-6Y?si=3qfZ38x2M1lUTTxC — рекордов: 3
+503. https://youtu.be/z_Vi9LWh-6Y?si=3qfZ38x2M1lUTTxC — рекордов: 3
      #970 Sakupen Hell — 100%  Zion1234 (id 60773) [accepted]  https://youtu.be/z_Vi9LWh-6Y?si=3qfZ38x2M1lUTTxC
      #1520 Deception Dive — 100%  Zion1234 (id 60773) [accepted]  https://youtu.be/z_Vi9LWh-6Y?si=3qfZ38x2M1lUTTxC
      #1822 Proteus — 100%  Zion1234 (id 60773) [accepted]  https://youtu.be/z_Vi9LWh-6Y?si=3qfZ38x2M1lUTTxC
 
-503. https://youtu.be/JM9Tpzl_NH8?si=zJaA9KUK6QW2F2go — рекордов: 2
+504. https://youtu.be/JM9Tpzl_NH8?si=zJaA9KUK6QW2F2go — рекордов: 2
      #970 Sakupen Hell — 100%  TeFicr (id 48267) [accepted]  https://youtu.be/JM9Tpzl_NH8?si=zJaA9KUK6QW2F2go
      #1833 Precipitance — 100%  TeFicr (id 48267) [accepted]  https://youtu.be/JM9Tpzl_NH8?si=zJaA9KUK6QW2F2go
 
-504. https://www.youtube.com/watch?v=U9zquLLRnSQ — рекордов: 4
+505. https://www.youtube.com/watch?v=U9zquLLRnSQ — рекордов: 4
      #977 Absolute Solver — 100%  TimsTeam (id 6886) [accepted]  https://www.youtube.com/watch?v=U9zquLLRnSQ
      #1732 Me Lin A — 100%  TimsTeam (id 6886) [accepted]  https://youtu.be/U9zquLLRnSQ?t=186
      #1749 niwa — 100%  TimsTeam (id 6886) [accepted]  https://youtu.be/U9zquLLRnSQ?t=270
      #1759 Azurite — 100%  TimsTeam (id 6886) [accepted]  https://youtu.be/U9zquLLRnSQ?t=104
 
-505. https://youtu.be/U34_HvwTjRU?si=7ocrznvBDzjP4qsF — рекордов: 5
+506. https://youtu.be/U34_HvwTjRU?si=7ocrznvBDzjP4qsF — рекордов: 5
      #981 Screaming — 100%  сквазар (id 18111) [accepted]  https://youtu.be/U34_HvwTjRU?si=7ocrznvBDzjP4qsF
      #986 Carcano — 100%  сквазар (id 18111) [accepted]  https://youtu.be/U34_HvwTjRU?si=7ocrznvBDzjP4qsF
      #1056 SLAY MOMENT — 100%  сквазар (id 18111) [accepted]  https://youtu.be/U34_HvwTjRU?si=7ocrznvBDzjP4qsF
      #1103 CLOWNS — 100%  сквазар (id 18111) [accepted]  https://youtu.be/U34_HvwTjRU?si=7ocrznvBDzjP4qsF
      #1591 Marlboro reds — 100%  сквазар (id 18111) [accepted]  https://youtu.be/U34_HvwTjRU?si=7ocrznvBDzjP4qsF
 
-506. https://youtu.be/ywurLB0_J28?si=P5K0fOC8ErHWqf4P&t=1899 — рекордов: 16
+507. https://youtu.be/ywurLB0_J28?si=P5K0fOC8ErHWqf4P&t=1899 — рекордов: 16
      #985 Hateful Reflection — 100%  itsBlade (id 32151) [accepted]  https://youtu.be/ywurLB0_J28?si=P5K0fOC8ErHWqf4P&t=1899
      #1075 Prismatic Haze — 100%  itsBlade (id 32151) [accepted]  https://youtu.be/ywurLB0_J28?si=Fqm7F0hOz55nxAgT&t=1979
      #1086 Down Bass — 100%  itsBlade (id 32151) [accepted]  https://youtu.be/ywurLB0_J28?si=Ws-DuEVFsh9X07cU&t=541
@@ -2842,31 +2848,31 @@
      #1821 Ion — 100%  itsBlade (id 32151) [accepted]  https://youtu.be/ywurLB0_J28?si=6pXoKlfCX5lDoSg2&t=1327
      #1834 Acu — 100%  itsBlade (id 32151) [accepted]  https://youtu.be/ywurLB0_J28?si=kJDmBPAtcSvBW42k&t=175
 
-507. https://www.youtube.com/watch?v=SN6kUYmkPyg?si=omjxWYysWDmosehX — рекордов: 2
+508. https://www.youtube.com/watch?v=SN6kUYmkPyg?si=omjxWYysWDmosehX — рекордов: 2
      #986 Carcano — 100%  Crazy2002 (id 6799) [accepted]  https://www.youtube.com/watch?v=SN6kUYmkPyg?si=omjxWYysWDmosehX
      #1834 Acu — 100%  Crazy2002 (id 6799) [accepted]  https://www.youtube.com/watch?v=SN6kUYmkPyg?si=omjxWYysWDmosehX
 
-508. https://www.youtube.com/watch?v=6PSouQ8G08g — рекордов: 2
+509. https://www.youtube.com/watch?v=6PSouQ8G08g — рекордов: 2
      #986 Carcano — 100%  GXRBATIY (id 15343) [accepted]  https://www.youtube.com/watch?v=6PSouQ8G08g
      #986 Carcano — 100%  V64 (id 6740) [accepted]  https://www.youtube.com/watch?v=6PSouQ8G08g
 
-509. https://www.youtube.com/watch?v=jQPCXcekS-Y — рекордов: 2
+510. https://www.youtube.com/watch?v=jQPCXcekS-Y — рекордов: 2
      #986 Carcano — 100%  Kapinapi (id 14309) [accepted]  https://www.youtube.com/watch?v=jQPCXcekS-Y
      #986 Carcano — 100%  Kapinapi (id 14309) [accepted]  https://www.youtube.com/watch?v=jQPCXcekS-Y
 
-510. https://www.youtube.com/watch?v=2TFsn_sw4pA — рекордов: 2
+511. https://www.youtube.com/watch?v=2TFsn_sw4pA — рекордов: 2
      #986 Carcano — 100%  lumi (id 14134) [accepted]  https://www.youtube.com/watch?v=2TFsn_sw4pA
      #986 Carcano — 100%  Luminala (id 13771) [accepted]  https://www.youtube.com/watch?v=2TFsn_sw4pA
 
-511. https://www.youtube.com/watch?v=k_PSxCMab-8?si=oh1HBpY_4rfETD0T — рекордов: 2
+512. https://www.youtube.com/watch?v=k_PSxCMab-8?si=oh1HBpY_4rfETD0T — рекордов: 2
      #986 Carcano — 100%  Narwoh (id 6796) [accepted]  https://www.youtube.com/watch?v=k_PSxCMab-8?si=oh1HBpY_4rfETD0T
      #1700 Penumbra — 100%  Narwoh (id 6796) [accepted]  https://www.youtube.com/watch?v=k_PSxCMab-8?si=oh1HBpY_4rfETD0T
 
-512. https://www.youtube.com/watch?v=y8HOI9xtqTk — рекордов: 2
+513. https://www.youtube.com/watch?v=y8HOI9xtqTk — рекордов: 2
      #986 Carcano — 100%  WaysGDT (id 6806) [accepted]  https://www.youtube.com/watch?v=y8HOI9xtqTk
      #1530 Artificial Dream — 100%  WaysGDT (id 6806) [accepted]  https://www.youtube.com/watch?v=y8HOI9xtqTk
 
-513. https://www.youtube.com/watch?v=FuOb0NtIaAQ&t=214s — рекордов: 6
+514. https://www.youtube.com/watch?v=FuOb0NtIaAQ&t=214s — рекордов: 6
      #986 Carcano — 100%  Wotan (id 3329) [accepted]  https://www.youtube.com/watch?v=FuOb0NtIaAQ&t=214s
      #1259 FUTURE DEMON MACHINE — 100%  Wotan (id 3329) [accepted]  https://www.youtube.com/watch?v=FuOb0NtIaAQ&t=366s
      #1526 doradura — 100%  Wotan (id 3329) [accepted]  https://www.youtube.com/watch?v=FuOb0NtIaAQ&t=290s
@@ -2874,104 +2880,104 @@
      #1650 HyperSonic — 100%  Wotan (id 3329) [accepted]  https://www.youtube.com/watch?v=FuOb0NtIaAQ&t=84s
      #1834 Acu — 100%  Wotan (id 3329) [accepted]  https://www.youtube.com/watch?v=FuOb0NtIaAQ
 
-514. https://youtu.be/en3bAwchsfg?si=-qX2RgRSVcq4N4at — рекордов: 2
+515. https://youtu.be/en3bAwchsfg?si=-qX2RgRSVcq4N4at — рекордов: 2
      #986 Carcano — 100%  NalriM (id 30664) [accepted]  https://youtu.be/en3bAwchsfg?si=-qX2RgRSVcq4N4at
      #1100 Bloodbath — 100%  NalriM (id 30664) [accepted]  https://youtu.be/en3bAwchsfg?si=-qX2RgRSVcq4N4at
 
-515. https://youtu.be/Z5qvP7ZAWQg?si=4RbJymcSuxdkz6zJ — рекордов: 2
+516. https://youtu.be/Z5qvP7ZAWQg?si=4RbJymcSuxdkz6zJ — рекордов: 2
      #986 Carcano — 100%  lKapso (id 35494) [accepted]  https://youtu.be/Z5qvP7ZAWQg?si=4RbJymcSuxdkz6zJ
      #986 Carcano — 100%  Ikapso (id 63602) [accepted]  https://youtu.be/Z5qvP7ZAWQg?si=OyH5xZs8FiHlaYnM
 
-516. https://youtu.be/HvpNR-t3DzE?si=BvqSPHaSFchCcYCF — рекордов: 3
+517. https://youtu.be/HvpNR-t3DzE?si=BvqSPHaSFchCcYCF — рекордов: 3
      #986 Carcano — 100%  EgoritW (id 44074) [accepted]  https://youtu.be/HvpNR-t3DzE?si=BvqSPHaSFchCcYCF
      #1526 doradura — 100%  EgoritW (id 44074) [accepted]  https://youtu.be/HvpNR-t3DzE?si=BvqSPHaSFchCcYCF
      #1607 The Flawless — 100%  EgoritW (id 44074) [accepted]  https://youtu.be/HvpNR-t3DzE?si=BvqSPHaSFchCcYCF
 
-517. https://www.youtube.com/watch?v=bVoYZpoTxMM&t=161 — рекордов: 3
+518. https://www.youtube.com/watch?v=bVoYZpoTxMM&t=161 — рекордов: 3
      #986 Carcano — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=bVoYZpoTxMM&t=161
      #1582 Breakout — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=bVoYZpoTxMM&t=72
      #1649 BLACKLIGHTS — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=bVoYZpoTxMM
 
-518. https://youtu.be/kf24nkWp65Q?si=7kbKkUtaIBSy0dtE — рекордов: 2
+519. https://youtu.be/kf24nkWp65Q?si=7kbKkUtaIBSy0dtE — рекордов: 2
      #986 Carcano — 100%  Onaymus23 (id 24408) [accepted]  https://youtu.be/kf24nkWp65Q?si=7kbKkUtaIBSy0dtE
      #1607 The Flawless — 100%  Onaymus23 (id 24408) [waiting]  https://youtu.be/kf24nkWp65Q?si=7kbKkUtaIBSy0dtE
 
-519. https://youtu.be/UxuhY3Gl0C8?si=t57xIbPEbTwCg9L9 — рекордов: 3
+520. https://youtu.be/UxuhY3Gl0C8?si=t57xIbPEbTwCg9L9 — рекордов: 3
      #986 Carcano — 100%  Elmeixs (id 51197) [waiting]  https://youtu.be/UxuhY3Gl0C8?si=t57xIbPEbTwCg9L9
      #1749 niwa — 100%  Elmeixs (id 51197) [waiting]  https://youtu.be/UxuhY3Gl0C8?si=t57xIbPEbTwCg9L9
      #1784 Wavetrip — 100%  Elmeixs (id 51197) [waiting]  https://youtu.be/UxuhY3Gl0C8?si=t57xIbPEbTwCg9L9
 
-520. https://youtu.be/CG-YozWLm7Y?si=8YgRDBGz5HKIk4oL — рекордов: 2
+521. https://youtu.be/CG-YozWLm7Y?si=8YgRDBGz5HKIk4oL — рекордов: 2
      #987 Sick Outta Fashion — 100%  HeHeoH (id 8813) [accepted]  https://youtu.be/CG-YozWLm7Y?si=8YgRDBGz5HKIk4oL
      #1670 Robi — 100%  HeHeoH (id 8813) [accepted]  https://youtu.be/CG-YozWLm7Y?si=8YgRDBGz5HKIk4oL
 
-521. https://www.youtube.com/watch?v=bhn-gAXsv4o — рекордов: 2
+522. https://www.youtube.com/watch?v=bhn-gAXsv4o — рекордов: 2
      #988 gravity — 100%  Cheyne (id 14572) [accepted]  https://www.youtube.com/watch?v=bhn-gAXsv4o
      #1028 moment — 100%  Cheyne (id 14572) [accepted]  https://www.youtube.com/watch?v=bhn-gAXsv4o
 
-522. https://youtu.be/ft3V8ZF7yxs?si=uE8JqHADHAmMadiw — рекордов: 2
+523. https://youtu.be/ft3V8ZF7yxs?si=uE8JqHADHAmMadiw — рекордов: 2
      #988 gravity — 100%  Chayok (id 6094) [accepted]  https://youtu.be/ft3V8ZF7yxs?si=uE8JqHADHAmMadiw
      #1028 moment — 100%  Chayok (id 6094) [accepted]  https://youtu.be/ft3V8ZF7yxs?si=uE8JqHADHAmMadiw
 
-523. https://www.youtube.com/watch?v=utuzrILfQd8 — рекордов: 2
+524. https://www.youtube.com/watch?v=utuzrILfQd8 — рекордов: 2
      #988 gravity — 100%  narkify (id 25936) [accepted]  https://www.youtube.com/watch?v=utuzrILfQd8
      #1337 LOVE — 100%  narkify (id 25936) [accepted]  https://www.youtube.com/watch?v=utuzrILfQd8
 
-524. https://youtu.be/DGPEIiMrlMU?si=mFhg3PzYBIiK0jrQ — рекордов: 5
+525. https://youtu.be/DGPEIiMrlMU?si=mFhg3PzYBIiK0jrQ — рекордов: 5
      #988 gravity — 100%  despair240px (id 2755) [accepted]  https://youtu.be/DGPEIiMrlMU?si=mFhg3PzYBIiK0jrQ
      #1676 Hidden in the Sand — 100%  despair240px (id 2755) [accepted]  https://youtu.be/DGPEIiMrlMU?si=Odcpe3Mh4fcCg_7f&t=74
      #1683 Sweater Weather — 100%  despair240px (id 2755) [accepted]  https://youtu.be/DGPEIiMrlMU?si=7_Gq8JntqLnOxehf&t=148
      #1711 Forbidden Isle — 100%  despair240px (id 2755) [accepted]  https://youtu.be/DGPEIiMrlMU?si=dcqGTMRd0Ruxften&t=219
      #1749 niwa — 100%  despair240px (id 2755) [accepted]  https://youtu.be/DGPEIiMrlMU?si=LpojymiSJtyAbyKp&t=300
 
-525. https://www.youtube.com/watch?v=TS9Ylng9BkE — рекордов: 2
+526. https://www.youtube.com/watch?v=TS9Ylng9BkE — рекордов: 2
      #988 gravity — 100%  Vortum (id 30734) [accepted]  https://www.youtube.com/watch?v=TS9Ylng9BkE
      #1028 moment — 100%  Vortum (id 30734) [accepted]  https://www.youtube.com/watch?v=TS9Ylng9BkE
 
-526. https://www.youtube.com/watch?v=-oa1-_6KhzI — рекордов: 2
+527. https://www.youtube.com/watch?v=-oa1-_6KhzI — рекордов: 2
      #988 gravity — 100%  VisseGD (id 36876) [accepted]  https://www.youtube.com/watch?v=-oa1-_6KhzI
      #988 gravity — 100%  Visse (id 32931) [accepted]  https://www.youtube.com/watch?v=-oa1-_6KhzI
 
-527. https://youtu.be/JQ6NSusH1V4 — рекордов: 2
+528. https://youtu.be/JQ6NSusH1V4 — рекордов: 2
      #988 gravity — 100%  lKapso (id 35494) [accepted]  https://youtu.be/JQ6NSusH1V4
      #988 gravity — 100%  Ikapso (id 63602) [accepted]  https://youtu.be/JQ6NSusH1V4
 
-528. https://www.youtube.com/watch?v=BQAqdCrPABo&t=294s — рекордов: 5
+529. https://www.youtube.com/watch?v=BQAqdCrPABo&t=294s — рекордов: 5
      #988 gravity — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=BQAqdCrPABo&t=294s
      #1028 moment — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=BQAqdCrPABo&t=218s
      #1216 1330X — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=BQAqdCrPABo&t=86s
      #1527 Tung Tung Sahurcles — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=BQAqdCrPABo
      #1867 rauchkammer — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=BQAqdCrPABo&t=165s
 
-529. https://youtu.be/OhgToAGwh7Y?si=-JFp-UzxIO2gj5Dx — рекордов: 4
+530. https://youtu.be/OhgToAGwh7Y?si=-JFp-UzxIO2gj5Dx — рекордов: 4
      #988 gravity — 100%  VovaNych64 (id 12315) [accepted]  https://youtu.be/OhgToAGwh7Y?si=-JFp-UzxIO2gj5Dx
      #1075 Prismatic Haze — 100%  VovaNych64 (id 12315) [accepted]  https://youtu.be/OhgToAGwh7Y?si=yOfajPQ6rJkh7kTs
      #1086 Down Bass — 100%  VovaNych64 (id 12315) [accepted]  https://youtu.be/OhgToAGwh7Y?si=yOfajPQ6rJkh7kTs
      #1385 CRUEL — 100%  VovaNych64 (id 12315) [accepted]  https://youtu.be/OhgToAGwh7Y?si=yOfajPQ6rJkh7kTs
 
-530. https://medal.tv/games/geometry-dash/clips/nEtdeTSkSgRQoncgT?invite=cr-MSxBc3UsMzc0MzIzODM4 — рекордов: 2
+531. https://medal.tv/games/geometry-dash/clips/nEtdeTSkSgRQoncgT?invite=cr-MSxBc3UsMzc0MzIzODM4 — рекордов: 2
      #988 gravity — 100%  JonahIzABozo (id 38986) [accepted]  https://medal.tv/games/geometry-dash/clips/nEtdeTSkSgRQoncgT?invite=cr-MSxBc3UsMzc0MzIzODM4
      #1747 BRUTAL — 100%  JonahIzABozo (id 38986) [accepted]  https://medal.tv/games/geometry-dash/clips/nEtdeTSkSgRQoncgT?invite=cr-MSxBc3UsMzc0MzIzODM4
 
-531. https://youtube.com/watch?v=UbUidLrCxyg&is=rtusWDE4ffCUYqg6 — рекордов: 2
+532. https://youtube.com/watch?v=UbUidLrCxyg&is=rtusWDE4ffCUYqg6 — рекордов: 2
      #988 gravity — 100%  AHOORAYAALI (id 62436) [waiting]  https://youtube.com/watch?v=UbUidLrCxyg&is=rtusWDE4ffCUYqg6
      #1734 Cataclysm — 100%  AHOORAYAALI (id 62436) [waiting]  https://youtube.com/watch?v=UbUidLrCxyg&is=rtusWDE4ffCUYqg6
 
-532. https://www.youtube.com/watch?v=7FhsXy69z_4 — рекордов: 2
+533. https://www.youtube.com/watch?v=7FhsXy69z_4 — рекордов: 2
      #991 Epsilon — 100%  WicHo (id 14979) [accepted]  https://www.youtube.com/watch?v=7FhsXy69z_4
      #991 Epsilon — 100%  WIL (id 13784) [accepted]  https://www.youtube.com/watch?v=7FhsXy69z_4
 
-533. https://youtu.be/q2d7PiK517o?si=t0PAPZamxB3nJn2x — рекордов: 4
+534. https://youtu.be/q2d7PiK517o?si=t0PAPZamxB3nJn2x — рекордов: 4
      #995 WcropoliX — 100%  Pulse (id 14052) [accepted]  https://youtu.be/q2d7PiK517o?si=t0PAPZamxB3nJn2x
      #1574 Diligence — 100%  Pulse (id 14052) [accepted]  https://youtu.be/q2d7PiK517o?si=i_G3jk-CR4yHG2hA&t=110
      #1576 Faith — 100%  Pulse (id 14052) [accepted]  https://youtu.be/q2d7PiK517o?si=SdYn2P_H6SEKndd0&t=242
      #1769 Reverie — 100%  Pulse (id 14052) [accepted]  https://youtu.be/q2d7PiK517o?si=4_Ok9caVnKvXXQ8t&t=389
 
-534. https://youtu.be/nXo4CDKsFDM — рекордов: 2
+535. https://youtu.be/nXo4CDKsFDM — рекордов: 2
      #995 WcropoliX — 100%  MFboy (id 60823) [accepted]  https://youtu.be/nXo4CDKsFDM
      #1749 niwa — 100%  MFboy (id 60823) [accepted]  https://youtu.be/nXo4CDKsFDM
 
-535. https://youtu.be/7NqMI6T9Uzw — рекордов: 10
+536. https://youtu.be/7NqMI6T9Uzw — рекордов: 10
      #995 WcropoliX — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/7NqMI6T9Uzw
      #1481 Thunder Alphabet — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/7NqMI6T9Uzw
      #1591 Marlboro reds — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/7NqMI6T9Uzw
@@ -2983,35 +2989,35 @@
      #1771 Komodo — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/7NqMI6T9Uzw
      #1796 Raindance — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/7NqMI6T9Uzw
 
-536. https://www.youtube.com/watch?v=FHd0NuQ8pKQ — рекордов: 2
+537. https://www.youtube.com/watch?v=FHd0NuQ8pKQ — рекордов: 2
      #999 Game Over — 100%  Arshadow (id 13507) [accepted]  https://www.youtube.com/watch?v=FHd0NuQ8pKQ
      #1068 PunchDrunk — 100%  Arshadow (id 13507) [accepted]  https://www.youtube.com/watch?v=FHd0NuQ8pKQ
 
-537. https://www.youtube.com/watch?v=i_f4oE9JAIY?si=sDcDJMxT0UcTAulk — рекордов: 2
+538. https://www.youtube.com/watch?v=i_f4oE9JAIY?si=sDcDJMxT0UcTAulk — рекордов: 2
      #1007 ATMarbl — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=i_f4oE9JAIY?si=sDcDJMxT0UcTAulk
      #1242 A2Marbl — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=i_f4oE9JAIY?si=sDcDJMxT0UcTAulk
 
-538. https://www.youtube.com/watch?v=7f7BhWnFClE — рекордов: 2
+539. https://www.youtube.com/watch?v=7f7BhWnFClE — рекордов: 2
      #1007 ATMarbl — 100%  SpirteX (id 5227) [accepted]  https://www.youtube.com/watch?v=7f7BhWnFClE
      #1617 Allegiance — 100%  SpirteX (id 5227) [accepted]  https://www.youtube.com/watch?v=7f7BhWnFClE
 
-539. https://www.youtube.com/watch?v=Z3QgO5pZB6I?si=A9w3H_QnQBAIQfVW — рекордов: 5
+540. https://www.youtube.com/watch?v=Z3QgO5pZB6I?si=A9w3H_QnQBAIQfVW — рекордов: 5
      #1009 SUPERMAYOHATECLUB — 100%  Wolvez (id 13736) [accepted]  https://www.youtube.com/watch?v=Z3QgO5pZB6I?si=A9w3H_QnQBAIQfVW
      #1074 ECSTASY — 100%  Wolvez (id 13736) [accepted]  https://www.youtube.com/watch?v=Z3QgO5pZB6I?si=A9w3H_QnQBAIQfVW
      #1115 i hate renn — 100%  Wolvez (id 13736) [accepted]  https://www.youtube.com/watch?v=Z3QgO5pZB6I?si=A9w3H_QnQBAIQfVW
      #1304 4Elements — 100%  Wolvez (id 13736) [accepted]  https://www.youtube.com/watch?v=Z3QgO5pZB6I?si=A9w3H_QnQBAIQfVW
      #1470 TUAPEKA — 100%  Wolvez (id 13736) [accepted]  https://www.youtube.com/watch?v=Z3QgO5pZB6I?si=A9w3H_QnQBAIQfVW
 
-540. https://www.youtube.com/watch?v=QFFBMC5aMEM — рекордов: 3
+541. https://www.youtube.com/watch?v=QFFBMC5aMEM — рекордов: 3
      #1011 Biohazard — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=QFFBMC5aMEM
      #1028 moment — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=QFFBMC5aMEM
      #1828 Red World — 100%  Kaza (id 14440) [accepted]  https://www.youtube.com/watch?v=QFFBMC5aMEM
 
-541. https://www.youtube.com/watch?v=x2JOy3owBU8 — рекордов: 2
+542. https://www.youtube.com/watch?v=x2JOy3owBU8 — рекордов: 2
      #1011 Biohazard — 100%  ARtu (id 14971) [accepted]  https://www.youtube.com/watch?v=x2JOy3owBU8
      #1011 Biohazard — 100%  ARtu (id 14971) [accepted]  https://youtu.be/x2JOy3owBU8?si=4yH1rKYOLl55BQeq
 
-542. https://www.youtube.com/watch?v=vYkt9I8OYgg&t=15777s — рекордов: 7
+543. https://www.youtube.com/watch?v=vYkt9I8OYgg&t=15777s — рекордов: 7
      #1011 Biohazard — 100%  M0Ro (id 13865) [accepted]  https://www.youtube.com/watch?v=vYkt9I8OYgg&t=15777s
      #1190 Annihilation Nation — 100%  M0Ro (id 13865) [accepted]  https://www.youtube.com/watch?v=vYkt9I8OYgg&t=15777s
      #1390 sarthix — 100%  M0Ro (id 13865) [accepted]  https://www.youtube.com/watch?v=vYkt9I8OYgg&t=15777s
@@ -3020,11 +3026,11 @@
      #1645 Shimmering Chamber — 100%  M0Ro (id 13865) [accepted]  https://www.youtube.com/watch?v=vYkt9I8OYgg&t=15777s
      #1734 Cataclysm — 100%  M0Ro (id 13865) [accepted]  https://www.youtube.com/watch?v=vYkt9I8OYgg&t=15777s
 
-543. https://www.youtube.com/watch?v=vHhwLg4g2oM — рекордов: 2
+544. https://www.youtube.com/watch?v=vHhwLg4g2oM — рекордов: 2
      #1015 Monstercat — 100%  Dentox (id 14811) [accepted]  https://www.youtube.com/watch?v=vHhwLg4g2oM
      #1015 Monstercat — 100%  Dentoxxx (id 3650) [accepted]  https://www.youtube.com/watch?v=vHhwLg4g2oM
 
-544. https://www.youtube.com/watch?v=HwR_LgBz6wU — рекордов: 8
+545. https://www.youtube.com/watch?v=HwR_LgBz6wU — рекордов: 8
      #1023 Barbaros Finale — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=HwR_LgBz6wU
      #1036 Azurite — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=HwR_LgBz6wU
      #1044 Astrophobia — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=HwR_LgBz6wU
@@ -3034,46 +3040,46 @@
      #1607 The Flawless — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=HwR_LgBz6wU
      #1833 Precipitance — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=HwR_LgBz6wU
 
-545. https://www.youtube.com/watch?v=jz7qlCMMTZw — рекордов: 2
+546. https://www.youtube.com/watch?v=jz7qlCMMTZw — рекордов: 2
      #1024 Vertigo — 100%  Florned (id 24272) [accepted]  https://www.youtube.com/watch?v=jz7qlCMMTZw
      #1604 DEAD OF NIGHT — 100%  Florned (id 24272) [accepted]  https://www.youtube.com/watch?v=jz7qlCMMTZw&t=2s
 
-546. https://youtu.be/WeLyPkhSjSg — рекордов: 2
+547. https://youtu.be/WeLyPkhSjSg — рекордов: 2
      #1027 PROTOFLICKER — 100%  Millenium (id 1791) [accepted]  https://youtu.be/WeLyPkhSjSg
      #1380 Red World Rebirth — 100%  Millenium (id 1791) [accepted]  https://youtu.be/WeLyPkhSjSg
 
-547. https://youtu.be/pryu8Vudpbc?si=yrj00ypqhw7dzcSu — рекордов: 3
+548. https://youtu.be/pryu8Vudpbc?si=yrj00ypqhw7dzcSu — рекордов: 3
      #1028 moment — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/pryu8Vudpbc?si=yrj00ypqhw7dzcSu
      #1309 Convulsing Light — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/pryu8Vudpbc?si=yrj00ypqhw7dzcSu
      #1572 Falling Up — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/pryu8Vudpbc?si=yrj00ypqhw7dzcSu
 
-548. https://www.youtube.com/watch?v=B8ZTUhCfuGk&t=14s — рекордов: 5
+549. https://www.youtube.com/watch?v=B8ZTUhCfuGk&t=14s — рекордов: 5
      #1028 moment — 100%  Sharky420 (id 32834) [accepted]  https://www.youtube.com/watch?v=B8ZTUhCfuGk&t=14s
      #1193 Cat Planet — 100%  Sharky420 (id 32834) [accepted]  https://www.youtube.com/watch?v=B8ZTUhCfuGk&t=14s
      #1625 Fun Friday — 100%  Sharky420 (id 32834) [accepted]  https://www.youtube.com/watch?v=B8ZTUhCfuGk&t=14s
      #1759 Azurite — 100%  Sharky420 (id 32834) [accepted]  https://www.youtube.com/watch?v=B8ZTUhCfuGk&t=14s
      #1834 Acu — 100%  Sharky420 (id 32834) [accepted]  https://www.youtube.com/watch?v=B8ZTUhCfuGk&t=14s
 
-549. https://youtu.be/5OHAY2d7oX0?is=G43y-1xmcz5V2Tt6 — рекордов: 2
+550. https://youtu.be/5OHAY2d7oX0?is=G43y-1xmcz5V2Tt6 — рекордов: 2
      #1028 moment — 100%  Plith_ger (id 35637) [accepted]  https://youtu.be/5OHAY2d7oX0?is=G43y-1xmcz5V2Tt6
      #1806 Thanatophobia — 100%  Plith_ger (id 35637) [accepted]  https://youtu.be/5OHAY2d7oX0?is=G43y-1xmcz5V2Tt6
 
-550. https://youtu.be/Vz8WjyhCE8s?si=6ujDaEmN6PseSu6T — рекордов: 3
+551. https://youtu.be/Vz8WjyhCE8s?si=6ujDaEmN6PseSu6T — рекордов: 3
      #1028 moment — 100%  H1peR10H (id 51921) [waiting]  https://youtu.be/Vz8WjyhCE8s?si=6ujDaEmN6PseSu6T
      #1310 The Grotto — 100%  H1peR10H (id 51921) [waiting]  https://youtu.be/Vz8WjyhCE8s?si=6ujDaEmN6PseSu6T
      #1526 doradura — 100%  H1peR10H (id 51921) [accepted]  https://youtu.be/Vz8WjyhCE8s?si=6ujDaEmN6PseSu6T
 
-551. https://www.youtube.com/watch?v=k8NB5XQ-Go0 — рекордов: 4
+552. https://www.youtube.com/watch?v=k8NB5XQ-Go0 — рекордов: 4
      #1035 Untitled — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=k8NB5XQ-Go0
      #1227 APEX — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=k8NB5XQ-Go0&t=202s
      #1252 Ch1ll Puddy — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=k8NB5XQ-Go0&t=305s
      #1510 Cyberstorm — 100%  Nexi (id 5729) [accepted]  https://www.youtube.com/watch?v=k8NB5XQ-Go0&t=116s
 
-552. https://www.youtube.com/watch?v=6XWzMWxo5is&amp;t=2s — рекордов: 2
+553. https://www.youtube.com/watch?v=6XWzMWxo5is&amp;t=2s — рекордов: 2
      #1036 Azurite — 100%  Jelpy (id 6878) [accepted]  https://www.youtube.com/watch?v=6XWzMWxo5is&amp;t=2s
      #1759 Azurite — 100%  Jelpy (id 6878) [accepted]  https://www.youtube.com/watch?v=6XWzMWxo5is
 
-553. https://youtu.be/Hp7X095sgSE?si=dqPXja-TRj2sRbF4 — рекордов: 9
+554. https://youtu.be/Hp7X095sgSE?si=dqPXja-TRj2sRbF4 — рекордов: 9
      #1036 Azurite — 100%  EGRIK_GD (id 17069) [accepted]  https://youtu.be/Hp7X095sgSE?si=dqPXja-TRj2sRbF4
      #1044 Astrophobia — 100%  EGRIK_GD (id 17069) [accepted]  https://youtu.be/Hp7X095sgSE?si=dqPXja-TRj2sRbF4
      #1086 Down Bass — 100%  EGRIK_GD (id 17069) [accepted]  https://youtu.be/Hp7X095sgSE?si=dqPXja-TRj2sRbF4
@@ -3084,11 +3090,11 @@
      #1614 Redemption — 100%  EGRIK_GD (id 17069) [accepted]  https://youtu.be/Hp7X095sgSE?si=dqPXja-TRj2sRbF4
      #1697 Bangarang — 100%  EGRIK_GD (id 17069) [accepted]  https://youtu.be/Hp7X095sgSE?si=dqPXja-TRj2sRbF4
 
-554. https://youtu.be/lwgBzZSjC44?si=RP3s0EiLkk5J5fgb — рекордов: 2
+555. https://youtu.be/lwgBzZSjC44?si=RP3s0EiLkk5J5fgb — рекордов: 2
      #1041 MINIMUM — 100%  Baqalar (id 11819) [accepted]  https://youtu.be/lwgBzZSjC44?si=RP3s0EiLkk5J5fgb
      #1442 Matilda the Machine — 100%  Baqalar (id 11819) [accepted]  https://youtu.be/lwgBzZSjC44?si=RP3s0EiLkk5J5fgb
 
-555. https://www.youtube.com/watch?v=lFfspk8ww2E&t=52s — рекордов: 9
+556. https://www.youtube.com/watch?v=lFfspk8ww2E&t=52s — рекордов: 9
      #1041 MINIMUM — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=lFfspk8ww2E&t=52s
      #1190 Annihilation Nation — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://youtu.be/lFfspk8ww2E?si=Vf-VYbIeBTd9IR1F&t=361
      #1308 Evangelion — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://youtu.be/lFfspk8ww2E?si=ylG1gaOH1gRssDb9
@@ -3099,7 +3105,7 @@
      #1822 Proteus — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://youtu.be/lFfspk8ww2E?si=ylG1gaOH1gRssDb9
      #1843 White Album — 100%  K4M4Z_G0WN4 (id 6582) [accepted]  https://www.youtube.com/watch?v=lFfspk8ww2E&t=52s
 
-556. https://youtu.be/K4rSTkYsTrQ — рекордов: 8
+557. https://youtu.be/K4rSTkYsTrQ — рекордов: 8
      #1044 Astrophobia — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/K4rSTkYsTrQ
      #1073 Idols — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/K4rSTkYsTrQ
      #1495 reverence — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/K4rSTkYsTrQ
@@ -3109,31 +3115,31 @@
      #1810 Yuka — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/K4rSTkYsTrQ
      #1881 The End is Here — 100%  HuntGeniy (id 8318) [accepted]  https://youtu.be/K4rSTkYsTrQ
 
-557. https://youtu.be/BWEKBIETjq0 — рекордов: 2
+558. https://youtu.be/BWEKBIETjq0 — рекордов: 2
      #1044 Astrophobia — 100%  Ascended (id 6670) [accepted]  https://youtu.be/BWEKBIETjq0
      #1722 Nove Cerchi — 100%  Ascended (id 6670) [accepted]  https://youtu.be/BWEKBIETjq0
 
-558. https://www.youtube.com/watch?v=Qfh3VzTOT00 — рекордов: 2
+559. https://www.youtube.com/watch?v=Qfh3VzTOT00 — рекордов: 2
      #1045 Intrusive ID — 100%  Pasiblitz (id 18824) [accepted]  https://www.youtube.com/watch?v=Qfh3VzTOT00
      #1045 Intrusive ID — 100%  kkoniichan (id 21079) [accepted]  https://www.youtube.com/watch?v=Qfh3VzTOT00
 
-559. https://www.youtube.com/watch?v=HBUgsO1Luu8 — рекордов: 2
+560. https://www.youtube.com/watch?v=HBUgsO1Luu8 — рекордов: 2
      #1049 Ecstasy — 100%  landfiner (id 37150) [accepted]  https://www.youtube.com/watch?v=HBUgsO1Luu8
      #1074 ECSTASY — 100%  landfiner (id 37150) [accepted]  https://www.youtube.com/watch?v=HBUgsO1Luu8
 
-560. https://www.youtube.com/watch?v=o7dFBCinX1I — рекордов: 2
+561. https://www.youtube.com/watch?v=o7dFBCinX1I — рекордов: 2
      #1049 Ecstasy — 100%  Makupulver (id 31172) [accepted]  https://www.youtube.com/watch?v=o7dFBCinX1I
      #1074 ECSTASY — 100%  Makupulver (id 31172) [accepted]  https://youtu.be/o7dFBCinX1I?si=Hk6wG77kedlJOTGB
 
-561. https://youtu.be/pup2gNj8r-4 — рекордов: 2
+562. https://youtu.be/pup2gNj8r-4 — рекордов: 2
      #1049 Ecstasy — 100%  Pe3oHaHc (id 20289) [accepted]  https://youtu.be/pup2gNj8r-4
      #1063 INTO PETALS — 100%  Pe3oHaHc (id 20289) [accepted]  https://youtu.be/pup2gNj8r-4
 
-562. https://www.youtube.com/watch?v=73HnKYITguI?si=PmGi7EM-kkjerWvd — рекордов: 2
+563. https://www.youtube.com/watch?v=73HnKYITguI?si=PmGi7EM-kkjerWvd — рекордов: 2
      #1053 Poltergeist Reborn — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=73HnKYITguI?si=PmGi7EM-kkjerWvd
      #1193 Cat Planet — 100%  PersonHuman42 (id 16497) [accepted]  https://www.youtube.com/watch?v=73HnKYITguI?si=PmGi7EM-kkjerWvd
 
-563. https://youtu.be/fXsYN4TnvTM — рекордов: 9
+564. https://youtu.be/fXsYN4TnvTM — рекордов: 9
      #1057 Luma — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/fXsYN4TnvTM
      #1340 The Ultimate Return — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/fXsYN4TnvTM
      #1619 SHURIMA — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/fXsYN4TnvTM
@@ -3144,18 +3150,14 @@
      #1805 9blue — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/fXsYN4TnvTM
      #1807 Shotgun — 100%  BONN GD (id 6416) [accepted]  https://youtu.be/fXsYN4TnvTM
 
-564. https://www.youtube.com/watch?v=LL4UPtEyfDE?si=Vfli6Axx_Ma5Frl7 — рекордов: 3
+565. https://www.youtube.com/watch?v=LL4UPtEyfDE?si=Vfli6Axx_Ma5Frl7 — рекордов: 3
      #1061 FAULTY CODE — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=LL4UPtEyfDE?si=Vfli6Axx_Ma5Frl7
      #1116 The Hell Factory — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=LL4UPtEyfDE?si=Vfli6Axx_Ma5Frl7
      #1834 Acu — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=LL4UPtEyfDE?si=Vfli6Axx_Ma5Frl7
 
-565. https://www.youtube.com/watch?v=OrqIXKy8400 — рекордов: 2
+566. https://www.youtube.com/watch?v=OrqIXKy8400 — рекордов: 2
      #1063 INTO PETALS — 100%  ultracaua (id 15299) [accepted]  https://www.youtube.com/watch?v=OrqIXKy8400
      #1063 INTO PETALS — 100%  ultracauaHD (id 14615) [accepted]  https://www.youtube.com/watch?v=OrqIXKy8400
-
-566. https://www.youtube.com/watch?v=YTMOtnHC1hM&amp;t=309s — рекордов: 2
-     #1073 Idols — 100%  Hennessy. (id 6558) [accepted]  https://www.youtube.com/watch?v=YTMOtnHC1hM&amp;t=309s
-     #1073 Idols — 100%  ItzZero (id 16100) [accepted]  https://www.youtube.com/watch?v=YTMOtnHC1hM
 
 567. https://www.youtube.com/watch?v=HoGLFGjcORU — рекордов: 2
      #1073 Idols — 100%  IIwapon77II (id 15473) [accepted]  https://www.youtube.com/watch?v=HoGLFGjcORU
