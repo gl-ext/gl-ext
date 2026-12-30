@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T04:53:00.758Z",
+  "generated": "2026-12-30T12:31:02.294Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -305,7 +305,6 @@
       [1706,33,"Abyss of Darkness",100,"",null,null,null,"my_extras",348,0]
     ],
     "10433": [
-      [2843,110,"The Plunge",100,"",null,null,null,"my_extras",45,0],
       [2563,119,"ORDINARY",100,"",null,null,null,"my_extras",36,0]
     ],
     "10679": [
@@ -519,9 +518,6 @@
     ],
     "17212": [
       [2656,35,"Acheron",72,"",61,null,null,"my_extras",122.19,102.71]
-    ],
-    "17354": [
-      [2655,49,"KOCMOC",100,"",null,null,null,"my_extras",284,0]
     ],
     "17362": [
       [3441,32,"FOREST OF SPIKES",79,"",null,null,null,"my_extras",135.07,0]
@@ -886,6 +882,9 @@
     ],
     "36377": [
       [2656,35,"Acheron",56,"",null,null,null,"my_extras",93.85,0]
+    ],
+    "39623": [
+      [2656,35,"Acheron",100,"",null,null,null,"my_extras",340,0]
     ],
     "40519": [
       [3412,25,"Ultra Paracosm",43,"",null,null,null,"my_extras",104.19,0]
