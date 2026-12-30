@@ -7,6 +7,10 @@
 /try Netermind, Silent clubstep
 
 Видео: GlobalList
+/fulladd Whizkid05, The Lightning Rod, https://www.youtube.com/watch?v=YsZ6iWW7r7Q
+/try Whizkid05, The Lightning Rod
+
+Видео: GlobalList
 /fulladd Seturan, Silent clubstep, https://www.youtube.com/watch?v=z7OUaFod8Fo
 /try Seturan, Silent clubstep
 
@@ -15,41 +19,5 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd strayW, Firework, https://www.youtube.com/watch?v=X1NHinhlsSo
-/try strayW, Firework
-
-Видео: Pointercrate
-/fulladd QillaqGD, NOMAD, https://www.youtube.com/watch?v=yA8ECllMsI0
-/try QillaqGD, NOMAD
-
-Видео: Pointercrate
-/fulladd Popcat8bit, The Wonder of You, https://www.youtube.com/watch?v=rZvtJ3uDmkw
-/try Popcat8bit, The Wonder of You
-
-Видео: Pointercrate
-/fulladd Mooma, The Plunge, https://www.youtube.com/watch?v=5bpHKDrzAxQ
-/try Mooma, The Plunge
-
-Видео: Pointercrate
-/fulladd shrimmmmmmmmp, Tartarus, https://www.youtube.com/watch?v=ojY1EmC5rZQ
-/try shrimmmmmmmmp, Tartarus
-
-Видео: Pointercrate
-/fulladd Louu7n, KOCMOC, https://www.youtube.com/watch?v=6xnOo6jrIRE
-/try Louu7n, KOCMOC
-
-Видео: Pointercrate
-/fulladd PigeonEnjoyer, Slaughterhouse, https://www.youtube.com/watch?v=k2vzMkiMm_g
-/try PigeonEnjoyer, Slaughterhouse
-
-Видео: Pointercrate
-/fulladd Detrezo, Dajski 80%, https://www.youtube.com/watch?v=Qn6s4W6rnRA
-/try Detrezo, Dajski 80%
-
-Видео: Pointercrate
-/fulladd ALPOGMD OG, arcturus, https://www.youtube.com/watch?v=xUN3DX74BRk
-/try ALPOGMD OG, arcturus
-
-Видео: Pointercrate
-/fulladd Verminity, NOMAD 75%, https://www.youtube.com/watch?v=Akx35n3PYq4
-/try Verminity, NOMAD 75%
+/fulladd mella, Solar Flare, https://www.youtube.com/watch?v=UuRf0ZiIyFw
+/try mella, Solar Flare
