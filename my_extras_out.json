@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T15:46:58.758Z",
+  "generated": "2026-12-31T21:41:54.112Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -81,6 +81,9 @@
     "3729": [
       [2659,30,"Avernus",91,"",49,null,null,"my_extras",165.88,91.76]
     ],
+    "3799": [
+      [2563,119,"ORDINARY",100,"",null,null,null,"my_extras",36,0]
+    ],
     "3801": [
       [1733,149,"UNKNOWN",100,"",null,null,null,"my_extras",6,0]
     ],
@@ -129,9 +132,6 @@
     ],
     "5726": [
       [2656,35,"Acheron",61,"",null,null,null,"my_extras",102.71,0]
-    ],
-    "5728": [
-      [3441,32,"FOREST OF SPIKES",100,"",null,null,null,"my_extras",352,0]
     ],
     "5730": [
       [1706,33,"Abyss of Darkness",91,"",null,null,null,"my_extras",158.87,0],
@@ -194,7 +194,7 @@
       [2656,35,"Acheron",95,"",null,null,null,"my_extras",162.92,0]
     ],
     "6565": [
-      [2485,69,"Firework",92,"",null,null,null,"my_extras",58.91,0],
+      [2485,69,"Firework",100,"",null,null,null,"my_extras",128,0],
       [2843,110,"The Plunge",100,"",65,null,null,"my_extras",45,12.94]
     ],
     "6597": [
@@ -223,7 +223,6 @@
       [2018,287,"Shardscapes",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "6786": [
-      [3278,13,"Quanteuse processing",100,"",95,null,null,"my_extras",540,260.18],
       [2653,22,"Silent clubstep",62,"",null,null,null,"my_extras",140.22,0]
     ],
     "6800": [
@@ -324,12 +323,6 @@
     "12632": [
       [2418,97,"Solar Flare",100,"",null,null,null,"my_extras",58,0],
       [3434,158,"l o v e",100,"",null,null,null,"my_extras",4.6,0]
-    ],
-    "12714": [
-      [2657,38,"Tunnel of Despair",93,"",null,null,null,"my_extras",150.33,0]
-    ],
-    "13458": [
-      [3412,25,"Ultra Paracosm",100,"",null,null,null,"my_extras",380,0]
     ],
     "13506": [
       [2976,5,"Amethyst",69,"",null,null,null,"my_extras",313.22,0],
@@ -529,9 +522,6 @@
     "17362": [
       [3441,32,"FOREST OF SPIKES",79,"",null,null,null,"my_extras",135.07,0]
     ],
-    "17375": [
-      [2684,11,"Nullscapes",100,"",79,null,null,"my_extras",580,232]
-    ],
     "17465": [
       [2656,35,"Acheron",83,"",58,null,null,"my_extras",141.67,97.4],
       [1748,47,"Slaughterhouse",83,"",null,null,null,"my_extras",117.51,0],
@@ -632,6 +622,7 @@
       [3432,66,"Wild Roses",100,"",null,null,null,"my_extras",152,0]
     ],
     "19962": [
+      [3461,40,"Fiberglass",100,"",null,null,null,"my_extras",320,0],
       [3125,63,"Snowbound",100,"",null,null,null,"my_extras",176,0]
     ],
     "20016": [
@@ -707,7 +698,7 @@
       [1783,242,"Sky Shredder",100,"",null,null,null,"my_extras",1,0]
     ],
     "22817": [
-      [2485,69,"Firework",93,"",null,null,null,"my_extras",59.64,0]
+      [2485,69,"Firework",100,"",null,null,null,"my_extras",128,0]
     ],
     "23034": [
       [2237,256,"Cognition",100,"",null,null,null,"my_extras",0.99,0]
@@ -923,6 +914,9 @@
     "42893": [
       [1853,253,"qoUEO",100,"",null,null,null,"my_extras",0.99,0],
       [1704,291,"Cobwebs",100,"",null,null,null,"my_extras",0.97,0]
+    ],
+    "43571": [
+      [3125,63,"Snowbound",100,"",61,null,null,"my_extras",176,51.65]
     ],
     "44752": [
       [2485,69,"Firework",100,"",null,null,null,"my_extras",128,0]

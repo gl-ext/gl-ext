@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:46:58.758Z",
+ "generated": "2026-12-31T21:41:54.112Z",
  "users": [
   {
    "place": 1,
@@ -53,7 +53,7 @@
    "name": "Vorten",
    "country": "Russia",
    "points": 7341.69,
-   "basePoints": 6961.69
+   "basePoints": 7341.69
   },
   {
    "place": 7,
@@ -354,7 +354,7 @@
   },
   {
    "place": 40,
-   "oldPlace": 52,
+   "oldPlace": 53,
    "id": "14549",
    "name": "Whizkid05",
    "country": "United-Kingdom",
@@ -399,7 +399,7 @@
   },
   {
    "place": 45,
-   "oldPlace": 47,
+   "oldPlace": 49,
    "id": "14430",
    "name": "Cursed",
    "country": "United-Kingdom",
@@ -418,6 +418,15 @@
   {
    "place": 47,
    "oldPlace": 45,
+   "id": "25791",
+   "name": "Syrcx",
+   "country": "Israel",
+   "points": 3054.76,
+   "basePoints": 3054.76
+  },
+  {
+   "place": 48,
+   "oldPlace": 46,
    "id": "14192",
    "name": "donley",
    "country": "Canada",
@@ -425,31 +434,22 @@
    "basePoints": 2947.03
   },
   {
-   "place": 48,
-   "oldPlace": 46,
+   "place": 49,
+   "oldPlace": 47,
+   "id": "17043",
+   "name": "whfyre",
+   "country": "Ukraine",
+   "points": 2904.06,
+   "basePoints": 2904.06
+  },
+  {
+   "place": 50,
+   "oldPlace": 48,
    "id": "13671",
    "name": "Jerpaa",
    "country": "Finland",
    "points": 2885.95,
    "basePoints": 2885.95
-  },
-  {
-   "place": 49,
-   "oldPlace": 48,
-   "id": "15864",
-   "name": "MeQ8cNv43s6A",
-   "country": "Japan",
-   "points": 2836.56,
-   "basePoints": 2836.56
-  },
-  {
-   "place": 50,
-   "oldPlace": 53,
-   "id": "45796",
-   "name": "Komet01",
-   "country": "Poland",
-   "points": 2765.04,
-   "basePoints": 2585.8
   }
  ]
 }
