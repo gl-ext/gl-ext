@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T19:52:01.161Z",
+  "generated": "2026-12-31T00:51:08.330Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -410,6 +410,9 @@
     "14652": [
       [2240,303,"Kappa",100,"",null,null,null,"my_extras",0.96,0]
     ],
+    "14707": [
+      [1732,70,"Sakupen Circles",100,"",null,null,null,"my_extras",120,0]
+    ],
     "14715": [
       [2873,26,"andromeda",72,"",null,null,null,"my_extras",132.83,0],
       [2656,35,"Acheron",98,"",null,null,null,"my_extras",168.23,0]
@@ -517,7 +520,8 @@
       [2653,22,"Silent clubstep",51,"",null,null,null,"my_extras",123.63,0]
     ],
     "17212": [
-      [2656,35,"Acheron",72,"",61,null,null,"my_extras",122.19,102.71]
+      [2656,35,"Acheron",72,"",61,null,null,"my_extras",122.19,102.71],
+      [2485,69,"Firework",100,"",null,null,null,"my_extras",128,0]
     ],
     "17362": [
       [3441,32,"FOREST OF SPIKES",79,"",null,null,null,"my_extras",135.07,0]
@@ -642,7 +646,8 @@
       [2870,177,"paranoia",100,"",null,null,null,"my_extras",3.8,0]
     ],
     "20289": [
-      [2485,69,"Firework",100,"",null,null,null,"my_extras",128,0]
+      [2485,69,"Firework",100,"",null,null,null,"my_extras",128,0],
+      [2513,83,"MINUSdry",100,"",null,null,null,"my_extras",72,0]
     ],
     "20649": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0],
@@ -807,8 +812,7 @@
       [1733,149,"UNKNOWN",100,"",null,null,null,"my_extras",6,0]
     ],
     "32412": [
-      [3226,4,"Thinking Space II",77,"",null,null,null,"my_extras",297.65,0],
-      [3404,16,"The Bloop",100,"",null,null,null,"my_extras",480,0]
+      [3226,4,"Thinking Space II",77,"",null,null,null,"my_extras",297.65,0]
     ],
     "32454": [
       [2050,78,"poocubed",100,"",null,null,null,"my_extras",77,0]
@@ -830,6 +834,9 @@
       [3432,66,"Wild Roses",100,"",null,null,null,"my_extras",152,0],
       [2485,69,"Firework",100,"",null,null,null,"my_extras",128,0],
       [3061,90,"Sevvend Clubstep",100,"",null,null,null,"my_extras",65,0]
+    ],
+    "34156": [
+      [2236,159,"The Golden",100,"",null,null,null,"my_extras",4.6,0]
     ],
     "34265": [
       [2458,205,"Crackhead Circles",100,"",null,null,null,"my_extras",2.6,0]
@@ -894,6 +901,9 @@
     ],
     "41363": [
       [3226,4,"Thinking Space II",79,"",null,null,null,"my_extras",310.59,0]
+    ],
+    "41870": [
+      [2684,11,"Nullscapes",86,"",69,null,null,"my_extras",252.3,203]
     ],
     "42168": [
       [2688,72,"KOSETSU",100,"",null,null,null,"my_extras",104,0]
