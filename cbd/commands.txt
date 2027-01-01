@@ -3,14 +3,6 @@
 /try Trick, Silent clubstep
 
 Видео: GlobalList
-/fulladd Netermind, Silent clubstep, https://www.youtube.com/watch?v=7Bgw2zlS_Jk
-/try Netermind, Silent clubstep
-
-Видео: Pointercrate
-/fulladd Thnnder, FOREST OF SPIKES, https://www.youtube.com/watch?v=fY0K7EWuimI
-/try Thnnder, FOREST OF SPIKES
-
-Видео: GlobalList
 /fulladd Whizkid05, The Lightning Rod, https://www.youtube.com/watch?v=YsZ6iWW7r7Q
 /try Whizkid05, The Lightning Rod
 
@@ -23,37 +15,45 @@
 /try paqoe, Silent clubstep
 
 Видео: Pointercrate
-/fulladd zRickyy, KOSETSU, https://www.youtube.com/watch?v=3ccBFhYc6Gk
-/try zRickyy, KOSETSU
+/fulladd Ellie, KOCMOC, https://www.youtube.com/watch?v=Ea9HFK3IFiI
+/try Ellie, KOCMOC
 
 Видео: Pointercrate
-/fulladd Icarox, Calibrate, https://www.youtube.com/watch?v=NlYsA_mscDE
-/try Icarox, Calibrate
+/fulladd StarXV, Collapse, https://www.youtube.com/watch?v=th6WO8o1U60
+/try StarXV, Collapse
 
 Видео: Pointercrate
-/fulladd Ares, Solar Flare, https://www.youtube.com/watch?v=XLdqsk25F_E
-/try Ares, Solar Flare
+/fulladd nebnoob, Subterminal Point, https://www.youtube.com/watch?v=9ZABUDnSH-w
+/try nebnoob, Subterminal Point
 
 Видео: Pointercrate
-/fulladd NoctaXI, NervHell, https://www.youtube.com/watch?v=AE2-USLYe7Q
-/try NoctaXI, NervHell
+/fulladd Nik14K, Acheron, https://www.youtube.com/watch?v=oJ9gvkBx5os
+/try Nik14K, Acheron
 
 Видео: Pointercrate
-/fulladd doom, Every End, https://www.youtube.com/watch?v=mr5VXghlrOw
-/try doom, Every End
+/fulladd T4G, Snowbound, https://www.youtube.com/watch?v=f55wSazoLas
+/try T4G, Snowbound
 
 Видео: Pointercrate
-/fulladd Calow, Sonic Wave Infinity, https://www.youtube.com/watch?v=EHszwgP-DwI
-/try Calow, Sonic Wave Infinity
+/fulladd diabolix, Delta, https://www.youtube.com/watch?v=OIw7BUWf_LM
+/try diabolix, Delta
 
 Видео: Pointercrate
-/fulladd Calow, Tunnel of Despair, https://www.youtube.com/watch?v=kXww0163rqM
-/try Calow, Tunnel of Despair
+/fulladd rubiks, Solar Flare, https://www.youtube.com/watch?v=BUGK9ny0zv8
+/try rubiks, Solar Flare
 
 Видео: Pointercrate
-/fulladd CJxCCVI, LIMBO, https://www.youtube.com/watch?v=DIuUcwr3P7Q
-/try CJxCCVI, LIMBO
+/fulladd marcix, NervHell, https://www.youtube.com/watch?v=A9Y6AZhbkzs
+/try marcix, NervHell
 
 Видео: Pointercrate
-/fulladd legorohwasung, Wavterminal, https://www.youtube.com/watch?v=pAgrhzDT33s
-/try legorohwasung, Wavterminal
+/fulladd LackofBrain, BEING HOME, https://www.youtube.com/watch?v=UFrulZ26SLs
+/try LackofBrain, BEING HOME
+
+Видео: Pointercrate
+/fulladd ZerolinkGD, Sanctity, https://www.youtube.com/watch?v=A6tJq_niZx0
+/try ZerolinkGD, Sanctity
+
+Видео: Pointercrate
+/fulladd 1Redfonder, Oblivion, https://www.youtube.com/watch?v=nLbvmceY-zs
+/try 1Redfonder, Oblivion
