@@ -1,172 +1,178 @@
 Рекорды со статусом 'waiting', top1-150
 
-1. l1nxxd (id 13461) — 5
+1. DeividG (id 32412) — 8
+     #16 The Bloop — 100%  [OK] https://www.youtube.com/watch?v=CTRAmWeeH3g
+     #44 Thinking Space II — 100%  [OK] https://www.youtube.com/watch?v=-Mm50wCn0II
+     #47 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=_Amk3smN1Hg
+     #49 KOCMOC — 100%  [OK] https://www.youtube.com/watch?v=6kwJmpTItjY
+     #71 NervHell — 100%  [OK] https://www.youtube.com/watch?v=4YwAbUwxceI
+     #78 poocubed — 100%  [OK] https://www.youtube.com/watch?v=mF1jN6QfXA4
+     #82 Saul Goodman — 100%  [OK] https://www.youtube.com/watch?v=25gYhfOdhyY
+     #112 Infinite Chaos — 100%  [OK] https://www.youtube.com/watch?v=sW1nKXJoj2Q
+
+2. l1nxxd (id 13461) — 5
      #47 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=KoVQgG7znBM
      #84 The Hallucination — 100%  [OK] https://www.youtube.com/watch?v=yVdQHOFtTqE&t=13s
      #105 Belladonna — 100%  [OK] https://www.youtube.com/watch?v=3RBkMhzR4SY
      #129 Sinister Silence — 100%  [OK] https://www.youtube.com/watch?v=vEgi9HMWCWs&t=11s
      #141 Sonic Wave Infinity — 100%  [OK] https://www.youtube.com/watch?v=g_t5fiLP-Ak
 
-2. Nequit (id 16872) — 4
+3. Nequit (id 16872) — 4
      #72 KOSETSU — 100%  [OK] https://youtu.be/ktD4qcvb6nI?si=x7lALMWUnO4CvKxB
      #97 Solar Flare — 100%  [OK] https://youtu.be/lgvj6M0wIfA?si=cmQ9LyJvTtukOKew
      #105 Belladonna — 100%  [OK] https://youtu.be/8XZMQuummC0?si=Xz3dMDQRWEqrwN1E
      #144 The Wonder of You — 100%  [OK] https://youtu.be/ZpLz13O7STM?si=VTLV7ybT47zDfGbA
 
-3. nikabri (id 17465) — 4
+4. nikabri (id 17465) — 4
      #35 Acheron — 83%  [OK] https://youtu.be/I00QOxUu8DU
      #44 Thinking Space II — 68%  [OK] https://youtu.be/1ZbK9Ln7fyE
      #47 Slaughterhouse — 75%  [OK] https://www.youtube.com/watch?v=YfmSlzAkTJo
      #78 poocubed — 100%  [OK] https://www.youtube.com/watch?v=Ywc3DW0Oj0o
 
-4. npoctou_gamer (id 2383) — 4
+5. npoctou_gamer (id 2383) — 4
      #78 poocubed — 67%  [OK] https://youtu.be/7WIBjdHWITY
      #97 Solar Flare — 100%  [OK] https://youtu.be/mQeuKtAqlig?si=Xi5phyi3whR4Npws
      #145 Tartarus — 100%  [OK] https://youtu.be/TaK9mWtLn4s?is=i2hDMfCVTJglByk4
      #149 UNKNOWN — 100%  [OK] https://youtu.be/mHuDvImWQMA?si=UxtPU3UjZNZxdszg
 
-5. SoftLock (id 34692) — 4
+6. SoftLock (id 34692) — 4
      #70 Sakupen Circles — 100%  [OK] https://youtu.be/DN76VefaiOY?si=hYglyNu24TwQDQpT
      #83 MINUSdry — 59%  [OK] https://youtu.be/D2RbBQOSClk
      #90 Sevvend Clubstep — 80%  [ПРИВАТНОЕ] https://youtu.be/Ug_fJZKn_i0?si=jZgvktB_DfbVEEUL
      #149 UNKNOWN — 100%  [OK] https://youtu.be/F4gIgTs3CRw?si=bOH4pa59hWRp9X98
 
-6. Themixterfan (id 67969) — 4
+7. Themixterfan (id 67969) — 4
      #47 Slaughterhouse — 79%  [OK] https://www.youtube.com/watch?v=qB8w8BWchgk
      #141 Sonic Wave Infinity — 100%  [OK] https://www.youtube.com/watch?v=f6rBGIcdyQ4
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=9Qoocc98y2c
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=g_86wKuhxvg
 
-7. Timkik (id 4387) — 4
+8. Timkik (id 4387) — 4
      #45 Subterminal Point — 100%  [OK] https://youtu.be/8rnac-ZitEI?si=_g-bclFTeyU-YFZ0
      #79 Hazard Duty Pay — 100%  [OK] https://youtu.be/SWOV-6sK1vg?si=6yiEBU7PtgEZTcx6
      #90 Sevvend Clubstep — 100%  [OK] https://youtu.be/E-QM-ocKdHs?si=nJpW4N5322eCPE4S
      #119 ORDINARY — 100%  [OK] https://youtu.be/Bb3d5E-ccgk?si=hAlEznGkPxAaiIf0
 
-8. axcy (id 33625) — 3
+9. axcy (id 33625) — 3
      #47 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=DIIBD2Cu0kk
      #141 Sonic Wave Infinity — 100%  [OK] https://www.youtube.com/watch?v=eNBalrwku-w
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=KIrdYA-eWSA
 
-9. BurgerR (id 5595) — 3
+10. BurgerR (id 5595) — 3
      #45 Subterminal Point — 57%  [OK] https://youtu.be/gvZBkDMPpTQ?si=yMY73MwoRI2srdGk
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=IlVSJLU__hE
      #149 UNKNOWN — 100%  [OK] https://youtu.be/zq8xC0MCDjc?si=FPXXGqf4r3GfEgpj&t=154
 
-10. Deywshawn (id 26542) — 3
+11. Deywshawn (id 26542) — 3
      #78 poocubed — 100%  [OK] https://www.youtube.com/watch?v=Ht3B5p6JM9o
      #125 Midnight — 100%  [OK] https://www.youtube.com/watch?v=ydgkgxz_tDE
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=IlWNm9F4bwk
 
-11. emirhanbanan (id 35989) — 3
+12. emirhanbanan (id 35989) — 3
      #70 Sakupen Circles — 100%  [OK] https://www.youtube.com/watch?v=SYb9R2UQMH4
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=Q3HycunryWE&t=28s
      #148 Checked Steam — 100%  [OK] https://www.youtube.com/watch?v=w9ukT3Rut2M
 
-12. ItzGRUSHA (id 17106) — 3
+13. ItzGRUSHA (id 17106) — 3
      #78 poocubed — 60%  [OK] https://www.youtube.com/watch?v=cAkR5HaMnu4
      #82 Saul Goodman — 88%  [OK] https://www.youtube.com/watch?v=knqxzlCQa8I
      #84 The Hallucination — 81%  [OK] https://www.youtube.com/watch?v=Sc9FMRMHs-Y
 
-13. ItzKrit (id 29486) — 3
+14. ItzKrit (id 29486) — 3
      #88 Fracture — 100%  [OK] https://youtu.be/XPt8f5BWHlY
      #119 ORDINARY — 100%  [OK] https://youtu.be/QkM7ZQ5AneU
      #146 Waterfall — 100%  [OK] https://youtu.be/xiCZc3jNYLo
 
-14. KillerClean (id 34092) — 3
+15. KillerClean (id 34092) — 3
      #66 Wild Roses — 100%  [OK] https://www.youtube.com/watch?v=_1qSPtgWzTY
      #69 Firework — 100%  [OK] https://www.youtube.com/watch?v=2eEm2MxxBHc
      #90 Sevvend Clubstep — 100%  [OK] https://www.youtube.com/watch?v=DcE9gSygdpE
 
-15. Kr1ziz (id 18012) — 3
+16. Kr1ziz (id 18012) — 3
      #95 Edge of Destiny — 100%  [OK] https://youtu.be/jlZgzylCmBU
      #119 ORDINARY — 100%  [OK] https://youtu.be/mIvpXizPp2Q
      #149 UNKNOWN — 100%  [OK] https://youtu.be/YhDhF7oQiRg
 
-16. lovemycorpse (id 6090) — 3
+17. lovemycorpse (id 6090) — 3
      #35 Acheron — 100%  [OK] https://youtu.be/x0t7CNA-TlM?si=XYzTLutXQyEnpKZV
      #78 poocubed — 100%  [OK] https://youtu.be/Jw5WB72_yn4?si=h7vqhZPUrwJUENB7
      #82 Saul Goodman — 100%  [OK] https://youtu.be/AtrFzmZjoE4?si=-1OtAmBMY73ggoLj
 
-17. Pitbull (id 42845) — 3
+18. Pitbull (id 42845) — 3
      #78 poocubed — 50%  [OK] https://youtu.be/YTbXBo2TTew
-     #145 Tartarus — 62%  [OK] https://youtu.be/Y9jieXU3tfo
+     #145 Tartarus — 100%  [OK] https://youtu.be/Hi_qBT-w0Ck
      #149 UNKNOWN — 100%  [OK] https://youtu.be/wVJ0afSPS7Q
 
-18. Sharkified (id 14197) — 3
+19. Sharkified (id 14197) — 3
      #73 Through The Gates — 100%  [УДАЛЕНО] https://youtu.be/rmF15jsvGok
      #101 walter white — 100%  [OK] https://youtu.be/aTk8kFgMBXM
      #137 Trickshot — 100%  [OK] https://youtu.be/NxEI9ueJEr8
 
-19. skymate (id 23154) — 3
+20. skymate (id 23154) — 3
      #90 Sevvend Clubstep — 100%  [OK] https://www.youtube.com/watch?v=oGEmGGIHPcI
      #145 Tartarus — 100%  [OK] https://youtu.be/CSb1PmJ1Xhc
      #148 Checked Steam — 100%  [OK] https://youtu.be/bn-CgV0Ljlg
 
-20. usedcvnt (id 17042) — 3
+21. usedcvnt (id 17042) — 3
      #52 BEING HOME — 63%  [OK] https://youtu.be/slBbp_bn3RQ?si=y-ZiFgwfWdU3VoFB
      #119 ORDINARY — 100%  [OK] https://youtu.be/PH2XVhCjU_s?si=3fSp1CRFj88DaJ0G
      #124 PSYCHOPATH — 75%  [OK] https://www.youtube.com/watch?v=6m0MNdjxXKM
 
-21. a6sosal (id 21189) — 2
+22. a6sosal (id 21189) — 2
      #47 Slaughterhouse — 60%  [OK] https://youtu.be/wgxdYhOlv3I
      #145 Tartarus — 61%  [OK] https://youtu.be/hQS9-kHQxvk
 
-22. avudn (id 16829) — 2
+23. avudn (id 16829) — 2
      #22 Silent clubstep — 65%  [OK] https://youtu.be/NGGLGgutWFk
      #78 poocubed — 80%  [OK] https://youtu.be/0jDuPN7hhmg
 
-23. Cclixgd (id 43405) — 2
+24. Cclixgd (id 43405) — 2
      #70 Sakupen Circles — 100%  [OK] https://youtu.be/4zTv_mrf4R0?si=Wn0X-iqmU2dWJs-V
      #97 Solar Flare — 100%  [OK] https://youtu.be/eRFiaiCwnUk?si=awBpLOXqEC3heDH9
 
-24. clandd (id 29605) — 2
+25. clandd (id 29605) — 2
      #78 poocubed — 100%  [OK] https://youtu.be/sJXTCaBPxU4?si=wE9a_w72OsPNblYM
      #149 UNKNOWN — 100%  [OK] https://youtu.be/wkme6Q_8Zhs?si=S8S6CA2LDj5xESDB
 
-25. cold (id 20016) — 2
+26. cold (id 20016) — 2
      #35 Acheron — 100%  [OK] https://www.youtube.com/watch?v=ji_-61LD3_E
      #119 ORDINARY — 100%  [OK] https://www.youtube.com/watch?v=QZcOPhhacek
 
-26. dib1lizm (id 53328) — 2
+27. dib1lizm (id 53328) — 2
      #82 Saul Goodman — 59%  [OK] https://youtu.be/RQzQ7pOQugk
      #144 The Wonder of You — 100%  [OK] https://youtu.be/YQ7h515XFRw?si=Hb3V64F8vUfgjI8I
 
-27. EfzEnn (id 6565) — 2
+28. EfzEnn (id 6565) — 2
      #78 poocubed — 55%  [OK] https://youtu.be/j1cW-5uv4JY
      #110 The Plunge — 100%  [OK] https://youtu.be/dSo5K5coa_c?si=o1x3csklXYBWyjMu
 
-28. F0xy1337 (id 8806) — 2
+29. F0xy1337 (id 8806) — 2
      #70 Sakupen Circles — 100%  [OK] https://youtu.be/jsz3Kv_Sp4w
      #149 UNKNOWN — 71%  [OK] https://www.youtube.com/watch?v=k6GGoN8VMJs
 
-29. Gd Waffled (id 36698) — 2
+30. Gd Waffled (id 36698) — 2
      #82 Saul Goodman — 100%  [OK] https://www.youtube.com/watch?v=wOwA5OAxJHQ
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=rQ-JC72XAvE
 
-30. GDFLAG (id 16996) — 2
+31. GDFLAG (id 16996) — 2
      #33 Abyss of Darkness — 100%  [OK] https://www.youtube.com/watch?v=uGWaHVlJ0bg
      #82 Saul Goodman — 100%  [OK] https://www.youtube.com/watch?v=-dzcJDNS30I
 
-31. Jerogmd (id 48034) — 2
+32. Jerogmd (id 48034) — 2
      #47 Slaughterhouse — 83%  [OK] https://youtu.be/vMnzueM28TA?si=biKeIzLTPCXbBhIx
      #145 Tartarus — 100%  [OK] https://youtu.be/twxHXY0kpCg?si=Dvnfwl83SY8yRaSl
 
-32. knioZtY (id 47651) — 2
+33. knioZtY (id 47651) — 2
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/QZ9N0S3fpCQ?si=RJNHnCchC34buzPz
      #149 UNKNOWN — 100%  [OK] https://youtu.be/iXUxsXUrOgM?si=8Szol1vEcVFDWerL
 
-33. layner (id 23604) — 2
+34. layner (id 23604) — 2
      #78 poocubed — 83%  [OK] https://youtu.be/14OkWsdJZjw?si=w8DVI6rrpMAWeNCp
      #82 Saul Goodman — 88%  [OK] https://youtu.be/JjiEsqitmb8?si=ZxxIYpi-bvFxH397
 
-34. LishpyGD (id 36124) — 2
+35. LishpyGD (id 36124) — 2
      #78 poocubed — 50%  [OK] https://youtu.be/WmgLvvI1D_o?si=QjcHAXmtfjLLZB09
      #103 LIMBO — 68%  [OK] https://youtu.be/4eLAfKqKwek?si=wYB5ZutjeX7FAfTz
-
-35. Lofkaaaa (id 19148) — 2
-     #145 Tartarus — 100%  [OK] https://youtu.be/Xz8UDTRQEVQ?si=k8W9gqXcihN25Q7u
-     #147 BPATA MPAKA — 87%  [OK] https://youtu.be/qmgvVrPG0Rw?si=IK6x0GXrlEkY3DtB
 
 36. majin (id 30382) — 2
      #34 Defeated Circles — 86%  [OK] https://www.youtube.com/watch?v=sp17CSI8ZFc
@@ -304,1170 +310,1180 @@
      #128 Climax — 69%  [OK] https://youtu.be/v8WbKsEGuDw
      #144 The Wonder of You — 58%  [OK] https://youtu.be/KQsISbl-sVk
 
-70. xdandroo (id 66341) — 2
+70. WozertWW (id 17212) — 2
+     #69 Firework — 100%  [OK] https://www.youtube.com/watch?v=6W9Cj5mhbOE
+     #101 walter white — 100%  [OK] https://www.youtube.com/watch?v=1J6FEBogQOo
+
+71. xdandroo (id 66341) — 2
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/eVXIkL1kQLI?si=5NL5Uv2MwjajTtMc
      #70 Sakupen Circles — 100%  [OK] https://youtu.be/NBbfPmZ_2C4?si=xd5PR2aH4PWLbIpu
 
-71. Z4stqq (id 27474) — 2
+72. Z4stqq (id 27474) — 2
      #145 Tartarus — 49%  [OK] https://youtu.be/7PlxQucGI5w?si=nSHyX6NCuYvS8aZK
      #148 Checked Steam — 100%  [OK] https://youtu.be/8cGSDHtww3c
 
-72. Zachbtw (id 67727) — 2
+73. Zachbtw (id 67727) — 2
      #47 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=KeC0v5Nj8io
      #149 UNKNOWN — 100%  [OK] https://youtu.be/l6ewnVqc4Qo
 
-73. ztlucky (id 17912) — 2
+74. ztlucky (id 17912) — 2
      #90 Sevvend Clubstep — 100%  [OK] https://youtu.be/a3Wq_ae1gBk?si=vZrJkrD0yQZK_Qzj
      #145 Tartarus — 100%  [OK] https://youtu.be/he3wQfi7NMc?si=R2aQRNRUX-JzjSxb
 
-74. 1globed (id 34311) — 1
+75. 1globed (id 34311) — 1
      #62 Eyes in the Water — 73%  [OK] https://youtu.be/IwrijcXjoIY
 
-75. 471rr (id 31315) — 1
+76. 471rr (id 31315) — 1
      #146 Waterfall — 100%  [OK] https://youtu.be/h96S7IPyga8?si=RyXVIoVyPpQvo5Qj
 
-76. 4cocoya (id 57386) — 1
+77. 4cocoya (id 57386) — 1
      #146 Waterfall — 100%  [OK] https://www.youtube.com/watch?v=fJgq2OmaEYk
 
-77. 833k (id 68524) — 1
+78. 833k (id 68524) — 1
      #97 Solar Flare — 64%  [OK] https://www.youtube.com/watch?v=TIjBK9HPO3Q
 
-78. 993 (id 6803) — 1
+79. 993 (id 6803) — 1
      #70 Sakupen Circles — 100%  [OK] https://youtu.be/o_Ub0aNOjhU
 
-79. Aaaapex (id 39446) — 1
+80. Aaaapex (id 39446) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/10Gy2wIHVfA?si=ogCC7NdyakgvLiYu
 
-80. Abibus (id 7043) — 1
+81. Abibus (id 7043) — 1
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/XRWFDXG4Zk4?si=D9mjCVKlZtk_TGj8
 
-81. Ablixa (id 3287) — 1
+82. Ablixa (id 3287) — 1
      #70 Sakupen Circles — 100%  [OK] https://youtu.be/eBBmjghlWbU?si=eVmTw55FjtT9rp7U
 
-82. Acher0n (id 45677) — 1
+83. Acher0n (id 45677) — 1
      #35 Acheron — 100%  [OK] https://youtu.be/CBuatV1SbME?si=7lU_3ct4R1H0H18l
 
-83. Alaska_fur_Boots (id 66691) — 1
+84. Alaska_fur_Boots (id 66691) — 1
      #141 Sonic Wave Infinity — 100%  [OK] https://youtu.be/QkYRY980xkw
 
-84. Alehon (id 6304) — 1
+85. Alehon (id 6304) — 1
      #69 Firework — 100%  [OK] https://youtu.be/7ygLOi7KiXE?si=2WTNt4Bw_ShQjTAN
 
-85. Alexeya7 (id 24734) — 1
+86. Alexeya7 (id 24734) — 1
      #149 UNKNOWN — 61%  [OK] https://youtu.be/jcR49mhIcvQ?si=9xyRL9VdOUgxeWru
 
-86. alextb (id 58935) — 1
+87. alextb (id 58935) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=Dn0Ko8E1las
 
-87. amia瑞希 (id 18275) — 1
+88. amia瑞希 (id 18275) — 1
      #78 poocubed — 100%  [OK] https://youtu.be/lh3SakjfKBY
 
-88. Andre0997 (id 26016) — 1
+89. Andre0997 (id 26016) — 1
      #82 Saul Goodman — 100%  [OK] https://www.youtube.com/watch?v=cqvk0VG0PJs
 
-89. angyedz (id 3232) — 1
+90. angyedz (id 3232) — 1
      #70 Sakupen Circles — 100%  [OK] https://youtu.be/UA2NNIKiE7Q?si=3fp02hetZIcUgNj4
 
-90. anotherskyline (id 63625) — 1
+91. anotherskyline (id 63625) — 1
      #70 Sakupen Circles — 100%  [УДАЛЕНО] https://youtu.be/HIjxjpJDISs?si=8kRwyKOZR93YUzZZ
 
-91. APXNTEKTOP (id 3383) — 1
+92. APXNTEKTOP (id 3383) — 1
      #101 walter white — 87%  [OK] https://youtu.be/64XDiEEv1c4?si=md67wsnzdBbDcvFr
 
-92. aqwav (id 50354) — 1
+93. aqwav (id 50354) — 1
      #149 UNKNOWN — 61%  [OK] https://www.youtube.com/watch?v=wzto_3NpUZU
 
-93. Arent1c (id 16949) — 1
+94. Arent1c (id 16949) — 1
      #119 ORDINARY — 71%  [OK] https://youtu.be/7tJxq7a5_vc
 
-94. arkerry (id 25325) — 1
+95. arkerry (id 25325) — 1
      #90 Sevvend Clubstep — 100%  [OK] https://youtu.be/b7HuEwt6F7s
 
-95. artemon4uk (id 26873) — 1
+96. artemon4uk (id 26873) — 1
      #146 Waterfall — 61%  [OK] https://www.youtube.com/watch?v=oSjJUUZNi-4
 
-96. arxxn11 (id 42279) — 1
+97. arxxn11 (id 42279) — 1
      #78 poocubed — 100%  [OK] https://youtu.be/AI85mcguWXQ?si=YVZCvd7bncmo5OfF
 
-97. AvainPortti (id 18661) — 1
+98. AvainPortti (id 18661) — 1
      #141 Sonic Wave Infinity — 100%  [OK] https://youtu.be/sMoUohuNAug?si=MgyIK1g91MHFTsla
 
-98. ayonqie (id 202) — 1
+99. ayonqie (id 202) — 1
      #70 Sakupen Circles — 70%  [OK] https://youtu.be/DW0l-oZBNFQ
 
-99. Bamboozledash (id 40318) — 1
+100. Bamboozledash (id 40318) — 1
      #69 Firework — 64%  [OK] https://youtu.be/nIQ4HLRxoUQ
 
-100. banecane (id 61408) — 1
+101. banecane (id 61408) — 1
      #149 UNKNOWN — 100%  [OK] https://youtu.be/17iqEwkX2BI
 
-101. baqsik (id 38070) — 1
+102. baqsik (id 38070) — 1
      #110 The Plunge — 67%  [OK] https://www.youtube.com/watch?v=owd16j4PBnQ
 
-102. belarus14 (id 17926) — 1
+103. belarus14 (id 17926) — 1
      #145 Tartarus — 92%  [OK] https://www.youtube.com/watch?v=q25BdRhueQo
 
-103. BetterCallDmitrik (id 20985) — 1
+104. BetterCallDmitrik (id 20985) — 1
      #83 MINUSdry — 56%  [OK] https://youtu.be/9AJxN9ygrXg?si=AUS8HERmAALvj2s7
 
-104. Bints (id 25987) — 1
+105. Bints (id 25987) — 1
      #137 Trickshot — 100%  [OK] https://youtu.be/iknvecbxUHw?si=YI7dvzCmVkeJ_fJ2
 
-105. blogodan (id 26816) — 1
+106. blogodan (id 26816) — 1
      #145 Tartarus — 60%  [OK] https://www.youtube.com/watch?v=5dcVyEryYx8
 
-106. bobbobGD (id 67364) — 1
+107. bobbobGD (id 67364) — 1
      #137 Trickshot — 75%  [OK] https://youtu.be/gwVQ8bizO6k
 
-107. BooYaN4iK (id 3132) — 1
+108. BooYaN4iK (id 3132) — 1
      #84 The Hallucination — 100%  [OK] https://youtu.be/-cL-1Yh3MgA?si=kpL-le-6S_Bq6m5J
 
-108. Brebux (id 44752) — 1
+109. Brebux (id 44752) — 1
      #69 Firework — 100%  [OK] https://www.youtube.com/watch?v=hQwTy48C-VQ&t=1s
 
-109. bugubag (id 55777) — 1
+110. bugubag (id 55777) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=u3_bABHP6IU
 
-110. camar (id 68697) — 1
+111. camar (id 68697) — 1
      #145 Tartarus — 47%  [OK] https://youtu.be/JLjH8so9Pxg
 
-111. cardy (id 23817) — 1
+112. cardy (id 23817) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=F_vDG41Zifs
 
-112. caslu (id 63502) — 1
+113. caslu (id 63502) — 1
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=KAI4zVgVrqI&t=9s
 
-113. cats1077 (id 26707) — 1
+114. cats1077 (id 26707) — 1
      #76 Loops of Fury — 100%  [OK] https://www.youtube.com/watch?v=MR6AO1Rxcrg
 
-114. ced168 (id 20192) — 1
+115. ced168 (id 20192) — 1
      #101 walter white — 100%  [OK] https://youtu.be/dJU_S07SAFE
 
-115. CesarMW (id 56666) — 1
+116. CesarMW (id 56666) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=haqRJ8VF4yU
 
-116. childsqulsh (id 68792) — 1
+117. childsqulsh (id 68792) — 1
      #47 Slaughterhouse — 59%  [OK] https://youtu.be/tWteYAEUR5s
 
-117. Clowty (id 69463) — 1
+118. Clowty (id 69463) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/SXKPaG-zz20?si=R-WD0qpQ90AafdqL
 
-118. clubflocked (id 8973) — 1
+119. clubflocked (id 8973) — 1
      #4 Thinking Space II — 82%  [OK] https://youtu.be/2DhpRKP9tQw?si=1CXPdNK0HsovdDxR
 
-119. cognition5491 (id 40999) — 1
+120. cognition5491 (id 40999) — 1
      #110 The Plunge — 70%  [OK] https://youtu.be/mKsV02OcWN4?si=ALoCtCZrA_GI0dHd
 
-120. Congelo (id 59929) — 1
+121. Congelo (id 59929) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/c8dg7GmQpKc?si=s15QzTuiR58tLovX
 
-121. Craf4yk (id 6761) — 1
+122. Constellationn (id 64189) — 1
+     #103 LIMBO — 100%  [OK] https://www.youtube.com/watch?v=8ZV3xZtQc_s
+
+123. Craf4yk (id 6761) — 1
      #84 The Hallucination — 46%  [OK] https://youtu.be/RaSXlWJTaqw?si=ZjdYGX4RgVzqDr9i
 
-122. Crash (id 59333) — 1
+124. Crash (id 59333) — 1
      #149 UNKNOWN — 94%  [OK] https://www.youtube.com/watch?v=ivZ4Tg-fPgk
 
-123. cubeoi (id 65363) — 1
+125. cubeoi (id 65363) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/RMv6bbGkV5g
 
-124. cyvee (id 69507) — 1
+126. cyvee (id 69507) — 1
      #77 BRITNEY NO SCLEARS — 75%  [OK] https://youtu.be/XfBKAnjIEgw
 
-125. Dande (id 69629) — 1
+127. Dande (id 69629) — 1
      #49 KOCMOC — 100%  [OK] https://youtu.be/QMIXThu6Zcg?is=Kc2my7riFDYqcvZO
 
-126. DarkerGd228btw (id 28364) — 1
+128. DarkerGd228btw (id 28364) — 1
      #78 poocubed — 51%  [OK] https://youtu.be/3cTC0nYT_-w?si=9-XMCRI_lbkknYpz
 
-127. de1night (id 18169) — 1
+129. de1night (id 18169) — 1
      #149 UNKNOWN — 100%  [OK] https://youtu.be/IRWJJo3_Seg
 
-128. DemonOB (id 57542) — 1
+130. DemonOB (id 57542) — 1
      #86 Stellar Night — 100%  [OK] https://www.youtube.com/watch?v=3a98S6i5Trg
 
-129. dertyg (id 47548) — 1
+131. dertyg (id 47548) — 1
      #78 poocubed — 69%  [OK] https://www.youtube.com/watch?v=oj1GUfLAvK8
 
-130. Desco488 (id 63643) — 1
+132. Desco488 (id 63643) — 1
      #90 Sevvend Clubstep — 100%  [OK] https://youtu.be/urJnBcxJE7U?si=FaVdAk4K90xo6NgV
 
-131. deylixx (id 3799) — 1
+133. deylixx (id 3799) — 1
      #119 ORDINARY — 100%  [OK] https://www.youtube.com/watch?v=5OmGSnY9WXs&t=45s
 
-132. DirectorMono (id 55493) — 1
+134. DirectorMono (id 55493) — 1
      #149 UNKNOWN — 85%  [OK] https://youtu.be/sSOlKhQbSkk?si=qc8Md-s9xMy4GqiM
 
-133. DORF69 (id 6358) — 1
+135. DORF69 (id 6358) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=_BKgM_UGPJo
 
-134. Dougmale (id 21935) — 1
+136. Dougmale (id 21935) — 1
      #18 Every End — 52%  [OK] https://youtu.be/XKrwirdd_qs
 
-135. drayix (id 68734) — 1
+137. drayix (id 68734) — 1
      #47 Slaughterhouse — 80%  [OK] https://www.youtube.com/watch?v=qLxVVtfis64
 
-136. Dreamzy (id 68816) — 1
+138. Dreamzy (id 68816) — 1
      #14 Sakupen circles — 100%  [OK] https://youtu.be/szMJsa_DwUE
 
-137. Drippiestdrip (id 68398) — 1
+139. Drippiestdrip (id 68398) — 1
      #47 Slaughterhouse — 59%  [OK] https://www.youtube.com/watch?v=98xzgeSvLFU
 
-138. Droideka (id 63976) — 1
+140. Droideka (id 63976) — 1
      #69 Firework — 60%  [OK] https://www.youtube.com/watch?v=AT6WosX_dII
 
-139. dronkel0 (id 7076) — 1
+141. dronkel0 (id 7076) — 1
      #144 The Wonder of You — 56%  [OK] https://www.youtube.com/watch?v=muF9ITbJQSc
 
-140. duckigmd (id 31845) — 1
+142. duckigmd (id 31845) — 1
      #149 UNKNOWN — 100%  [OK] https://youtu.be/tVRas0-yoWQ
 
-141. Duckly (id 30931) — 1
+143. Duckly (id 30931) — 1
      #47 Slaughterhouse — 76%  [OK] https://youtu.be/jETpeQb-iAk
 
-142. Eddzus (id 26924) — 1
+144. Eddzus (id 26924) — 1
      #78 poocubed — 100%  [OK] https://youtu.be/kP9wFnO5JXc
 
-143. Efkalipt (id 25172) — 1
+145. Efkalipt (id 25172) — 1
      #103 LIMBO — 53%  [OK] https://youtu.be/HV2V-UOoaWE
 
-144. Eggsploit (id 30414) — 1
+146. Eggsploit (id 30414) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=D5dOUJtHTtE
 
-145. Eikinosta (id 51868) — 1
+147. Eikinosta (id 51868) — 1
      #38 Tunnel of Despair — 100%  [OK] https://youtu.be/H8001xN-F0Q?is=M5SHoXJ-3GWvdLyG
 
-146. Eskimi (id 39623) — 1
+148. Eskimi (id 39623) — 1
      #35 Acheron — 100%  [OK] https://www.youtube.com/watch?v=Fe3IEr2JqoI&t=254
 
-147. Estetyczny (id 35047) — 1
+149. Estetyczny (id 35047) — 1
      #145 Tartarus — 97%  [OK] https://youtu.be/iFIBBrgcmIg?si=8UbXO75VYIqTfgcl
 
-148. Esxtra (id 64645) — 1
+150. Esxtra (id 64645) — 1
      #47 Slaughterhouse — 59%  [OK] https://youtu.be/Mrdfv7Dhs84?si=rQYQdV8J4kFEVeOx
 
-149. Etherealogy (id 43571) — 1
+151. Etherealogy (id 43571) — 1
      #63 Snowbound — 100%  [OK] https://www.youtube.com/watch?v=XVlsst2TTj8
 
-150. EvanGD (id 56254) — 1
+152. EvanGD (id 56254) — 1
      #49 KOCMOC — 100%  [OK] https://youtu.be/3myo1r7NmAE
 
-151. evil burga (id 21620) — 1
+153. evil burga (id 21620) — 1
      #125 Midnight — 100%  [OK] https://www.youtube.com/watch?v=udtZh7WcYuM
 
-152. evrus (id 56934) — 1
+154. evrus (id 56934) — 1
      #63 Snowbound — 70%  [OK] https://youtu.be/reL-R-gAmmw
 
-153. exaqly (id 5502) — 1
+155. exaqly (id 5502) — 1
      #90 Sevvend Clubstep — 74%  [OK] https://youtu.be/rU-Kze5yiH4?si=0_4ivCW63QeLxle7
 
-154. ExdeemXD (id 64465) — 1
+156. ExdeemXD (id 64465) — 1
      #81 Calibrate — 65%  [OK] https://youtu.be/lK77cenoX6k
 
-155. expiredcheese (id 35542) — 1
+157. expiredcheese (id 35542) — 1
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/JWtWQhjMMOI?si=tFdoetOGoaIOEtF2
 
-156. F1sss (id 35482) — 1
+158. F1sss (id 35482) — 1
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=9ebX4ptMxgY&t=
 
-157. Falaet (id 5782) — 1
+159. Falaet (id 5782) — 1
      #82 Saul Goodman — 100%  [OK] https://youtu.be/ZrrnRXQj9_g?si=or0ZahbeiEV3fBCU
 
-158. fallen (id 8) — 1
+160. fallen (id 8) — 1
      #33 Abyss of Darkness — 100%  [OK] https://youtu.be/pLFS2soVOzo
 
-159. FasFaF (id 51418) — 1
+161. FasFaF (id 51418) — 1
      #119 ORDINARY — 63%  [OK] https://youtu.be/2NbkhqE0DJM?si=v3YtIdujug_vDZ9t
 
-160. Feerz (id 57914) — 1
+162. Feerz (id 57914) — 1
      #145 Tartarus — 100%  [ПРИВАТНОЕ] https://youtu.be/J-4Dc4BkEK8
 
-161. fenii (id 5825) — 1
+163. fenii (id 5825) — 1
      #135 Kyoto — 100%  [OK] https://youtu.be/FgFu7OCY2yk
 
-162. Fexty (id 20131) — 1
+164. Fexty (id 20131) — 1
      #38 Tunnel of Despair — 93%  [OK] https://www.youtube.com/watch?v=jPTOj9k4yz0
 
-163. ffzer (id 3690) — 1
+165. ffzer (id 3690) — 1
      #119 ORDINARY — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=E0CWJdTlWf0
 
-164. flame37 (id 31375) — 1
+166. flame37 (id 31375) — 1
      #78 poocubed — 50%  [OK] https://www.youtube.com/watch?v=DnpL4woNRdI
 
-165. FloLink212 (id 45147) — 1
+167. FloLink212 (id 45147) — 1
      #90 Sevvend Clubstep — 73%  [OK] https://youtu.be/ScQyETkHuJo
 
-166. Flyzeex14 (id 9715) — 1
+168. Flyzeex14 (id 9715) — 1
      #146 Waterfall — 100%  [OK] https://www.youtube.com/watch?v=LsfpDQJIqH0
 
-167. forewad (id 21129) — 1
+169. forewad (id 21129) — 1
      #53 Deimos — 79%  [OK] https://youtu.be/2qfUkJ19kRU
 
-168. forza (id 6619) — 1
+170. forza (id 6619) — 1
      #78 poocubed — 100%  [OK] https://youtu.be/1ixigSzlfXU?si=zrtI91rfmZ2FDrBF
 
-169. FrancoVA (id 60695) — 1
+171. FrancoVA (id 60695) — 1
      #47 Slaughterhouse — 63%  [OK] https://youtu.be/yQR_NcOc178
 
-170. fraudman (id 49701) — 1
+172. fraudman (id 49701) — 1
      #72 KOSETSU — 60%  [OK] https://www.youtube.com/watch?v=GrzaBEKOnV4
 
-171. FrogmanGD (id 12793) — 1
+173. FrogmanGD (id 12793) — 1
      #125 Midnight — 82%  [OK] https://youtu.be/AGCGaNdccpE?si=8nya4-Pse3kaQxoY
 
-172. frust (id 23458) — 1
+174. frust (id 23458) — 1
      #149 UNKNOWN — 66%  [OK] https://youtu.be/jbGJcx1WhUU?si=7Q9h2aY2xMiB69Mu
 
-173. fxpusphire (id 26713) — 1
+175. fxpusphire (id 26713) — 1
      #63 Snowbound — 100%  [OK] https://youtu.be/YEgIMkcwFao
 
-174. g4rnusz3k (id 34849) — 1
-     #146 Waterfall — 53%  [OK] https://www.youtube.com/watch?v=UGs5TXnk3mg
+176. g4rnusz3k (id 34849) — 1
+     #146 Waterfall — 57%  [OK] https://medal.tv/games/geometry-dash/clips/1C7UE3H7iiv4npqLnnP?invite=cr-MSxxMnAsNDc1NDIzNTky
 
-175. gdaidenn (id 50133) — 1
+177. gdaidenn (id 50133) — 1
      #114 The Yangire — 100%  [OK] https://youtu.be/Q-EtV0seT30?si=cRSQSp4Ox9f92Kvh
 
-176. GeoAlex7 (id 33196) — 1
+178. GeoAlex7 (id 33196) — 1
      #103 LIMBO — 100%  [OK] https://youtu.be/she-GlItPFk?is=QiXQ98KzG1WyT2-0
 
-177. globbo (id 35950) — 1
+179. globbo (id 35950) — 1
      #83 MINUSdry — 100%  [OK] https://youtu.be/RASo4uOjhIg?si=_P61DWqW2u7Xzb-6
 
-178. Glowclear (id 64648) — 1
+180. Glowclear (id 64648) — 1
      #78 poocubed — 74%  [OK] https://www.youtube.com/watch?v=UFtUenqvqq8
 
-179. GMD_Zern0 (id 6942) — 1
+181. GMD_Zern0 (id 6942) — 1
      #82 Saul Goodman — 100%  [OK] https://youtu.be/AjWtXr098dY?si=RZby0JYDe3BaTOXb
 
-180. gmdzeroxreal (id 31671) — 1
+182. gmdzeroxreal (id 31671) — 1
      #137 Trickshot — 100%  [OK] https://www.youtube.com/watch?v=gdhge336SEo
 
-181. GoatedPoncho (id 24165) — 1
+183. GoatedPoncho (id 24165) — 1
      #34 Defeated Circles — 47%  [OK] https://youtu.be/qbZo-CxFNMI
 
-182. goomygnome (id 68916) — 1
+184. goomygnome (id 68916) — 1
      #110 The Plunge — 100%  [OK] https://youtu.be/PQq08nT-eUI
 
-183. Gorzefzd (id 66285) — 1
+185. Gorzefzd (id 66285) — 1
      #47 Slaughterhouse — 60%  [OK] https://www.youtube.com/watch?v=xDsTI4cpk2s
 
-184. graam (id 27236) — 1
+186. graam (id 27236) — 1
      #44 Thinking Space II — 78%  [OK] https://youtu.be/4WMgAU47_A8
 
-185. h1kara (id 35521) — 1
+187. h1kara (id 35521) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/PgGA19M9LLc
 
-186. Hellcat (id 7939) — 1
+188. Hellcat (id 7939) — 1
      #110 The Plunge — 100%  [OK] https://youtu.be/L4PY6TTVbbg
 
-187. Henscot (id 43164) — 1
+189. Henscot (id 43164) — 1
      #40 Fiberglass — 72%  [OK] https://youtu.be/ZUWdMLO-MPY
 
-188. Hodonik (id 25277) — 1
+190. Hodonik (id 25277) — 1
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=uNVT03hKqmE&t=5s
 
-189. hstorm (id 15741) — 1
+191. hstorm (id 15741) — 1
      #72 KOSETSU — 100%  [OK] https://youtu.be/yc_ebapcbPY
 
-190. hubokopter (id 62072) — 1
+192. hubokopter (id 62072) — 1
      #47 Slaughterhouse — 64%  [OK] https://youtu.be/YYnX7MsMsW0
 
-191. hulknikos (id 19965) — 1
+193. hulknikos (id 19965) — 1
      #94 Gaggatrondra — 100%  [OK] https://youtu.be/WtoxTUfxPJU
 
-192. hundeguten (id 21374) — 1
+194. hundeguten (id 21374) — 1
      #137 Trickshot — 100%  [OK] https://www.youtube.com/watch?v=LdkdIjndh9Y
 
-193. hyperboll (id 17731) — 1
+195. hyperboll (id 17731) — 1
      #149 UNKNOWN — 100%  [OK] https://youtu.be/5BsI4IOOMI4?si=wxejYzBlQrC18Wrz
 
-194. ian nicolas gonzalez (id 19401) — 1
+196. ian nicolas gonzalez (id 19401) — 1
      #33 Abyss of Darkness — 57%  [OK] https://www.youtube.com/watch?v=C6Km4iUoSwQ
 
-195. iangd (id 67070) — 1
+197. iangd (id 67070) — 1
      #110 The Plunge — 100%  [OK] https://youtu.be/cTCeurvR1_g?si=aIXqpgF1Eopnrre3
 
-196. Ice_Banana (id 52187) — 1
+198. Ice_Banana (id 52187) — 1
      #149 UNKNOWN — 74%  [OK] https://youtu.be/gc3LBaB6zXU?si=P4xct7kX9yKN7nLe
 
-197. ilyhandro71 (id 20946) — 1
-     #145 Tartarus — 100%  [OK] https://youtu.be/1lA5R21G6UA?si=4s8cvI9xJ4qp-hGA
-
-198. ilyxaa (id 3640) — 1
-     #144 The Wonder of You — 100%  [OK] https://youtu.be/sxSYT-mJRow?si=AQznTHRO-IKWQjSl
-
-199. IncredibleEJ (id 59173) — 1
-     #47 Slaughterhouse — 79%  [OK] https://youtu.be/l2iEWUVoByY
-
-200. ioneix (id 17121) — 1
-     #69 Firework — 100%  [OK] https://www.youtube.com/watch?v=ShJ2ISacpeM&t
-
-201. itsRainn (id 63219) — 1
-     #114 The Yangire — 100%  [УДАЛЕНО] https://youtu.be/7Q8HbEOiha8?si=KZJjfdaCqIBzYnzA
-
-202. ItsStiv (id 7607) — 1
-     #145 Tartarus — 100%  [OK] https://youtu.be/l0URnW0gxHM
-
-203. iTwisster (id 6858) — 1
-     #149 UNKNOWN — 100%  [OK] https://youtu.be/AuPY2MhD7ec?si=dHO7Tdy9f-fUHBPK
-
-204. ItzAty1 (id 67943) — 1
-     #35 Acheron — 98%  [OK] https://youtu.be/Liu2RRNc4gM?si=YeFuTaoW-ddy0iWQ
-
-205. ItzFan (id 28952) — 1
-     #70 Sakupen Circles — 100%  [OK] https://www.youtube.com/watch?v=WpYPJPXseNM
-
-206. ItzKotyara (id 22727) — 1
-     #78 poocubed — 50%  [OK] https://youtu.be/HZW8XKjAItA?si=E_fIAiW2bxCMHN0t
-
-207. ItzLegEnD (id 57290) — 1
-     #145 Tartarus — 64%  [OK] https://youtu.be/8J-KmXts4Yk?si=AmFN9skSfIqH4AJS
-
-208. ItzOguzok (id 27721) — 1
-     #35 Acheron — 62%  [OK] https://youtu.be/X9fLyq0NACs?si=RhaevCbBnpjBiXsM
-
-209. itzSpectre (id 26031) — 1
-     #147 BPATA MPAKA — 64%  [OK] https://youtu.be/pXjtgqp3PT8?si=xNDEQrIIFjolBtlQ
-
-210. ItzTriskas (id 67214) — 1
-     #97 Solar Flare — 100%  [OK] https://youtu.be/wX9xu3-PBVo
-
-211. Jabka_hi (id 23624) — 1
-     #47 Slaughterhouse — 63%  [OK] https://youtu.be/lY4I0eGYV2M?si=YtA77DVhsBjL49n7
-
-212. Jade (id 35939) — 1
-     #18 Every End — 51%  [OK] https://www.youtube.com/watch?v=9XEXw9GSvSc&t=6s
-
-213. James20000 (id 68853) — 1
-     #47 Slaughterhouse — 100%  [OK] https://youtu.be/vtO0iShuXtc?si=Zaf275g-z6Lz6tY9
-
-214. Jels (id 41870) — 1
-     #11 Nullscapes — 86%  [OK] https://www.youtube.com/watch?v=6iyQj0W8SD4&t=2s
-
-215. Jisun (id 24533) — 1
-     #95 Edge of Destiny — 65%  [OK] https://www.youtube.com/watch?v=lzlXfGtB1Ik
-
-216. JohnHorse (id 60461) — 1
-     #78 poocubed — 71%  [OK] https://www.youtube.com/watch?v=q8HuWcceexM
-
-217. JustBloody (id 3801) — 1
-     #149 UNKNOWN — 100%  [OK] https://youtu.be/0VzA3UTbe2o?si=r6dVmTVsr6eL49Gh
-
-218. kabanw (id 65245) — 1
-     #146 Waterfall — 100%  [OK] https://youtu.be/FtJmWJ6Np8A
-
-219. KarrixTheBozo (id 36097) — 1
-     #149 UNKNOWN — 81%  [OK] https://www.youtube.com/shorts/TO0XiIgqpqg
-
-220. kekas0128 (id 19991) — 1
-     #78 poocubed — 50%  [OK] https://youtu.be/mss_WdUwDX4?si=2XdqZjrw6gMrkPLx
-
-221. ker1kk (id 9945) — 1
-     #146 Waterfall — 65%  [OK] https://youtu.be/r81fsu_L6GI
-
-222. Kinoxas (id 26120) — 1
-     #146 Waterfall — 100%  [OK] https://youtu.be/N4sSxAVADWQ?si=2Tug62xYYrJG3rA-
-
-223. kkaow (id 57600) — 1
-     #47 Slaughterhouse — 86%  [OK] https://www.youtube.com/watch?v=DuU5jaOOiNk
-
-224. kocheryzhka (id 10097) — 1
-     #144 The Wonder of You — 100%  [OK] https://youtu.be/dDEAJNj5oxk
-
-225. koorito (id 56808) — 1
-     #146 Waterfall — 68%  [OK] https://www.youtube.com/watch?v=7SQRqqYZ1d4
-
-226. koshai (id 69361) — 1
+199. id 69361 (id 69361) — 1
      #45 Subterminal Point — 88%  [OK] https://youtu.be/b1XOJWFOz2E?si=ez1eQfQcIKpXvSwE
 
-227. KotMaXiYT123 (id 39388) — 1
+200. ilyhandro71 (id 20946) — 1
+     #145 Tartarus — 100%  [OK] https://youtu.be/1lA5R21G6UA?si=4s8cvI9xJ4qp-hGA
+
+201. ilyxaa (id 3640) — 1
+     #144 The Wonder of You — 100%  [OK] https://youtu.be/sxSYT-mJRow?si=AQznTHRO-IKWQjSl
+
+202. IncredibleEJ (id 59173) — 1
+     #47 Slaughterhouse — 79%  [OK] https://youtu.be/l2iEWUVoByY
+
+203. ioneix (id 17121) — 1
+     #69 Firework — 100%  [OK] https://www.youtube.com/watch?v=ShJ2ISacpeM&t
+
+204. itsRainn (id 63219) — 1
+     #114 The Yangire — 100%  [УДАЛЕНО] https://youtu.be/7Q8HbEOiha8?si=KZJjfdaCqIBzYnzA
+
+205. ItsStiv (id 7607) — 1
+     #145 Tartarus — 100%  [OK] https://youtu.be/l0URnW0gxHM
+
+206. iTwisster (id 6858) — 1
+     #149 UNKNOWN — 100%  [OK] https://youtu.be/AuPY2MhD7ec?si=dHO7Tdy9f-fUHBPK
+
+207. ItzAty1 (id 67943) — 1
+     #35 Acheron — 98%  [OK] https://youtu.be/Liu2RRNc4gM?si=YeFuTaoW-ddy0iWQ
+
+208. ItzFan (id 28952) — 1
+     #70 Sakupen Circles — 100%  [OK] https://www.youtube.com/watch?v=WpYPJPXseNM
+
+209. ItzKotyara (id 22727) — 1
+     #78 poocubed — 50%  [OK] https://youtu.be/HZW8XKjAItA?si=E_fIAiW2bxCMHN0t
+
+210. ItzLegEnD (id 57290) — 1
+     #145 Tartarus — 64%  [OK] https://youtu.be/8J-KmXts4Yk?si=AmFN9skSfIqH4AJS
+
+211. ItzOguzok (id 27721) — 1
+     #35 Acheron — 62%  [OK] https://youtu.be/X9fLyq0NACs?si=RhaevCbBnpjBiXsM
+
+212. itzSpectre (id 26031) — 1
+     #147 BPATA MPAKA — 64%  [OK] https://youtu.be/pXjtgqp3PT8?si=xNDEQrIIFjolBtlQ
+
+213. ItzTriskas (id 67214) — 1
+     #97 Solar Flare — 100%  [OK] https://youtu.be/wX9xu3-PBVo
+
+214. Jabka_hi (id 23624) — 1
+     #47 Slaughterhouse — 63%  [OK] https://youtu.be/lY4I0eGYV2M?si=YtA77DVhsBjL49n7
+
+215. Jade (id 35939) — 1
+     #18 Every End — 51%  [OK] https://www.youtube.com/watch?v=9XEXw9GSvSc&t=6s
+
+216. James20000 (id 68853) — 1
+     #47 Slaughterhouse — 100%  [OK] https://youtu.be/vtO0iShuXtc?si=Zaf275g-z6Lz6tY9
+
+217. Jels (id 41870) — 1
+     #11 Nullscapes — 86%  [OK] https://www.youtube.com/watch?v=6iyQj0W8SD4&t=2s
+
+218. Jisun (id 24533) — 1
+     #95 Edge of Destiny — 65%  [OK] https://www.youtube.com/watch?v=lzlXfGtB1Ik
+
+219. JohnHorse (id 60461) — 1
+     #78 poocubed — 71%  [OK] https://www.youtube.com/watch?v=q8HuWcceexM
+
+220. JustBloody (id 3801) — 1
+     #149 UNKNOWN — 100%  [OK] https://youtu.be/0VzA3UTbe2o?si=r6dVmTVsr6eL49Gh
+
+221. kabanw (id 65245) — 1
+     #146 Waterfall — 100%  [OK] https://youtu.be/FtJmWJ6Np8A
+
+222. KarrixTheBozo (id 36097) — 1
+     #149 UNKNOWN — 81%  [OK] https://www.youtube.com/shorts/TO0XiIgqpqg
+
+223. kekas0128 (id 19991) — 1
+     #78 poocubed — 50%  [OK] https://youtu.be/mss_WdUwDX4?si=2XdqZjrw6gMrkPLx
+
+224. ker1kk (id 9945) — 1
+     #146 Waterfall — 65%  [OK] https://youtu.be/r81fsu_L6GI
+
+225. Kinoxas (id 26120) — 1
+     #146 Waterfall — 100%  [OK] https://youtu.be/N4sSxAVADWQ?si=2Tug62xYYrJG3rA-
+
+226. kkaow (id 57600) — 1
+     #47 Slaughterhouse — 86%  [OK] https://www.youtube.com/watch?v=DuU5jaOOiNk
+
+227. kocheryzhka (id 10097) — 1
+     #144 The Wonder of You — 100%  [OK] https://youtu.be/dDEAJNj5oxk
+
+228. koorito (id 56808) — 1
+     #146 Waterfall — 68%  [OK] https://www.youtube.com/watch?v=7SQRqqYZ1d4
+
+229. KotMaXiYT123 (id 39388) — 1
      #145 Tartarus — 100%  [OK] https://www.youtube.com/live/I81pfHER14w?si=nITAg-pTLbxx7Np_
 
-228. Krabsik (id 19658) — 1
+230. Krabsik (id 19658) — 1
      #147 BPATA MPAKA — 64%  [OK] https://youtu.be/N3I_rtkLU-o?si=OumfQP7CKc7GNJV-
 
-229. Krendy (id 6788) — 1
+231. Krendy (id 6788) — 1
      #90 Sevvend Clubstep — 61%  [OK] https://youtu.be/q-ua9JLvsSM?si=opRIA-9KPTnGJ9v4
 
-230. Krivar (id 65563) — 1
+232. Krivar (id 65563) — 1
      #52 BEING HOME — 73%  [OK] https://youtu.be/fqmM3xRJLsY
 
-231. Kurokawa (id 68667) — 1
+233. Kurokawa (id 68667) — 1
      #30 Avernus — 56%  [OK] https://youtu.be/eZ_aXZerHIw?si=Su57WGzWqOxXZH5G
 
-232. Kyokigd (id 21728) — 1
+234. Kyokigd (id 21728) — 1
      #82 Saul Goodman — 100%  [OK] https://youtu.be/-AsjjVeJZjE
 
-233. kyozxl (id 57793) — 1
+235. kyozxl (id 57793) — 1
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/0jv6EE8suVg?si=AxcHqTnDfATo8_p-
 
-234. Ladno (id 49781) — 1
+236. Ladno (id 49781) — 1
      #78 poocubed — 51%  [OK] https://youtu.be/NucsffEoCkI?si=moG3YMZXnpoL9P2Q
 
-235. Laneks (id 60979) — 1
-     #70 Sakupen Circles — 100%  [OK] https://youtu.be/2xLelpWwGZE
-
-236. lezoulu_ (id 28479) — 1
+237. lezoulu_ (id 28479) — 1
      #71 NervHell — 48%  [OK] https://youtu.be/GNuo9F196gE
 
-237. Liamkn08 (id 35510) — 1
+238. Liamkn08 (id 35510) — 1
      #49 KOCMOC — 100%  [OK] https://youtu.be/G0tWckf3NYE?is=0CLEtfRJ4i-Yr7gZ
 
-238. lilciakub (id 33965) — 1
+239. lilciakub (id 33965) — 1
      #109 CHROMACAVE — 74%  [OK] https://youtu.be/nX59_HDi6Jg
 
-239. Limerence (id 63258) — 1
+240. Limerence (id 63258) — 1
      #94 Gaggatrondra — 100%  [OK] https://youtu.be/SsRW3RFQ_Pc?si=gBcsur7X9okrKSTe
 
-240. LINUXX (id 21789) — 1
+241. LINUXX (id 21789) — 1
      #144 The Wonder of You — 100%  [OK] https://youtu.be/TeQZbnA5tVw?si=mbvuYzTEADF-0dd1
 
-241. Liz (id 38847) — 1
+242. Liz (id 38847) — 1
      #83 MINUSdry — 100%  [OK] https://youtu.be/F1zH_-JaVQw?si=IxvohLidniUqEEDi
 
-242. Llinthro (id 19796) — 1
+243. Llinthro (id 19796) — 1
      #66 Wild Roses — 100%  [OK] https://youtu.be/0i-BFp0JYKE?si=kRo3PO4vgmy-ptYs
 
-243. Lobx (id 65977) — 1
+244. Lobx (id 65977) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=UcWABZfRwto
 
-244. LogDog13 (id 27585) — 1
+245. Lofkaaaa (id 19148) — 1
+     #145 Tartarus — 100%  [OK] https://youtu.be/Xz8UDTRQEVQ?si=k8W9gqXcihN25Q7u
+
+246. LogDog13 (id 27585) — 1
      #99 Collapse — 100%  [OK] https://youtu.be/WBr3iOpHctI?si=nLpsflPnk5vb98Cf
 
-245. Lolikek12 (id 18941) — 1
+247. Lolikek12 (id 18941) — 1
      #145 Tartarus — 56%  [OK] https://youtu.be/JWoS0RboSJA
 
-246. Loogs (id 35799) — 1
+248. Loogs (id 35799) — 1
      #54 ace — 100%  [OK] https://youtu.be/q4VIuYzBiEg?si=OdoKMt-CCn24ceXT
 
-247. LopikL (id 9804) — 1
+249. LopikL (id 9804) — 1
      #69 Firework — 100%  [OK] https://www.youtube.com/watch?v=N_iESz-B-QE&t=3s
 
-248. lotagreekdeltaborska (id 60210) — 1
+250. lotagreekdeltaborska (id 60210) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/TZm0nAsbd4E?si=zYotCuasUdj_WIC1
 
-249. LtzTurtle (id 33261) — 1
+251. LtzTurtle (id 33261) — 1
      #110 The Plunge — 100%  [OK] https://youtu.be/Ch4j_1vKLOg
 
-250. Ludvig06 (id 69191) — 1
+252. Ludvig06 (id 69191) — 1
      #110 The Plunge — 76%  [OK] https://www.youtube.com/watch?v=0P31L7zW3EA
 
-251. Lukrasz (id 41312) — 1
+253. Lukrasz (id 41312) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=257XCW1WjQ0
 
-252. M0Mo0o (id 64116) — 1
+254. M0Mo0o (id 64116) — 1
      #144 The Wonder of You — 100%  [OK] https://www.youtube.com/watch?v=VJrnZE4fask
 
-253. madrezulas (id 47339) — 1
+255. madrezulas (id 47339) — 1
      #103 LIMBO — 100%  [OK] https://youtu.be/hhdwGaJG1YA
 
-254. makarena775 (id 33223) — 1
+256. makarena775 (id 33223) — 1
      #141 Sonic Wave Infinity — 100%  [OK] https://youtu.be/tUC6TJ0Lhlk?si=FQRiWHdixECqbBIH
 
-255. MaksBuh (id 68411) — 1
+257. MaksBuh (id 68411) — 1
      #47 Slaughterhouse — 79%  [OK] https://youtu.be/O04fG52diUE?si=h8NPeCyj4UxvzjEt
 
-256. maksim2456 (id 3679) — 1
+258. maksim2456 (id 3679) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/cpWO-R-hhfo?si=FhobtAVeYI9lQz17
 
-257. malopalgeometry (id 24234) — 1
+259. malopalgeometry (id 24234) — 1
      #47 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=Q9YZjNaa-Pk
 
-258. mamakiwi (id 32454) — 1
+260. mamakiwi (id 32454) — 1
      #78 poocubed — 100%  [OK] https://youtu.be/tEVGnvrixio?si=7omOCC2vUyd4itFI
 
-259. mangobird (id 66246) — 1
+261. mangobird (id 66246) — 1
      #97 Solar Flare — 76%  [OK] https://youtu.be/hdN_nS6gzgQ?si=IcldeTUKct9bbp-B
 
-260. MartiRex (id 25845) — 1
+262. Manlai1 (id 47346) — 1
+     #97 Solar Flare — 51%  [OK] https://www.youtube.com/watch?v=e-_ozQChrbk
+
+263. MartiRex (id 25845) — 1
      #129 Sinister Silence — 100%  [OK] https://youtu.be/_79z0Uf-XW4?si=jVGI_WriaEuBcLyr
 
-261. Mateex (id 6053) — 1
+264. Mateex (id 6053) — 1
      #144 The Wonder of You — 55%  [OK] https://youtu.be/yETrGAWrKNM?si=lYgDoQJ4jD9CBJoL
 
-262. matek2448 (id 61637) — 1
+265. matek2448 (id 61637) — 1
      #141 Sonic Wave Infinity — 100%  [OK] https://www.youtube.com/watch?v=-vHpa7Ou1D0
 
-263. maximizee (id 6810) — 1
+266. maximizee (id 6810) — 1
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/pVdOdVXCx9c?si=cQ25Y1cNaAKZrDXi
 
-264. MegaCatMan (id 30433) — 1
+267. MegaCatMan (id 30433) — 1
      #5 Amethyst — 52%  [OK] https://youtu.be/A5y3NaANBCg
 
-265. MeikoDahob (id 64339) — 1
+268. MeikoDahob (id 64339) — 1
      #71 NervHell — 48%  [OK] https://www.youtube.com/watch?v=thBwiTbHd-0
 
-266. merc (id 34984) — 1
+269. merc (id 34984) — 1
      #147 BPATA MPAKA — 100%  [OK] https://youtu.be/OIerPpJn2SU?si=vFXoCPuZEG3i65lK
 
-267. MetalBat1488 (id 45808) — 1
+270. MetalBat1488 (id 45808) — 1
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/uYpa-H293-U?si=w5lJlGUvgbkK3_cc
 
-268. midxdd (id 62592) — 1
+271. midxdd (id 62592) — 1
      #78 poocubed — 100%  [OK] https://youtu.be/NzPlabj6Mes
 
-269. MindCant (id 58031) — 1
+272. MindCant (id 58031) — 1
      #97 Solar Flare — 81%  [OK] https://youtu.be/P__0UN_ZY38?si=XdUXzuhrMKZfaljx
 
-270. Mirkusss (id 67490) — 1
+273. Mirkusss (id 67490) — 1
      #47 Slaughterhouse — 81%  [OK] https://youtu.be/eojXL_ngl_w?si=OM9sjwIt6zrbCb_z
 
-271. Mironus (id 33232) — 1
+274. Mironus (id 33232) — 1
      #146 Waterfall — 100%  [OK] https://youtu.be/lo2ba79RyVw
 
-272. mis_hka3010 (id 69009) — 1
+275. mis_hka3010 (id 69009) — 1
      #34 Defeated Circles — 100%  [OK] https://youtu.be/R8BMscOkTrA?si=aAVDv5BaRVPyNAph
 
-273. Mixasuspa (id 20017) — 1
+276. Mixasuspa (id 20017) — 1
      #83 MINUSdry — 91%  [OK] https://youtu.be/Ja5qPmocg1k
 
-274. MM1LKYY (id 69627) — 1
+277. MM1LKYY (id 69627) — 1
      #19 Ashley Wave Trials — 100%  [OK] https://youtu.be/7mOoiO4zjEM?si=CdS1PrJohklikTJb
 
-275. monsterd (id 64109) — 1
+278. monsterd (id 64109) — 1
      #47 Slaughterhouse — 59%  [OK] https://www.youtube.com/watch?v=uaOMbgBIA00
 
-276. movzix (id 5040) — 1
+279. movzix (id 5040) — 1
      #66 Wild Roses — 58%  [OK] https://youtu.be/yb3Z5GKS9z0
 
-277. mrkostya (id 64608) — 1
+280. mrkostya (id 64608) — 1
      #145 Tartarus — 47%  [OK] https://youtu.be/rKG4sevNUmM
 
-278. mrtime (id 69050) — 1
+281. mrtime (id 69050) — 1
      #47 Slaughterhouse — 100%  [УДАЛЕНО] https://youtu.be/myHhgXWX6iw
 
-279. msczipfi (id 55687) — 1
+282. msczipfi (id 55687) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/I9TscCuOQ_g?si=Ae9IdvRQQnZnriwk
 
-280. Muffy (id 65918) — 1
+283. Muffy (id 65918) — 1
      #22 Silent clubstep — 100%  [OK] https://www.youtube.com/watch?v=EpmAoA32DN0
 
-281. Mugx (id 37673) — 1
+284. Mugx (id 37673) — 1
      #137 Trickshot — 61%  [OK] https://youtu.be/tm3UIrfXrkg?is=rj9yz1mf8cYszjkD
 
-282. my neck hurts (id 57866) — 1
+285. my neck hurts (id 57866) — 1
      #18 Every End — 61%  [OK] https://youtu.be/6M3uD7Z_a0M
 
-283. Myro (id 22887) — 1
+286. Myro (id 22887) — 1
      #145 Tartarus — 51%  [OK] https://www.youtube.com/watch?v=XFKd55v_1_A
 
-284. MythicGD (id 57181) — 1
+287. MythicGD (id 57181) — 1
      #65 Voltage — 61%  [OK] https://www.youtube.com/watch?v=-90IbUDuPBU
 
-285. n0a9s (id 54873) — 1
-     #70 Sakupen Circles — 67%  [OK] https://youtu.be/UbqfFxflehY?si=VvoaMORrKh0RUa7L
+288. n0a9s (id 54873) — 1
+     #70 Sakupen Circles — 67%  [OK] https://youtu.be/1FUHMoV66q0
 
-286. n0rmalGD (id 29533) — 1
+289. n0rmalGD (id 29533) — 1
      #70 Sakupen Circles — 100%  [OK] https://www.youtube.com/watch?v=g2VfebRcz5U
 
-287. NalriM (id 30664) — 1
+290. NalriM (id 30664) — 1
      #146 Waterfall — 100%  [OK] https://youtu.be/S5-nHq9LF2Q?si=-vDqLSaOZ9DoTK9J
 
-288. naso41ck (id 45432) — 1
+291. naso41ck (id 45432) — 1
      #78 poocubed — 100%  [OK] https://youtu.be/kJs2WmrRk5c?si=066nFFJ5bNEiQgdl
 
-289. Nelyax (id 22366) — 1
+292. Nelyax (id 22366) — 1
      #78 poocubed — 50%  [OK] https://youtu.be/8F4RG8Z5-_Y
 
-290. NexusNaut (id 37837) — 1
+293. NexusNaut (id 37837) — 1
      #95 Edge of Destiny — 100%  [OK] https://youtu.be/qZFzN1wjWbc?si=q-M12Fr6mkb3itJs
 
-291. niffy (id 17924) — 1
+294. niffy (id 17924) — 1
      #137 Trickshot — 100%  [OK] https://www.youtube.com/watch?v=hHgP74c-u5M
 
-292. Nik1le24 (id 17714) — 1
+295. Nik1le24 (id 17714) — 1
      #110 The Plunge — 63%  [OK] https://youtu.be/4tPJTlfAUmc?si=g2jMrnRx71ymBZ4L
 
-293. nikilol2504 (id 21136) — 1
+296. nikilol2504 (id 21136) — 1
      #147 BPATA MPAKA — 63%  [OK] https://youtu.be/6niARnRVgNo
 
-294. nikke (id 68323) — 1
+297. nikke (id 68323) — 1
      #149 UNKNOWN — 61%  [OK] https://youtu.be/hw7jY25QXbQ
 
-295. NiklasOT (id 32078) — 1
+298. NiklasOT (id 32078) — 1
      #78 poocubed — 67%  [OK] https://youtu.be/3bOLxP9iptc?si=VR0E_JvwsVigM_T6
 
-296. ninezz (id 7118) — 1
+299. ninezz (id 7118) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/L_Butyss91E?si=z3qe897jjVl5_i7z
 
-297. ninshu18 (id 34360) — 1
+300. ninshu18 (id 34360) — 1
      #97 Solar Flare — 100%  [OK] https://www.youtube.com/watch?v=dN7iezRYkMM
 
-298. Nitrality (id 60165) — 1
+301. Nitrality (id 60165) — 1
      #145 Tartarus — 64%  [OK] https://youtu.be/uIf356z9S9w?si=EiY1_uLDpWxAX52d
 
-299. nkontion (id 34448) — 1
+302. nkontion (id 34448) — 1
      #47 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=IxyjWv3Zzxc
 
-300. Nocturnis (id 63883) — 1
+303. Nocturnis (id 63883) — 1
      #97 Solar Flare — 100%  [OK] https://youtu.be/tiHoXAXYyfM?si=Vo2mu3ekLnLO3h4z
 
-301. noom (id 64516) — 1
+304. noom (id 64516) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=Noz0a7ji5P0
 
-302. Nugget67 (id 67526) — 1
+305. Nugget67 (id 67526) — 1
      #47 Slaughterhouse — 81%  [OK] https://youtu.be/FLPDXc4aF_0
 
-303. O1l (id 59650) — 1
+306. O1l (id 59650) — 1
      #49 KOCMOC — 100%  [OK] https://youtu.be/OcFU4nCVx-w?si=PQhOVtamxvC46i0V
 
-304. Obsidian (id 34894) — 1
+307. Obsidian (id 34894) — 1
      #146 Waterfall — 100%  [OK] https://youtu.be/65xkFaL-rAQ?si=3E6B8jj_io1PwGM9
 
-305. OdinKusochek (id 26909) — 1
+308. OdinKusochek (id 26909) — 1
      #35 Acheron — 59%  [OK] https://youtu.be/QUlJ5aDUNBQ?si=uzKXicD3Nt8-FEpH
 
-306. Officalchoss (id 38436) — 1
+309. Officalchoss (id 38436) — 1
      #47 Slaughterhouse — 63%  [OK] https://youtu.be/VSiAn9NCIEk?si=kF7byQQmOi15WUua
 
-307. Ohdangzz (id 60132) — 1
+310. Ohdangzz (id 60132) — 1
      #141 Sonic Wave Infinity — 100%  [OK] https://youtu.be/AADl3K3sWFk?si=I2BHN4319ZZ-316p
 
-308. omari1x (id 60346) — 1
+311. omari1x (id 60346) — 1
      #70 Sakupen Circles — 100%  [OK] https://youtu.be/jxhBnzW5CL4?is=GtPJLUhQ9oniByx1
 
-309. Onvify (id 16917) — 1
+312. Onvify (id 16917) — 1
      #78 poocubed — 50%  [OK] https://youtu.be/fuIyZXjJL2I?is=bqueoaz5xFZa-Clm
 
-310. ooma (id 58522) — 1
+313. ooma (id 58522) — 1
      #47 Slaughterhouse — 66%  [OK] https://youtu.be/1EPn-1lCvNM
 
-311. Orapp (id 25092) — 1
+314. Orapp (id 25092) — 1
      #69 Firework — 57%  [OK] https://youtu.be/_EZYNpPNJqY
 
-312. Ouuch (id 27445) — 1
+315. Ouuch (id 27445) — 1
      #149 UNKNOWN — 67%  [OK] https://youtu.be/qBeYn60joeM?si=R9-rWd8HbxU6oKla
 
-313. oven (id 43633) — 1
+316. oven (id 43633) — 1
      #75 NOMAD — 78%  [OK] https://www.youtube.com/watch?v=JPt4gK3bl3M
 
-314. owch44 (id 20695) — 1
+317. owch44 (id 20695) — 1
      #144 The Wonder of You — 100%  [OK] https://www.youtube.com/watch?v=C4YFhsf2jPM
 
-315. P0LITELEN (id 54077) — 1
+318. P0LITELEN (id 54077) — 1
      #145 Tartarus — 54%  [OK] https://www.youtube.com/watch?v=Z_gdgD1rCQo
 
-316. p1napple (id 27617) — 1
+319. p1napple (id 27617) — 1
      #149 UNKNOWN — 61%  [OK] https://youtu.be/unE6xYYBwXE
 
-317. Paroxysmer (id 35359) — 1
+320. Paroxysmer (id 35359) — 1
      #106 Mayhem — 41%  [OK] https://youtu.be/CFJK4RMLJ4w?si=MIIWOUviW_jvrV64
 
-318. PaulaGPe (id 6040) — 1
-     #82 Saul Goodman — 100%  [OK] https://www.youtube.com/watch?v=I4giTS8TMLU
-
-319. payaln1k (id 2861) — 1
+321. payaln1k (id 2861) — 1
      #78 poocubed — 51%  [OK] https://www.youtube.com/watch?v=K3wu8P-HnHQ
 
-320. Peanwean (id 57854) — 1
+322. Peanwean (id 57854) — 1
      #96 The Catacombs — 100%  [OK] https://www.youtube.com/watch?v=XyJ6oF3PXSs
 
-321. peekingurangle (id 20033) — 1
+323. peekingurangle (id 20033) — 1
      #88 Fracture — 100%  [OK] https://www.youtube.com/watch?v=zGHDHtAxd38
 
-322. PEenarsigma123 (id 32808) — 1
+324. PEenarsigma123 (id 32808) — 1
      #47 Slaughterhouse — 60%  [OK] https://youtu.be/bKkI_jsx2bk
 
-323. pepsi4412 (id 24827) — 1
+325. pepsi4412 (id 24827) — 1
      #47 Slaughterhouse — 79%  [OK] https://www.youtube.com/watch?v=ga_7Rg8-oPQ
 
-324. pizzahut (id 56953) — 1
+326. pizzahut (id 56953) — 1
      #149 UNKNOWN — 100%  [OK] https://www.tiktok.com/@pizzahutgd/video/7678550848653364510
 
-325. Platten (id 69537) — 1
+327. Platten (id 69537) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=y3lP8Wb4-eQ
 
-326. plexxar (id 69644) — 1
+328. plexxar (id 69644) — 1
      #141 Sonic Wave Infinity — 100%  [OK] https://youtu.be/e96AEefWggk
 
-327. Polishguy33 (id 60572) — 1
+329. Polishguy33 (id 60572) — 1
      #69 Firework — 62%  [OK] https://youtu.be/agL34EsJJsk
 
-328. potalo (id 18749) — 1
+330. potalo (id 18749) — 1
      #103 LIMBO — 100%  [OK] https://www.youtube.com/watch?v=OeObSFxQ520
 
-329. proxoo (id 69235) — 1
+331. proxoo (id 69235) — 1
      #122 M I S F O R T U N E — 100%  [OK] https://www.youtube.com/watch?v=Ya3QAG4aAck
 
-330. pyerogi (id 54616) — 1
+332. pyerogi (id 54616) — 1
      #148 Checked Steam — 100%  [OK] https://youtu.be/RXkcnWo2I_M
 
-331. quackdak (id 26708) — 1
+333. quackdak (id 26708) — 1
      #146 Waterfall — 100%  [OK] https://www.youtube.com/watch?v=E_hF2P6xbJw&t=1s
 
-332. Querzyy (id 29427) — 1
+334. Querzyy (id 29427) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/siXQ_RB7_Vw?si=L6ZeMCReIJMEK6Ry
 
-333. quilinz (id 10350) — 1
+335. quilinz (id 10350) — 1
      #33 Abyss of Darkness — 100%  [OK] https://youtu.be/Lh2ZoafdCWM?si=tn4Pif29t8xbcahG
 
-334. quiwe (id 69139) — 1
+336. quiwe (id 69139) — 1
      #69 Firework — 100%  [OK] https://youtu.be/Naz8C3gRoWw
 
-335. ra1n1337 (id 5466) — 1
+337. ra1n1337 (id 5466) — 1
      #73 Through The Gates — 93%  [OK] https://www.youtube.com/watch?v=6wC3oH0-zuU
 
-336. Raffyx_ (id 61961) — 1
+338. Raffyx_ (id 61961) — 1
      #35 Acheron — 67%  [OK] https://www.youtube.com/watch?v=6pegGUuEsOI
 
-337. ralseigd (id 51678) — 1
+339. ralseigd (id 51678) — 1
      #75 NOMAD — 58%  [OK] https://www.youtube.com/watch?v=5fodIHnMzdE
 
-338. ramxs (id 58976) — 1
+340. ramxs (id 58976) — 1
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/52rY2fPfQe8?si=06DDHkzEueb_Vfuj
 
-339. Rayanso (id 19827) — 1
+341. Rayanso (id 19827) — 1
      #97 Solar Flare — 67%  [OK] https://youtu.be/LNt8BhRIbFA
 
-340. RayZ (id 26762) — 1
+342. RayZ (id 26762) — 1
      #146 Waterfall — 100%  [OK] https://youtu.be/XsfcZgS_fgo
 
-341. rCelestial (id 36705) — 1
+343. rCelestial (id 36705) — 1
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=gjpShI2rC8g
 
-342. RexxGD (id 49821) — 1
+344. Reaper (id 44514) — 1
+     #47 Slaughterhouse — 75%  [OK] https://www.youtube.com/watch?v=cYs3ItwV4UU
+
+345. RexxGD (id 49821) — 1
      #97 Solar Flare — 100%  [OK] https://youtu.be/2eIG0xTENIc
 
-343. ReyX24 (id 29783) — 1
+346. ReyX24 (id 29783) — 1
      #78 poocubed — 93%  [OK] https://www.youtube.com/watch?v=CTeG2kmv5tI
 
-344. rgaix6fm (id 20074) — 1
+347. rgaix6fm (id 20074) — 1
      #47 Slaughterhouse — 93%  [OK] https://youtu.be/t9kaaHkFAsE
 
-345. Rika (id 7181) — 1
+348. Rika (id 7181) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/CbHpKNU9MeA
 
-346. RipperGD (id 24619) — 1
+349. RipperGD (id 24619) — 1
      #70 Sakupen Circles — 67%  [OK] https://youtu.be/aaaLg2ID5ZA?si=wqZkEfRv11rFeHc8
 
-347. robitis14 (id 61187) — 1
+350. robitis14 (id 61187) — 1
      #26 andromeda — 100%  [УДАЛЕНО] https://www.youtube.com/@robitis14GD
 
-348. rocky (id 17950) — 1
+351. rocky (id 17950) — 1
      #149 UNKNOWN — 100%  [OK] https://youtu.be/n41FpjuwOFo?si=izWf9MbaVok0MB5i
 
-349. rRimuVT (id 61670) — 1
+352. rRimuVT (id 61670) — 1
      #103 LIMBO — 100%  [OK] https://www.youtube.com/watch?v=mVqc-81Y6tE
 
-350. Rupi (id 17738) — 1
+353. Rupi (id 17738) — 1
      #101 walter white — 100%  [OK] https://www.youtube.com/watch?v=LVOInpvpROo
 
-351. Rush (id 43128) — 1
+354. Rush (id 43128) — 1
      #11 Nullscapes — 100%  [OK] https://www.youtube.com/watch?v=DKdZJl7ZGY4
 
-352. Rush 24-7 [GD] (id 18097) — 1
+355. Rush 24-7 [GD] (id 18097) — 1
      #103 LIMBO — 63%  [OK] https://www.youtube.com/watch?v=arB-t5t-Ke8&t=1s
 
-353. Rush0 (id 4708) — 1
+356. Rush0 (id 4708) — 1
      #69 Firework — 59%  [OK] https://www.youtube.com/watch?v=ZoVyGIc_Q4I&t=1s
 
-354. s1rAn1 (id 63781) — 1
+357. s1rAn1 (id 63781) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/CjHkqTGCCV4
 
-355. sage (id 21329) — 1
+358. sage (id 21329) — 1
      #78 poocubed — 54%  [OK] https://youtu.be/2M7WEfdQ7D4
 
-356. salaheimer (id 55888) — 1
+359. salaheimer (id 55888) — 1
      #149 UNKNOWN — 75%  [OK] https://youtu.be/SDON4tM_FjE
 
-357. Sameh444 (id 56434) — 1
+360. Sameh444 (id 56434) — 1
      #22 Silent clubstep — 100%  [OK] https://www.youtube.com/watch?v=MQHsOa1DZ_M
 
-358. Samimi (id 61070) — 1
+361. Samimi (id 61070) — 1
      #145 Tartarus — 48%  [OK] https://medal.tv/games/geometry-dash/clips/nHnQPuS4nqnPLOJPc?invite=cr-MSxSQWYsMzM2MTk5Mzg4
 
-359. Sape [GD] (id 7021) — 1
+362. Sape [GD] (id 7021) — 1
      #122 M I S F O R T U N E — 100%  [OK] https://youtu.be/E2jQQX5gqGw
 
-360. Sbadnub (id 2266) — 1
+363. Sbadnub (id 2266) — 1
      #149 UNKNOWN — 68%  [OK] https://youtu.be/eRfGeP_8n30?si=ckEmmJdgROc2ls6-
 
-361. ScheduleGD (id 38957) — 1
+364. ScheduleGD (id 38957) — 1
      #145 Tartarus — 49%  [OK] https://youtu.be/8eKw5r4gIQQ?si=kGcyrjdp31vogeVR
 
-362. Sender (id 30316) — 1
+365. Sender (id 30316) — 1
      #146 Waterfall — 64%  [OK] https://www.youtube.com/watch?v=I-uXsCTSqPI
 
-363. sentelfr (id 48553) — 1
+366. sentelfr (id 48553) — 1
      #149 UNKNOWN — 100%  [ПРИВАТНОЕ] https://www.youtube.com/watch?v=oIPH0CJqHj4
 
-364. Sera223 (id 16971) — 1
+367. Sera223 (id 16971) — 1
      #78 poocubed — 100%  [OK] https://www.youtube.com/watch?v=kN172CkWIi4
 
-365. sethwwp (id 60472) — 1
+368. sethwwp (id 60472) — 1
      #97 Solar Flare — 69%  [OK] https://www.youtube.com/watch?v=nuh-IOh3Ql4
 
-366. sethy890 (id 54127) — 1
+369. sethy890 (id 54127) — 1
      #97 Solar Flare — 55%  [OK] https://www.youtube.com/watch?v=cA1WHf4xOEs
 
-367. ShadeAT (id 50563) — 1
+370. ShadeAT (id 50563) — 1
      #26 andromeda — 64%  [OK] https://www.youtube.com/watch?v=IQ6lAWl3rAs
 
-368. shafikdabest (id 30861) — 1
+371. shafikdabest (id 30861) — 1
      #148 Checked Steam — 55%  [OK] https://youtu.be/m7cSz93rDWE?si=nHPeDQiAXaArXp07
 
-369. ShaquisGD (id 30621) — 1
+372. ShaquisGD (id 30621) — 1
      #33 Abyss of Darkness — 73%  [OK] https://youtu.be/IUZA5enY8Fc
 
-370. Sharix (id 5827) — 1
+373. Sharix (id 5827) — 1
      #110 The Plunge — 100%  [OK] https://youtu.be/YLfX45b64I4
 
-371. ShieldlessGD (id 55755) — 1
+374. ShieldlessGD (id 55755) — 1
      #119 ORDINARY — 100%  [OK] https://www.youtube.com/watch?v=KsdkBvRjnuw
 
-372. shxd0wz (id 69091) — 1
+375. shxd0wz (id 69091) — 1
      #47 Slaughterhouse — 100%  [OK] https://youtu.be/Uzr7DentoPI
 
-373. Skillleznoob (id 66015) — 1
+376. Skillleznoob (id 66015) — 1
      #35 Acheron — 51%  [OK] https://www.youtube.com/watch?v=ZXtYJQ7IbHM
 
-374. skiton (id 20405) — 1
+377. skiton (id 20405) — 1
      #90 Sevvend Clubstep — 60%  [OK] https://youtu.be/AJQKjQkncrE?si=lmZSYsXVnluJ8g6O
 
-375. Skyvery (id 25221) — 1
+378. Skyvery (id 25221) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/LsNKR0dvn5o?si=6-xJj1qyWdMuLI2V
 
-376. slkgng (id 69096) — 1
+379. slkgng (id 69096) — 1
      #22 Silent clubstep — 67%  [OK] https://www.youtube.com/watch?v=zOviYkCO9rc
 
-377. sloik (id 64856) — 1
+380. sloik (id 64856) — 1
      #75 NOMAD — 55%  [OK] https://youtu.be/B3h0kYgIA1Q
 
-378. Smefnoymalcik (id 23169) — 1
+381. Smefnoymalcik (id 23169) — 1
      #145 Tartarus — 49%  [OK] https://youtu.be/vHl5-B7340g?si=Kfp3osQSg340nypI
 
-379. smetana! (id 6544) — 1
+382. smetana! (id 6544) — 1
      #145 Tartarus — 80%  [OK] https://www.youtube.com/watch?v=5Acip_GemWI
 
-380. Solah (id 48128) — 1
+383. Solah (id 48128) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/Akq2mKFHvZI?si=9ynDZzpsk0LjODL4
 
-381. soncoregd (id 48363) — 1
+384. soncoregd (id 48363) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/eAiprnFYNpc?si=mvavCyUzHCfxk0UN
 
-382. songa (id 51216) — 1
+385. songa (id 51216) — 1
      #47 Slaughterhouse — 100%  [OK] https://www.youtube.com/watch?v=207nD8NpGEE
 
-383. Sorcen (id 40149) — 1
+386. Sorcen (id 40149) — 1
      #146 Waterfall — 100%  [OK] https://youtu.be/1vxDci_AcPE?si=HTJBJPlb2i9Re3JS
 
-384. soundbobble (id 60576) — 1
+387. soundbobble (id 60576) — 1
      #97 Solar Flare — 100%  [OK] https://www.youtube.com/watch?v=SvAjmeAPd-I&t=6s
 
-385. sovushka (id 26874) — 1
+388. sovushka (id 26874) — 1
      #84 The Hallucination — 100%  [OK] https://youtu.be/DNwwHreG58s
 
-386. SpeedIsFast (id 67684) — 1
+389. SpeedIsFast (id 67684) — 1
      #119 ORDINARY — 100%  [OK] https://www.youtube.com/watch?v=ekyY6CBCmcg
 
-387. SpiralJr (id 46592) — 1
+390. SpiralJr (id 46592) — 1
      #128 Climax — 100%  [OK] https://www.youtube.com/watch?v=FUk8olhTgBQ
 
-388. spokeagny04 (id 20649) — 1
+391. spokeagny04 (id 20649) — 1
      #35 Acheron — 94%  [OK] https://www.youtube.com/watch?v=0X1o-zuTEKs
 
-389. Spylongs (id 7269) — 1
+392. Spylongs (id 7269) — 1
      #149 UNKNOWN — 78%  [OK] https://www.youtube.com/watch?v=NqBbtm0ZzXA
 
-390. stipgmd (id 7201) — 1
+393. stipgmd (id 7201) — 1
      #14 Sakupen circles — 67%  [OK] https://www.youtube.com/watch?v=PICoA4XtCw0
 
-391. stoeney (id 63239) — 1
+394. stoeney (id 63239) — 1
      #47 Slaughterhouse — 63%  [OK] https://youtu.be/M4Vo3vH4sJg
 
-392. t0xx (id 21715) — 1
+395. t0xx (id 21715) — 1
      #82 Saul Goodman — 100%  [OK] https://www.youtube.com/watch?v=lkkdjwEVbb8
 
-393. talbo (id 60193) — 1
+396. talbo (id 60193) — 1
      #134 CHROMAFLUX — 100%  [OK] https://www.youtube.com/watch?v=KFTkMQCiSpQ
 
-394. tazokhh (id 61534) — 1
+397. tazokhh (id 61534) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=t_7BjT_kPd0
 
-395. temakiler. (id 5602) — 1
+398. temakiler. (id 5602) — 1
      #84 The Hallucination — 100%  [OK] https://youtu.be/yoennMCv0Ew
 
-396. Tendo333 (id 66064) — 1
+399. Tendo333 (id 66064) — 1
      #97 Solar Flare — 51%  [OK] https://youtu.be/9M-1QT4f-yY?is=jSbMIgeHSTcu2_bg
 
-397. Teniux (id 49637) — 1
+400. Teniux (id 49637) — 1
      #136 TrakineS — 100%  [OK] https://www.youtube.com/watch?v=pIaZXblF9i8
 
-398. TeoFXC (id 20890) — 1
+401. TeoFXC (id 20890) — 1
      #128 Climax — 100%  [OK] https://youtu.be/I6Ot4dsIFSA
 
-399. TheDerpShark (id 28782) — 1
+402. TheDerpShark (id 28782) — 1
      #137 Trickshot — 100%  [OK] https://www.youtube.com/watch?v=WNsWanLvkvg
 
-400. theopex58 (id 17354) — 1
+403. theopex58 (id 17354) — 1
      #49 KOCMOC — 100%  [OK] https://youtu.be/-DDqIHQskxY
 
-401. TheRealLennyFeus (id 18540) — 1
+404. TheRealLennyFeus (id 18540) — 1
      #115 SARYYX NEVER CLEAR — 100%  [OK] https://youtu.be/1pXUk-PikeI?si=U7SHtjsjihDINoBM
 
-402. TimusRC (id 54747) — 1
+405. TimusRC (id 54747) — 1
      #145 Tartarus — 48%  [OK] https://youtu.be/iD_YGlHI118
 
-403. ToasterFishe (id 37669) — 1
+406. ToasterFishe (id 37669) — 1
      #110 The Plunge — 100%  [OK] https://www.youtube.com/watch?v=0vfzQHE69Ww
 
-404. tomy766103 (id 65802) — 1
+407. tomy766103 (id 65802) — 1
      #145 Tartarus — 100%  [УДАЛЕНО] https://www.youtube.com/watch?v=6XMqiGS8GoY
 
-405. Toxik Blaze (id 20198) — 1
+408. Toxik Blaze (id 20198) — 1
      #110 The Plunge — 100%  [OK] https://youtu.be/ARWHo0QFJ_o
 
-406. TrainWave (id 65493) — 1
+409. TrainWave (id 65493) — 1
      #144 The Wonder of You — 100%  [OK] https://youtu.be/AE0i9CddUYc?si=giDyOK6BAyUy_HKJ
 
-407. trayzz (id 27476) — 1
+410. trayzz (id 27476) — 1
      #70 Sakupen Circles — 100%  [OK] https://www.youtube.com/watch?v=alIBeOLLAkA
 
-408. Tuhupolko (id 26358) — 1
+411. Tuhupolko (id 26358) — 1
      #49 KOCMOC — 74%  [OK] https://youtu.be/mnTXMexRyS0?si=pZ5XIFwAFAEz4E8o
 
-409. tvin3n (id 46246) — 1
+412. tvin3n (id 46246) — 1
      #145 Tartarus — 73%  [OK] https://youtu.be/O25g65TW5sw?si=752x2lnQzr6POez7
 
-410. TwentyFive (id 68500) — 1
+413. TwentyFive (id 68500) — 1
      #90 Sevvend Clubstep — 59%  [OK] https://youtu.be/rpHLKiZEaqo?si=SiddInDDd6yNA4Qh
 
-411. tyuu6ihn (id 48281) — 1
+414. tyuu6ihn (id 48281) — 1
      #149 UNKNOWN — 73%  [OK] https://youtu.be/KR57bo86m_w
 
-412. unkka (id 36377) — 1
+415. unkka (id 36377) — 1
      #35 Acheron — 56%  [OK] https://www.youtube.com/watch?v=zzcFHgZbphw
 
-413. unkknown (id 63887) — 1
+416. unkknown (id 63887) — 1
      #149 UNKNOWN — 70%  [OK] https://www.youtube.com/watch?v=C5nHrf1PYQg
 
-414. UnKNOWN14888 (id 66488) — 1
+417. UnKNOWN14888 (id 66488) — 1
      #141 Sonic Wave Infinity — 59%  [OK] https://youtu.be/19iDz10_BCA?si=uHNTWKywFvEVGTRU
 
-415. Unlucker (id 6462) — 1
+418. Unlucker (id 6462) — 1
      #125 Midnight — 57%  [OK] https://youtu.be/WV08z_aAr6w
 
-416. uzer (id 26043) — 1
+419. uzer (id 26043) — 1
      #73 Through The Gates — 79%  [OK] https://youtu.be/mbNirANNROU?si=h_srk2HUkSm7WG_R
 
-417. V1zeth (id 19875) — 1
+420. Uzes (id 6979) — 1
+     #149 UNKNOWN — 100%  [OK] https://youtu.be/N9MFgOYNfdg?si=uQFOM9TTVhjyB4hM
+
+421. V1zeth (id 19875) — 1
      #78 poocubed — 49%  [OK] https://youtu.be/EUpcAB6JOsM?si=tG6lH2TeTqvAPGOk
 
-418. Vaflya (id 9812) — 1
+422. Vaflya (id 9812) — 1
      #69 Firework — 100%  [OK] https://youtu.be/beEOb9QoIU4?si=ShU10_LWsSwOXgwB
 
-419. VeloxDasher (id 32932) — 1
+423. VeloxDasher (id 32932) — 1
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=1hOELNg-LmY
 
-420. Versij (id 32247) — 1
+424. Versij (id 32247) — 1
      #110 The Plunge — 64%  [OK] https://youtu.be/TJ2NyIg4RVI?si=I_h2UbCVe4xLEBle
 
-421. VesOmDarK (id 31477) — 1
+425. VesOmDarK (id 31477) — 1
      #146 Waterfall — 55%  [OK] https://youtu.be/srePEr4kmXA?si=I463gYR_6fOIdYB1
 
-422. vFai (id 48015) — 1
+426. vFai (id 48015) — 1
      #149 UNKNOWN — 100%  [OK] https://www.youtube.com/watch?v=KZcZlq8nJLc
 
-423. Vibrant (id 20303) — 1
+427. Vibrant (id 20303) — 1
      #149 UNKNOWN — 62%  [OK] https://www.youtube.com/watch?v=q4X9KzE4QVU
 
-424. vixityy (id 67666) — 1
+428. vixityy (id 67666) — 1
      #69 Firework — 93%  [OK] https://youtu.be/gejxPHXR3sQ?si=BCsEI2IH7NbC9BD2
 
-425. vollord (id 12473) — 1
+429. vollord (id 12473) — 1
      #79 Hazard Duty Pay — 61%  [OK] https://youtu.be/df_1I8L9cJQ
 
-426. Vonxy (id 68663) — 1
+430. Vonxy (id 68663) — 1
      #145 Tartarus — 100%  [OK] https://youtu.be/5qUDF_KREO8?si=LhAa2cpypmDj-yDj
 
-427. vowtz (id 65980) — 1
+431. vowtz (id 65980) — 1
      #47 Slaughterhouse — 82%  [OK] https://youtu.be/oDglqRbxpPc
 
-428. Waddles US (id 30039) — 1
+432. Waddles US (id 30039) — 1
      #149 UNKNOWN — 100%  [OK] https://youtu.be/EF9eqBmkc7Q
 
-429. Wangster (id 57040) — 1
+433. Wangster (id 57040) — 1
      #47 Slaughterhouse — 80%  [OK] https://youtu.be/Xv0SQLvHQCY?si=h9orSAuvBWgVqFCX
 
-430. wDikiss (id 24820) — 1
+434. wDikiss (id 24820) — 1
      #35 Acheron — 100%  [OK] https://youtu.be/wgS5x0xb3Ds
 
-431. Whoops (id 68956) — 1
+435. Whoops (id 68956) — 1
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=4N4O762zVkM
 
-432. WitheredGMD (id 60596) — 1
+436. WitheredGMD (id 60596) — 1
      #149 UNKNOWN — 70%  [OK] https://youtu.be/WaJYM-_Arq8
 
-433. worp1xx (id 21832) — 1
+437. worp1xx (id 21832) — 1
      #47 Slaughterhouse — 63%  [OK] https://youtu.be/5Vac8c4hxyU?si=dciuVg1tVjtonZXM
 
-434. WozertWW (id 17212) — 1
-     #69 Firework — 100%  [OK] https://www.youtube.com/watch?v=6W9Cj5mhbOE
-
-435. wterg (id 27559) — 1
+438. wterg (id 27559) — 1
      #70 Sakupen Circles — 67%  [OK] https://youtu.be/yIgzMYvzbUc
 
-436. wWickedd (id 5818) — 1
+439. wWickedd (id 5818) — 1
      #41 Kyouki — 52%  [OK] https://youtu.be/y57HqHbrz7E?si=Y4Au-4koUk3A3pNU
 
-437. xanaxforher (id 23812) — 1
+440. xanaxforher (id 23812) — 1
      #146 Waterfall — 77%  [OK] https://youtu.be/f-1Z5WqXR0A
 
-438. Xcio (id 19978) — 1
+441. Xcio (id 19978) — 1
      #149 UNKNOWN — 100%  [OK] https://youtu.be/pvhnQRG6l-8
 
-439. Xen (id 33152) — 1
+442. Xen (id 33152) — 1
      #149 UNKNOWN — 91%  [OK] https://youtu.be/GVaPKPf4BhA?si=Dr5W68L894HnjMaX
 
-440. Xenon149 (id 65903) — 1
+443. Xenon149 (id 65903) — 1
      #149 UNKNOWN — 61%  [OK] https://www.youtube.com/watch?v=5vWG-_nRouE
 
-441. xposte_luz00xx (id 17649) — 1
+444. xposte_luz00xx (id 17649) — 1
      #70 Sakupen Circles — 68%  [OK] https://www.youtube.com/watch?v=FlC2L8M9t-g
 
-442. XXXdonerXXX (id 28184) — 1
+445. XXXdonerXXX (id 28184) — 1
      #149 UNKNOWN — 71%  [OK] https://youtu.be/D6usDh-_dx8?si=4qdv3T85i6mUSVna
 
-443. yanbgd (id 34605) — 1
+446. yanbgd (id 34605) — 1
      #149 UNKNOWN — 95%  [OK] https://youtu.be/Nh3f7En9dtQ?si=xVowdRVDk_RNeW9A
 
-444. ytkonos (id 48076) — 1
+447. ytkonos (id 48076) — 1
      #145 Tartarus — 100%  [OK] https://www.youtube.com/watch?v=NtIeUs3AaRc
 
-445. z0n1x (id 26345) — 1
+448. z0n1x (id 26345) — 1
      #146 Waterfall — 100%  [OK] https://youtu.be/JUdasPP__6g?si=OExArumbuYBYP3TO
 
-446. Zafsa (id 18651) — 1
+449. Zafsa (id 18651) — 1
      #149 UNKNOWN — 92%  [OK] https://youtu.be/OKgV1nBddjs?si=76APz2RKG-MSaxRE
 
-447. zCrystalGD (id 18764) — 1
+450. zCrystalGD (id 18764) — 1
      #76 Loops of Fury — 100%  [OK] https://www.youtube.com/watch?v=ozb2I4-f-s4
 
-448. zein.666 (id 6966) — 1
+451. zein.666 (id 6966) — 1
      #145 Tartarus — 75%  [OK] https://youtu.be/8kkvxAt0MP4?si=zC4-PJYCAjNOqgA0
 
-449. ZeykerGD (id 14400) — 1
+452. ZeykerGD (id 14400) — 1
      #47 Slaughterhouse — 79%  [OK] https://www.youtube.com/watch?v=n442OaagxoM
 
-450. ziqqz (id 34079) — 1
+453. ziqqz (id 34079) — 1
      #149 UNKNOWN — 71%  [OK] https://www.youtube.com/watch?v=PEKaMoaxLHI
 
-451. zKiysa (id 50913) — 1
+454. zKiysa (id 50913) — 1
      #70 Sakupen Circles — 82%  [OK] https://www.youtube.com/watch?v=kDR-fHyBdFc
 
-452. Zzyzx (id 63516) — 1
+455. Zzyzx (id 63516) — 1
      #119 ORDINARY — 100%  [OK] https://youtu.be/1a3ukmkfwjc?si=NFDGVSgoqdz9fulx
 
-453. мелодия (id 41029) — 1
+456. мелодия (id 41029) — 1
      #45 Subterminal Point — 54%  [OK] https://youtu.be/hgyPToG7P3E
 
-454. никита тырышкин (id 2141) — 1
+457. никита тырышкин (id 2141) — 1
      #144 The Wonder of You — 100%  [OK] https://youtu.be/rm2IsFgOvQ4?si=_bL3EOaS-UH0WP__
 
-455. Спини (id 24440) — 1
+458. Спини (id 24440) — 1
      #75 NOMAD — 61%  [OK] https://youtu.be/6hJ-qOfBljs?si=VqbkAIYi42bcbjvj
 
-456. Фанат Абстракта (id 951) — 1
+459. Фанат Абстракта (id 951) — 1
      #114 The Yangire — 100%  [OK] https://youtu.be/R1CIWlS6U6o?si=JJr07o-U5Lrjr-AZ
 
-457. ЧЁРНЫЙ ЗВЕРЬ (id 6615) — 1
+460. ЧЁРНЫЙ ЗВЕРЬ (id 6615) — 1
      #70 Sakupen Circles — 68%  [OK] https://youtu.be/7TVQPPXLbNU?si=84g_pu1mh_LbYwAE
