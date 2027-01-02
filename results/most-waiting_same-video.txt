@@ -210,7 +210,7 @@
      #233 Thinking Space — 100%  sharkwave31 (id 14283) [accepted]  https://www.youtube.com/watch?v=B4RbdGSOaag
 
 38. https://www.youtube.com/watch?v=LztjhBXUV9Y — рекордов: 2
-     #235 Promethean — 100%  ElectricExcalibur (id 14268) [accepted]  https://www.youtube.com/watch?v=LztjhBXUV9Y
+     #235 Promethean — 100%  id 14268 (id 14268) [accepted]  https://www.youtube.com/watch?v=LztjhBXUV9Y
      #235 Promethean — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=LztjhBXUV9Y
 
 39. https://www.youtube.com/watch?v=cdUhhoMqFCw — рекордов: 2
@@ -261,7 +261,7 @@
      #251 Crimson Planet — 100%  zRendy (id 17785) [waiting]  https://youtu.be/66Sos8IPpcs?si=YicI1rVOcjaDzrHz
 
 48. https://www.youtube.com/watch?v=LPUlWrvsZaI — рекордов: 3
-     #251 Crimson Planet — 100%  ElectricExcalibur (id 14268) [accepted]  https://www.youtube.com/watch?v=LPUlWrvsZaI
+     #251 Crimson Planet — 100%  id 14268 (id 14268) [accepted]  https://www.youtube.com/watch?v=LPUlWrvsZaI
      #251 Crimson Planet — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=LPUlWrvsZaI
      #256 Cognition — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=LPUlWrvsZaI
 
@@ -318,7 +318,7 @@
      #273 Exosphere — 100%  DijonGD (id 28438) [accepted]  https://youtu.be/HRbBub341W4?si=j9RynWr3KIwcyMif
 
 62. https://www.youtube.com/watch?v=LQe5UUpuAac — рекордов: 2
-     #275 Lucid Nightmares — 100%  Consuno (id 14321) [accepted]  https://www.youtube.com/watch?v=LQe5UUpuAac
+     #275 Lucid Nightmares — 100%  id 14321 (id 14321) [accepted]  https://www.youtube.com/watch?v=LQe5UUpuAac
      #275 Lucid Nightmares — 100%  Konsuno (id 14637) [accepted]  https://www.youtube.com/watch?v=LQe5UUpuAac
 
 63. https://www.youtube.com/watch?v=hn9AirbaXYY — рекордов: 3
@@ -348,7 +348,7 @@
      #464 Dance of the Violins — 100%  Whizkid05 (id 14549) [accepted]  https://www.youtube.com/watch?v=4xvfM5i0R_g?si=Te1TVZwrHN5-MOar
 
 68. https://www.youtube.com/watch?v=eovAU6lzcQo — рекордов: 2
-     #299 Omega Interface — 100%  Consuno (id 14321) [accepted]  https://www.youtube.com/watch?v=eovAU6lzcQo
+     #299 Omega Interface — 100%  id 14321 (id 14321) [accepted]  https://www.youtube.com/watch?v=eovAU6lzcQo
      #299 Omega Interface — 100%  Konsuno (id 14637) [accepted]  https://www.youtube.com/watch?v=eovAU6lzcQo
 
 69. https://www.youtube.com/watch?v=yQKab0SS898 — рекордов: 3
@@ -397,7 +397,7 @@
      #559 Erebus — 100%  powersplit (id 21435) [accepted]  https://youtu.be/SfeSDYEN_-0?si=mlVTw_aHilGWAyRu
 
 79. https://www.youtube.com/watch?v=gCVUv8iQLEc — рекордов: 2
-     #337 Aronia — 100%  ElectricExcalibur (id 14268) [accepted]  https://www.youtube.com/watch?v=gCVUv8iQLEc
+     #337 Aronia — 100%  id 14268 (id 14268) [accepted]  https://www.youtube.com/watch?v=gCVUv8iQLEc
      #337 Aronia — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=gCVUv8iQLEc
 
 80. https://www.youtube.com/watch?v=TvC0vHyL-5g — рекордов: 2
@@ -409,7 +409,7 @@
      #337 Aronia — 100%  PostyGD (id 3724) [accepted]  https://youtu.be/In8c_ivzlpc
 
 82. https://www.youtube.com/watch?v=LXKaI1Wmam8 — рекордов: 2
-     #339 CITRA — 100%  ElectricExcalibur (id 14268) [accepted]  https://www.youtube.com/watch?v=LXKaI1Wmam8
+     #339 CITRA — 100%  id 14268 (id 14268) [accepted]  https://www.youtube.com/watch?v=LXKaI1Wmam8
      #339 CITRA — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=LXKaI1Wmam8
 
 83. https://www.youtube.com/watch?v=pu6NvOlLKB4 — рекордов: 2
@@ -443,11 +443,11 @@
      #342 Nhelv — 100%  zuprenix (id 14713) [accepted]  https://www.youtube.com/watch?v=TsQvxAbIkCY
 
 89. https://www.youtube.com/watch?v=f5aitoJBkDQ — рекордов: 2
-     #348 Terminux — 100%  Consuno (id 14321) [accepted]  https://www.youtube.com/watch?v=f5aitoJBkDQ
+     #348 Terminux — 100%  id 14321 (id 14321) [accepted]  https://www.youtube.com/watch?v=f5aitoJBkDQ
      #348 Terminux — 100%  Konsuno (id 14637) [accepted]  https://www.youtube.com/watch?v=f5aitoJBkDQ
 
 90. https://www.youtube.com/watch?v=TfY3wQ3yVZU — рекордов: 2
-     #348 Terminux — 100%  ElectricExcalibur (id 14268) [accepted]  https://www.youtube.com/watch?v=TfY3wQ3yVZU
+     #348 Terminux — 100%  id 14268 (id 14268) [accepted]  https://www.youtube.com/watch?v=TfY3wQ3yVZU
      #348 Terminux — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=TfY3wQ3yVZU
 
 91. https://www.youtube.com/watch?v=JN6oEuiB6xc — рекордов: 2
@@ -463,7 +463,7 @@
      #354 Fog — 100%  atdawwn (id 50304) [waiting]  https://www.youtube.com/watch?v=4hp1F-p6V2U
 
 94. https://www.youtube.com/watch?v=GLxucb6KqpQ — рекордов: 2
-     #358 kowareta — 100%  ElectricExcalibur (id 14268) [accepted]  https://www.youtube.com/watch?v=GLxucb6KqpQ
+     #358 kowareta — 100%  id 14268 (id 14268) [accepted]  https://www.youtube.com/watch?v=GLxucb6KqpQ
      #358 kowareta — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=GLxucb6KqpQ
 
 95. https://www.youtube.com/watch?v=kqk3j9AFouE — рекордов: 2
@@ -546,7 +546,7 @@
      #1703 Wintertime — 100%  ptiru (id 13770) [accepted]  https://www.youtube.com/watch?v=qPdvf4DtfXo
 
 108. https://www.youtube.com/watch?v=kjbFdr4JKMI — рекордов: 2
-     #387 Ouroboros — 100%  Consuno (id 14321) [accepted]  https://www.youtube.com/watch?v=kjbFdr4JKMI
+     #387 Ouroboros — 100%  id 14321 (id 14321) [accepted]  https://www.youtube.com/watch?v=kjbFdr4JKMI
      #387 Ouroboros — 100%  Konsuno (id 14637) [accepted]  https://www.youtube.com/watch?v=kjbFdr4JKMI
 
 109. https://www.youtube.com/watch?v=VVQtZnBwjak — рекордов: 2
@@ -629,7 +629,7 @@
      #774 Astral Divinity — 100%  StintlerGD (id 18689) [waiting]  https://youtu.be/QK3fXD_ZJAY
 
 124. https://www.youtube.com/watch?v=hmX_Bde07HQ — рекордов: 2
-     #408 Spectrum Cyclone — 100%  ElectricExcalibur (id 14268) [accepted]  https://www.youtube.com/watch?v=hmX_Bde07HQ
+     #408 Spectrum Cyclone — 100%  id 14268 (id 14268) [accepted]  https://www.youtube.com/watch?v=hmX_Bde07HQ
      #408 Spectrum Cyclone — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=hmX_Bde07HQ
 
 125. https://www.youtube.com/watch?v=4EPapxNKSxg — рекордов: 2
@@ -641,7 +641,7 @@
      #408 Spectrum Cyclone — 100%  Rusturkey (id 16024) [accepted]  https://www.youtube.com/watch?v=Fg32OVvN4iE
 
 127. https://www.youtube.com/watch?v=JYWqI8nKQxo — рекордов: 2
-     #410 Calamity — 100%  Consuno (id 14321) [accepted]  https://www.youtube.com/watch?v=JYWqI8nKQxo
+     #410 Calamity — 100%  id 14321 (id 14321) [accepted]  https://www.youtube.com/watch?v=JYWqI8nKQxo
      #410 Calamity — 100%  Konsuno (id 14637) [accepted]  https://www.youtube.com/watch?v=JYWqI8nKQxo
 
 128. https://www.youtube.com/watch?v=oHC35XpxicY&ab_channel=Birb — рекордов: 2
@@ -675,7 +675,7 @@
      #433 Krokodil Gena — 100%  noxell (id 3667) [accepted]  https://youtu.be/poqCDhNWF7A
 
 135. https://www.youtube.com/watch?v=ek5kz02p09c — рекордов: 2
-     #420 AKIRA — 100%  ElectricExcalibur (id 14268) [accepted]  https://www.youtube.com/watch?v=ek5kz02p09c
+     #420 AKIRA — 100%  id 14268 (id 14268) [accepted]  https://www.youtube.com/watch?v=ek5kz02p09c
      #420 AKIRA — 100%  gu5 (id 16535) [accepted]  https://www.youtube.com/watch?v=ek5kz02p09c
 
 136. https://youtu.be/jGNVdRiRtro?si=DLvXCGhVtcS40MwK — рекордов: 5
@@ -779,7 +779,7 @@
      #641 Opalescent — 100%  whfyre (id 17043) [accepted]  https://youtu.be/v4hT3PmLRtk?si=ab7T4ItknHoCzJ7n
 
 155. https://www.youtube.com/watch?v=ekRAQc3FNj4 — рекордов: 2
-     #478 Cybernetic Crescent — 100%  Consuno (id 14321) [accepted]  https://www.youtube.com/watch?v=ekRAQc3FNj4
+     #478 Cybernetic Crescent — 100%  id 14321 (id 14321) [accepted]  https://www.youtube.com/watch?v=ekRAQc3FNj4
      #478 Cybernetic Crescent — 100%  Konsuno (id 14637) [accepted]  https://www.youtube.com/watch?v=ekRAQc3FNj4
 
 156. https://www.youtube.com/watch?v=Po9nWuXo7x8 — рекордов: 2
@@ -839,7 +839,7 @@
      #485 Hyper Paracosm — 100%  chaseqwe (id 34866) [accepted]  https://youtu.be/rNyOX656eBU?si=Lg1cGyvi8YM0xkqB
 
 166. https://www.youtube.com/watch?v=VuP9_LpLeQ4 — рекордов: 2
-     #486 Eternal Moment — 100%  Consuno (id 14321) [accepted]  https://www.youtube.com/watch?v=VuP9_LpLeQ4
+     #486 Eternal Moment — 100%  id 14321 (id 14321) [accepted]  https://www.youtube.com/watch?v=VuP9_LpLeQ4
      #486 Eternal Moment — 100%  Konsuno (id 14637) [accepted]  https://www.youtube.com/watch?v=VuP9_LpLeQ4
 
 167. https://www.youtube.com/watch?v=LSVk4VeWdTg — рекордов: 2
@@ -5485,11 +5485,11 @@
      #1834 Acu — 100%  It076 (id 54462) [accepted]  https://youtu.be/-NWFWVDMOh4?si=fP2Pb890HrZ3B1l9
 
 1031. https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB — рекордов: 5
-     #1617 Allegiance — 100%  id 69388 (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
-     #1683 Sweater Weather — 100%  id 69388 (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
-     #1711 Forbidden Isle — 100%  id 69388 (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
-     #1828 Red World — 100%  id 69388 (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
-     #1834 Acu — 100%  id 69388 (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
+     #1617 Allegiance — 100%  zAndryGD (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
+     #1683 Sweater Weather — 100%  zAndryGD (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
+     #1711 Forbidden Isle — 100%  zAndryGD (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
+     #1828 Red World — 100%  zAndryGD (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
+     #1834 Acu — 100%  zAndryGD (id 69388) [waiting]  https://www.tiktok.com/@copaceanuuu._.0?lang=en-GB
 
 1032. https://youtu.be/TnO1rX-TUUs?t=304 — рекордов: 3
      #1621 Alcatraz — 100%  Willow (id 6599) [accepted]  https://youtu.be/TnO1rX-TUUs?t=304
