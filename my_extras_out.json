@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T03:28:15.611Z",
+  "generated": "2027-01-02T10:43:28.683Z",
   "users": {
     "2": [
       [2656,35,"Acheron",94,"",null,null,null,"my_extras",161.15,0]
@@ -324,6 +324,9 @@
       [2418,97,"Solar Flare",100,"",null,null,null,"my_extras",58,0],
       [3434,158,"l o v e",100,"",null,null,null,"my_extras",4.6,0]
     ],
+    "13501": [
+      [3436,2,"Artemis 13",65,"",null,null,null,"my_extras",306.38,0]
+    ],
     "13506": [
       [2976,5,"Amethyst",69,"",null,null,null,"my_extras",313.22,0],
       [3409,7,"Green Bullet",91,"",null,null,null,"my_extras",352.36,0]
@@ -531,7 +534,8 @@
       [2657,38,"Tunnel of Despair",92,"",81,null,null,"my_extras",148.06,123]
     ],
     "17631": [
-      [3126,216,"IRIS",100,"",null,null,null,"my_extras",2.2,0]
+      [3126,216,"IRIS",100,"",null,null,null,"my_extras",2.2,0],
+      [2898,286,"Axiom Asterism",100,"",null,null,null,"my_extras",0.97,0]
     ],
     "17714": [
       [2843,110,"The Plunge",73,"",null,null,null,"my_extras",15.19,0],
@@ -914,7 +918,7 @@
     ],
     "42845": [
       [2050,78,"poocubed",50,"",null,null,null,"my_extras",19.64,0],
-      [1754,145,"Tartarus",95,"",null,null,null,"my_extras",4.81,0],
+      [1754,145,"Tartarus",100,"",null,null,null,"my_extras",10,0],
       [3353,198,"ROCKBOTTOM",100,"",null,null,null,"my_extras",3,0],
       [1563,249,"shimmer",100,"",null,null,null,"my_extras",1,0]
     ],
