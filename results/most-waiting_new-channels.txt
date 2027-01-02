@@ -68,13 +68,13 @@
    чужой канал https://www.youtube.com/@hackergogd5007 — принадлежит: hackergo (id 7016)
      #491 Yatagarasu — 100%  https://www.youtube.com/watch?v=uph15mBR_w8
 
-11. lKapso (id 35494) — 1
-   чужой канал https://www.youtube.com/@notcapslockgd — принадлежит: Ikapso (id 63602)
-     #313 Bloodlust — 100%  https://youtu.be/y3r7EYDKlcM?si=vJv28hZxt1Vk49E-
-
-12. Muffy (id 65918) — 1
+11. id 65918 (id 65918) — 1
    чужой канал https://www.youtube.com/@muffy450 — принадлежит: Muffy450 (id 14576)
      #22 Silent clubstep — 100%  https://www.youtube.com/watch?v=EpmAoA32DN0
+
+12. lKapso (id 35494) — 1
+   чужой канал https://www.youtube.com/@notcapslockgd — принадлежит: Ikapso (id 63602)
+     #313 Bloodlust — 100%  https://youtu.be/y3r7EYDKlcM?si=vJv28hZxt1Vk49E-
 
 13. UserBotikkk (id 62570) — 1
    чужой канал https://www.youtube.com/@danya_botikkk1939 — принадлежит: kitekot35 (id 38939)
@@ -105,16 +105,7 @@
      #1380 Red World Rebirth — 100%  https://youtu.be/J_JVep1sJh4
      #1767 Lone — 100%  https://youtu.be/sVuH7mhbcg4
 
-3. Chima (id 45567) — 6; уже известные каналы: https://www.youtube.com/@chimahd
-   новый канал https://www.youtube.com/@chimagd
-     #1810 Yuka — 100%  https://youtu.be/PAep8KB43OY
-     #1833 Precipitance — 100%  https://youtu.be/EIhCmLuufYY
-     #1867 rauchkammer — 100%  https://youtu.be/aPrQJOpIXho
-     #1875 Quest For Perfection — 100%  https://youtu.be/cy2oqjp8p1M
-     #1877 Leyak — 100%  https://youtu.be/MVpV04kGqEY
-     #1879 MY SONG — 100%  https://youtu.be/VoR-0gv5jUM
-
-4. BanAffect (id 7061) — 5; уже известные каналы: https://www.youtube.com/@slabacksq
+3. BanAffect (id 7061) — 5; уже известные каналы: https://www.youtube.com/@slabacksq
    новый канал https://www.youtube.com/@banaffectq
      #159 The Golden — 100%  https://www.youtube.com/watch?v=eM2JISJAakE
      #413 Plasma Pulse Finale — 100%  https://www.youtube.com/watch?v=sKAm2eOQGL4
@@ -122,13 +113,21 @@
      #538 Chromatic Haze — 100%  https://www.youtube.com/watch?v=sKAm2eOQGL4
      #1867 rauchkammer — 100%  https://www.youtube.com/watch?v=sKAm2eOQGL4
 
-5. Blade (id 6797) — 5; уже известные каналы: https://www.youtube.com/@qql_qql_qql, https://www.youtube.com/@блейдблейдблейд
+4. Blade (id 6797) — 5; уже известные каналы: https://www.youtube.com/@qql_qql_qql, https://www.youtube.com/@блейдблейдблейд
    новый канал https://www.youtube.com/@g04tblade
      #211 Zodiac — 100%  https://youtu.be/Y7Xt1SPeUuc
      #499 Sonic Wave Rebirth — 100%  https://youtu.be/Iq9QHNZyjOo
      #526 Sound wave destroyer — 100%  https://youtu.be/gkiT7qxfqwg
      #1546 Volume — 100%  https://youtu.be/Tu4VE-1sXEQ
      #1867 rauchkammer — 100%  https://youtu.be/-4v3z3vKBe0
+
+5. Chima (id 45567) — 5; уже известные каналы: https://www.youtube.com/@chimahd
+   новый канал https://www.youtube.com/@chimagd
+     #1810 Yuka — 100%  https://youtu.be/PAep8KB43OY
+     #1833 Precipitance — 100%  https://youtu.be/EIhCmLuufYY
+     #1867 rauchkammer — 100%  https://youtu.be/aPrQJOpIXho
+     #1877 Leyak — 100%  https://youtu.be/MVpV04kGqEY
+     #1879 MY SONG — 100%  https://youtu.be/VoR-0gv5jUM
 
 6. CLAWE (id 20035) — 5; уже известные каналы: https://www.youtube.com/@clawesuperior
    новый канал https://www.youtube.com/@c-lawe
@@ -317,15 +316,15 @@
      #11 Nullscapes — 86%  https://www.youtube.com/watch?v=6iyQj0W8SD4&t=2s
      #778 Hatred — 100%  https://www.youtube.com/watch?v=czgHBRXBu-M
 
-36. KirA (id 65896) — 2; уже известные каналы: https://www.youtube.com/@insomniamode819
+36. Karimufa12 (id 39901) — 2; уже известные каналы: https://www.youtube.com/@zskilledslimey
+   новый канал https://www.youtube.com/@karimufa12
+     #1607 The Flawless — 100%  https://youtu.be/KmRnjJyTB2U?is=F43hImtKodPcM_EQ
+     #1734 Cataclysm — 100%  https://youtu.be/YvUKqNW_sB0?is=BHL_wgQC4mgmfqD4
+
+37. KirA (id 65896) — 2; уже известные каналы: https://www.youtube.com/@insomniamode819
    новый канал https://www.youtube.com/@kiraaagod666
      #1683 Sweater Weather — 100%  https://youtu.be/xSN6vOuiCHU
      #1734 Cataclysm — 100%  https://youtu.be/dE58vIiaGhg
-
-37. Kweezy (id 46308) — 2; уже известные каналы: https://www.youtube.com/@itsmekvizi, https://www.youtube.com/@kweezyyyy
-   новый канал https://www.youtube.com/@kkweezy3
-     #987 Sick Outta Fashion — 100%  https://youtu.be/-VocTxy0fC4?si=S-Fm_X3Qy-4kgfYq
-     #1749 niwa — 100%  https://youtu.be/KAYjF8mpZhc?si=B9Kz8jDW2UZ-aeiz
 
 38. MANGOFF (id 22923) — 2; уже известные каналы: https://www.youtube.com/@anatrayzx
    новый канал https://www.youtube.com/@mangoff3
@@ -482,25 +481,25 @@
    новый канал https://www.youtube.com/@k1tazzz
      #552 Bete Noire — 100%  https://www.youtube.com/watch?v=O3tqJ51MfQ8
 
-73. Karimufa12 (id 39901) — 1; уже известные каналы: https://www.youtube.com/@zskilledslimey
-   новый канал https://www.youtube.com/@karimufa12
-     #1607 The Flawless — 100%  https://youtu.be/KmRnjJyTB2U?is=F43hImtKodPcM_EQ
-
-74. KinYemSon (id 60545) — 1; уже известные каналы: https://www.youtube.com/@bossoffkkl40520
+73. KinYemSon (id 60545) — 1; уже известные каналы: https://www.youtube.com/@bossoffkkl40520
    новый канал https://www.youtube.com/@äätu12323
      #291 Cobwebs — 100%  https://www.youtube.com/watch?v=YtRre6ZbsjQ
 
-75. kiyokiW (id 25933) — 1; уже известные каналы: https://www.youtube.com/@popachka8702
+74. kiyokiW (id 25933) — 1; уже известные каналы: https://www.youtube.com/@popachka8702
    новый канал https://www.youtube.com/@qqqrrrtttgd
      #1747 BRUTAL — 100%  https://youtu.be/w_gN_JLkH60?si=2CgGVi4ZUHFxnNMd
 
-76. Kl4Dzvrr (id 19024) — 1; уже известные каналы: https://www.youtube.com/@atomiccannonenjoyer, https://www.youtube.com/@azeroisdead
+75. Kl4Dzvrr (id 19024) — 1; уже известные каналы: https://www.youtube.com/@atomiccannonenjoyer, https://www.youtube.com/@azeroisdead
    новый канал https://www.youtube.com/@kl4dzvrr2
      #1879 MY SONG — 100%  https://youtu.be/OGMJUNucKf8?si=IMm43mnJE0MSl2f8
 
-77. Kraimes (id 21169) — 1; уже известные каналы: https://www.youtube.com/@kraimesgd
+76. Kraimes (id 21169) — 1; уже известные каналы: https://www.youtube.com/@kraimesgd
    новый канал https://www.youtube.com/@kraimes6767
      #1759 Azurite — 100%  https://youtu.be/GM3ycQwDOjU?si=1WV-SCKFJXLv4usa
+
+77. Kweezy (id 46308) — 1; уже известные каналы: https://www.youtube.com/@itsmekvizi, https://www.youtube.com/@kweezyyyy
+   новый канал https://www.youtube.com/@kkweezy3
+     #987 Sick Outta Fashion — 100%  https://youtu.be/-VocTxy0fC4?si=S-Fm_X3Qy-4kgfYq
 
 78. kyzes_1 (id 36423) — 1; уже известные каналы: https://www.youtube.com/@kyzes_1
    новый канал https://www.youtube.com/@kaizes_1
