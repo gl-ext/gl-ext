@@ -1,8 +1,5 @@
 {
   "users": {
-    "3 — Trick": [
-      [2653, 100, "Silent clubstep", "https://www.youtube.com/watch?v=uO2ISQnXm4Q"]
-    ],
     "57 — Whizkid05": [
       [2066, 100, "The Lightning Rod", "https://www.youtube.com/watch?v=YsZ6iWW7r7Q"]
     ],
@@ -12,8 +9,38 @@
     "128 — paqoe": [
       [2653, 100, "Silent clubstep", "https://www.youtube.com/watch?v=GR4OMkS3SN8"]
     ],
-    "390 — Dylinator": [
-      [2050, 100, "poocubed", "https://www.youtube.com/watch?v=759MofGj7RE"]
+    "335 — Luciid": [
+      [2485, 100, "Firework", "https://www.youtube.com/watch?v=dYqWV0R_nLQ"]
+    ],
+    "588 — Phantomm": [
+      [3355, 100, "Calibrate", "https://www.youtube.com/watch?v=HKrL3sNv4pQ"]
+    ],
+    "419 — beggo": [
+      [3125, 100, "Snowbound", "https://www.youtube.com/watch?v=CcSBDb-_7ZI"]
+    ],
+    "548 — paroe": [
+      [2513, 100, "MINUSdry", "https://www.youtube.com/watch?v=ox6dN-eako0"]
+    ],
+    "747 — Crimsonking22": [
+      [2843, 100, "The Plunge", "https://www.youtube.com/watch?v=dT-wSfbFRgc"]
+    ],
+    "750 — bionik": [
+      [3434, 100, "l o v e", "https://www.youtube.com/watch?v=suCDphklOS0"]
+    ],
+    "1723 — MML_Santyyy": [
+      [3410, 100, "NervHell", "https://www.youtube.com/watch?v=FyhjLtVVbdE"]
+    ],
+    "1487 — Evilseph83": [
+      [1746, 100, "Aerial Gleam", "https://www.youtube.com/watch?v=i9MVZlC5eFQ"]
+    ],
+    "1886 — JMG3121": [
+      [3229, 100, "azure blast", "https://www.youtube.com/watch?v=MxYlWR79_fI"]
+    ],
+    "2310 — Luugydesu": [
+      [1740, 100, "Oblivion", "https://www.youtube.com/watch?v=JeKirNoUNpY"]
+    ],
+    "2560 — FalconFast37": [
+      [1740, 100, "Oblivion", "https://www.youtube.com/watch?v=jvpQ4OD5sw0"]
     ]
   }
 }
